@@ -1,4 +1,4 @@
-# A History of Backup and Recovery
+# 75 Years of Data Backup and Recovery
 
 The history of the backup and recovery industry is more than a chronology of technological breakthroughs and corporate milestones. Behind every innovation are people, ideas, decisions, and circumstances that shaped the course of the industry. This project seeks to reconstruct that history through individual stories, with particular emphasis on the firsthand experiences of those who made it possible. Its central mission is to capture and preserve these accounts before they disappear, ensuring that the knowledge and experiences of the people who built the industry remain part of its historical record.
 
@@ -86,35 +86,45 @@ magazine. Published in February 1976, the standard promotes the use of
 inexpensive audio cassettes for data storage and software distribution
 in early microcomputers. [30] [31] [32]
 
-- `1976` 5.25-дюймовая дискета Shugart SA-400
+- `1976` Shugart SA400 5.25-inch floppy disk drive
 
-Разработан уменьшенный формат сменного магнитного носителя.
-Устройство становится главным носителем программ и пользовательских
-файлов в персональных компьютерах.
+Shugart Associates introduces the SA400 Minifloppy disk drive,
+developed at the request of Wang Laboratories as a smaller and less
+expensive alternative to 8-inch floppy disk drives. With an initial
+unformatted capacity of approximately 110 KB, the 5.25-inch floppy
+disk becomes a widely used medium for software distribution and
+personal computer data storage. [5] [27] [33] [34] [35]
 
-- `1977` Персональные компьютеры Apple II, Commodore PET и TRS-80
+- `1977` Apple II, Commodore PET, and TRS-80 personal computers
 
-Представлены первые массовые персональные компьютеры. Появление этой
-троицы 1977 года знаменует переход вычислений и хранения данных из
-лабораторий в домашний и офисный сектор.
+Three commercially successful personal computers, later known as the
+1977 Trinity, are introduced. Their emergence marks the transition from
+hobbyist computing to the mass market, bringing personal computing and
+data storage into homes and offices. [2] [36] [37]
 
-- `1978` Дисковод Apple Disk II
+- `1978` Apple Disk II floppy disk drive
 
-Разработан доступный дисковод для 5.25-дюймовых дискет. Устройство
-делает накопители на гибких дисках стандартом для хранения программ
-и файлов на персональных компьютерах.
+Apple introduces the Disk II 5.25-inch floppy disk drive for the
+Apple II computer. An innovative controller designed by Steve Wozniak
+significantly reduces the cost of the disk storage system. The device
+helps popularize floppy disks as a medium for software distribution
+and personal computer data storage. [38] [39] [40]
 
-- `1978` Коммерческие услуги аварийного восстановления (SunGard)
+- `1978` SunGard commercial disaster recovery services
 
-Создано подразделение SunGard Recovery Services, предоставляющее
-организациям резервные вычислительные мощности. Формируется рынок
-коммерческих услуг аварийного восстановления инфраструктуры.
+Sun Information Services, the predecessor of SunGard, introduces
+commercial disaster recovery services. Organizations gain subscription-based
+access to off-site computing facilities where operations can be restored
+using backup data following a disaster. This initiative lays the foundation
+for the commercial disaster recovery industry. [41] [42] [43] [44]
 
-- `1979` Появление программных утилит резервного копирования
+- `1979` UNIX Version 7 backup and archiving utilities
 
-В состав UNIX Version 7 включены системные утилиты tar и dump.
-Инструменты стандартизируют процесс файлового архивирования и
-системного резервного копирования на ленточные накопители.
+Bell Laboratories releases UNIX Version 7, introducing the <code>tar</code>
+utility for file archiving on magnetic tape. The operating system also
+includes <code>dump</code> for full and incremental file system backups
+and <code>restor</code> for data recovery. These utilities establish a
+foundation for UNIX-based backup and recovery practices. [45] [46] [47]
 
 - `1979` Резервный вычислительный центр SunGard
 
@@ -498,3 +508,18 @@ Kubernetes и постоянные тома контейнерных прило�
 [30] [Manfred and Virginia Peschke — BYTE's Audio Cassette Standards Symposium (February 1976)](https://vintageapple.org/byte/pdf/197602_Byte_Magazine_Vol_00-06_Color_Graphics.pdf#page=74)
 [31] [MITS Computer Notes — BYTE Sponsors ACR Standards Meeting (November 1975)](https://www.vintagecomputer.net/mits/MITS_Computer_Notes_Nov_1975.pdf#page=1)
 [32] [iPRES — When Software was Sound: Preserving the Forensic Materiality and Evidence of Manufacture of Microcomputer Software Recorded on Cassette (2024)](https://ipres2024.pubpub.org/pub/1qbrzqr0/release/1)
+[33] [Shugart Associates — SA 400 Minifloppy Disk Drive (August 1976)](https://www.retrocmp.de/fdd/shugart/400/SA400_Brochure_Aug76_OCR.pdf)
+[34] [Smithsonian Institution — Shugart 5.25-Inch Disk Drive](https://americanhistory.si.edu/collections/object/nmah_334322)
+[35] [BYTE Magazine — State of the Art Disk Technology (December 1976)](https://vintageapple.org/byte/pdf/197612_Byte_Magazine_Vol_00-16_Machine_Readable_Print.pdf#page=88)
+[36] [Computer History Museum — Computers for Everybody](https://www.computerhistory.org/revolution/story/298)
+[37] [Computer History Museum — Personal Computers](https://www.computerhistory.org/brochures/thm-42b97f98dbaf2/)
+[38] [Computer History Museum — Apple II DOS Source Code](https://computerhistory.org/blog/apple-ii-dos-source-code/)
+[39] [Apple Computer — Contact 2: The User Group Newsletter (June 1978)](https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/magazines/apple_contact/apple_contact_v2_197806.pdf#page=2)
+[40] [Steven Weyhrich — Apple II History: The Disk II](https://www.apple2history.org/history/ah05/)
+[41] [Sun Information Services — Sungard Advertisement, Datamation (November 1978)](https://ftpmirror.your.org/pub/misc/bitsavers/magazines/Datamation/19781101.pdf#page=64)
+[42] [Computer History Museum — Oral History of James Mann (2002)](https://archive.computerhistory.org/resources/text/Oral_History/Mann_James/1027020048.05.01.acc.pdf#page=19)
+[43] [International Directory of Company Histories — SunGard Data Systems Inc.](https://www.referenceforbusiness.com/history2/89/SunGard-Data-Systems-Inc.html)
+[44] [Public Safety Canada — SunGard & STM Disaster Recovery Services (1989)](https://www.publicsafety.gc.ca/lbrr/archives/hf%205548.37%20r47%201989-eng.pdf#page=68)
+[45] [The Unix Heritage Society — Seventh Edition UNIX](https://www.tuhs.org/cgi-bin/utree.pl?file=V7)
+[46] [Bell Laboratories — UNIX Programmer's Manual, Seventh Edition, Volume 1 (January 1979)](https://bitsavers.org/pdf/att/unix/7th_Edition/UNIX_Programmers_Manual_Seventh_Edition_January_1979_Volume_1_SRI_Reprint_June_1980.pdf#page=83)
+[47] [Bell Laboratories — UNIX Programmer's Manual, Seventh Edition, Volume 2A (January 1979)](https://bitsavers.org/pdf/att/unix/7th_Edition/UNIX_Programmers_Manual_Seventh_Edition_January_1979_Volume_2A_SRI_Reprint_June_1980.pdf#page=21)
