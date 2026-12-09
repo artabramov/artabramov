@@ -24,60 +24,67 @@ using plastic-based magnetic tape and vacuum columns for rapid tape
 acceleration and deceleration. Magnetic tape becomes a standard medium
 for data storage and processing in mainframe computers. [5] [6] [8] [9]
 
-- `1956` Жесткий диск IBM 350
+- `1956` IBM 350 hard disk drive
 
-Представлен первый коммерческий накопитель на жестких дисках в составе
-вычислительной системы IBM 305 RAMAC. Прямой доступк данным устраняет
-необходимость последовательного чтения носителя, характерного для
-магнитных лент.
+The world's first commercial hard disk drive is introduced as part of
+the IBM 305 RAMAC computer system. Random access to data eliminates the
+need for sequential reading characteristic of magnetic tape. [5] [10] [11]
 
-- `1962` Сменный дисковый пакет IBM 1311 / 1316
+- `1962` IBM 1311 / 1316 removable disk pack
 
-Представлен накопитель IBM 1311 со съемным блоком дисков IBM 1316.
-Разделение привода и носителя впервые дает возможность масштабировать
-объем данных простой сменой дисковых пакетов.
+IBM announces the IBM 1311 disk drive with the removable IBM 1316 disk
+pack. The separation of the drive and storage media enables users to
+expand offline storage capacity by exchanging disk packs without
+purchasing additional drives. [5] [12] [13]
 
-- `1964` Компьютер IBM System/360
+- `1964` IBM System/360 mainframe computer family
 
-Анонсировано семейство мейнфреймов с унифицированной архитектурой.
-Единый 8-битный байт, каналы ввода-вывода и стандартизированные
-интерфейсы упрощают подключение внешних накопителей.
+IBM announces a family of mainframe computers with a unified architecture.
+The adoption of the 8-bit byte, compatible I/O channels, and a standardized
+I/O interface simplifies the integration of external storage devices across
+different computer models. [14] [15] [16]
 
-- `1967` Проект IBM Minnow
+- `1967` IBM Minnow project
 
-Запущен исследовательский проект по созданию гибкого магнитного
-диска. Технология разрабатывается для дешевой и простой загрузки
-микрокода в контроллер дисковой системы IBM 3330.
+IBM begins the development of a flexible magnetic disk, later known as
+the floppy disk. The technology is designed to provide a simple and
+inexpensive way to load microcode into the controller of the IBM 3330
+disk storage system. [17] [18] [19] [20]
 
-- `1971` 8-дюймовая дискета IBM 23FD
+- `1971` IBM 23FD 8-inch floppy disk drive
 
-Выведена на рынок первая дискета (только для чтения). Формат
-используется преимущественно для загрузки системных программ и
-обновления микрокода оборудования.
+IBM ships the world's first floppy disk drive, using removable 8-inch
+read-only disks with a storage capacity of approximately 80 KB. The
+technology is used for loading control programs, backing up microcode,
+and storing diagnostic microprograms. [5] [18] [19] [21]
 
-- `1972` Ленточный картридж 3M DC300 (формат QIC)
+- `1972` 3M DC300 magnetic tape cartridge
 
-Сконструирован компактный картридж с закольцованным ременным
-механизмом. Отказ от открытых катушек упрощает работу с лентой,
-а формат принимается за стандарт архивации на мини-компьютерах.
+3M introduces the DC300 quarter-inch magnetic tape cartridge with two
+enclosed reels and a continuous drive belt. The cartridge eliminates
+the need for manual tape threading and lays the foundation for the
+subsequent QIC family of tape backup standards. [22] [23] [24] [25]
 
-- `1973` Основана компания Shugart Associates
+- `1973` Founding of Shugart Associates
 
-Представлен накопитель с изолированным блоком магнитных дисков
-и головок чтения-записи. Применение облегченных головок
-с малой высотой полета определяет дальнейшее развитие HDD.
+Alan Shugart and his colleagues found Shugart Associates. The company
+subsequently plays a major role in the commercial development of floppy
+disk drives. [18] [26] [27]
 
-- `1973` Жесткий диск IBM 3340 Winchester
+- `1973` IBM 3340 Winchester hard disk drive
 
-Спроектирован жесткий диск с герметичным блоком «головка-диск».
-Конструкция определяет облик всех современных дисков, включая
-аэродинамические головки, парящие над изолированной поверхностью.
+IBM introduces the 3340 hard disk drive with the sealed, removable
+IBM 3348 data module containing magnetic disks and read/write heads.
+Low-mass heads with reduced flying height enable higher recording
+density and lay the foundation for subsequent HDD technology. [5] [28] [29]
 
-- `1975` Стандартизация компакт-кассет (Kansas City Standard)
+- `1975` Kansas City Standard for audio cassette data storage
 
-Принят стандарт записи цифровых данных на бытовые аудиокассеты.
-Магнитофонные кассеты адаптируются как основной дешевый носитель
-данных в первых микрокомпьютерах.
+A provisional standard for recording digital data on consumer audio
+cassettes at 300 baud is agreed upon at a symposium organized by BYTE
+magazine. Published in February 1976, the standard promotes the use of
+inexpensive audio cassettes for data storage and software distribution
+in early microcomputers. [30] [31] [32]
 
 - `1976` 5.25-дюймовая дискета Shugart SA-400
 
@@ -459,7 +466,7 @@ Kubernetes и постоянные тома контейнерных прило�
 
 ## References
 
-[1] [Smithsonian Institution — ENIAC Press Release](https://americanhistory.si.edu/comphist/pr1.pdf)
+[1] [Smithsonian Institution — ENIAC Press Release, February 16, 1946](https://americanhistory.si.edu/comphist/pr1.pdf)
 [2] [Computer History Museum — Timeline of Computer History](https://www.computerhistory.org/timeline/computers/)
 [3] [University of Pennsylvania — Penn’s ENIAC, the world’s first electronic computer, turns 80](https://penntoday.upenn.edu/news/penns-eniac-worlds-first-electronic-computer-turns-80)
 [4] [Wiley — The Architecture of Computer Hardware, Systems Software, and Networking](https://catalogimages.wiley.com/images/db/pdf/9781119495208.excerpt.pdf#page=22)
@@ -468,3 +475,26 @@ Kubernetes и постоянные тома контейнерных прило�
 [7] [U.S. Census Bureau — UNIVAC I](https://www.census.gov/about/history/bureau-history/census-innovations/technology/univac-i.html)
 [8] [IBM — Magnetic Tape](https://www.ibm.com/history/magnetic-tape)
 [9] [R. Bradshaw and C. Schroeder — Fifty Years of IBM Innovation with Information Storage on Magnetic Tape](https://www.ibm-1401.info/history-of-tape.pdf)
+[10] [IBM — RAMAC](https://www.ibm.com/history/ramac)
+[11] [Computer History Museum — 1956: First Commercial Hard Disk Drive Shipped](https://www.computerhistory.org/storageengine/first-commercial-hard-disk-drive-shipped/)
+[12] [Computer History Museum — 1962: Disk Packs Offer Portability & Security](https://www.computerhistory.org/storageengine/disk-packs-offer-portability-security/)
+[13] [Computer History Museum — Oral History of IBM 1311 and 2311 Disk Drive Panel](https://archive.computerhistory.org/resources/text/Oral_History/IBM_1311_2311/IBM_1311_2311.oral_history.2005.102657931.pdf)
+[14] [IBM — The IBM System/360](https://www.ibm.com/history/system-360)
+[15] [G. M. Amdahl, G. A. Blaauw and F. P. Brooks Jr. — Architecture of the IBM System/360 (1964)](https://ieeexplore.ieee.org/abstract/document/5392210)
+[16] [IBM — Customer Engineering Announcement: IBM System/360 (1964)](https://s3data.computerhistory.org/brochures/ibm.system-360.1964.102646081.pdf)
+[17] [IBM — Floppy Disk Storage](https://www.ibm.com/history/floppy-disk)
+[18] [Computer History Museum — 1971: Floppy Disk Loads Mainframe Computer Data](https://www.computerhistory.org/storageengine/floppy-disk-loads-mainframe-computer-data/)
+[19] [IBM — IBM San Jose: A Quarter Century of Innovation (1977)](https://archive.computerhistory.org/resources/access/text/2023/12/102803785-05-01-acc.pdf#page=90)
+[20] [Computer History Museum — Oral History of the 8-inch Floppy Disk Drive](https://archive.computerhistory.org/resources/access/text/2013/05/102657926-05-01-acc.pdf)
+[21] [IBM — 3830 Model 2 Maintenance Library Manual, Volume R02 (1976)](https://www.bitsavers.org/pdf/ibm/3830/3830-2_MLM_Vol_R02_Mar1976.pdf#page=102)
+[22] [EDN — The QIC and the Dead](https://www.edn.com/the-qic-and-the-dead/)
+[23] [Computer History Museum — 3M Data Cartridge](https://tcm.computerhistory.org/ComputerMuseumExhibitLabels.pdf#page=46)
+[24] [Scott Mueller — Upgrading and Repairing PCs, Sixth Edition](https://vtda.org/books/Computing/Hardware/Upgrading%20and%20Repairing%20PCs/URP_6th_edition.pdf#page=880)
+[25] [Hewlett-Packard Journal — May 1976](https://vtda.org/pubs/HP_Journal/HP_Journal_1976-05.pdf#page=6)
+[26] [Computer History Museum — Shugart Associates Original Business Plan](https://archive.computerhistory.org/resources/access/text/2022/11/102727798-05-01-acc.pdf)
+[27] [Computer History Museum — 1976: Minicomputers Stimulate Floppy Disk Sales](https://www.computerhistory.org/storageengine/minicomputers-stimulate-floppy-disk-sales/)
+[28] [Computer History Museum — 1973: Winchester Pioneers Key HDD Technology](https://www.computerhistory.org/storageengine/winchester-pioneers-key-hdd-technology/)
+[29] [Computer History Museum — IBM 3340 Direct Access Storage Facility, 1973](https://s3.computerhistory.org/groups/ds-ibm-3340.pdf)
+[30] [Manfred and Virginia Peschke — BYTE's Audio Cassette Standards Symposium (February 1976)](https://vintageapple.org/byte/pdf/197602_Byte_Magazine_Vol_00-06_Color_Graphics.pdf#page=74)
+[31] [MITS Computer Notes — BYTE Sponsors ACR Standards Meeting (November 1975)](https://www.vintagecomputer.net/mits/MITS_Computer_Notes_Nov_1975.pdf#page=1)
+[32] [iPRES — When Software was Sound: Preserving the Forensic Materiality and Evidence of Manufacture of Microcomputer Software Recorded on Cassette (2024)](https://ipres2024.pubpub.org/pub/1qbrzqr0/release/1)
