@@ -6,19 +6,16 @@ The history of the backup and recovery industry is more than a chronology of tec
 
 - `1946` ENIAC electronic computer
 
-The first programmable, general-purpose electronic digital
-computer is publicly unveiled. Punched cards are used for
-data input and output. The emergence of electronic computing
-systems lays the foundation for the development of the
-computer data storage industry. [1] [2] [3] [4]
+The first programmable, general-purpose electronic digital computer
+is publicly unveiled. Punched cards are used for data input and output.
+The emergence of electronic computing systems lays the foundation for
+the development of the computer data storage industry. [1] [2] [3] [4]
 
 - `1951` UNISERVO magnetic tape drive
 
-
-The UNISERVO, the first magnetic tape drive for a commercial
-computer, is introduced for the UNIVAC I computer system.
-Magnetic tape becomes one of the primary media for
-long-term computer data storage. [5] [6] [7]
+The UNISERVO, the first magnetic tape drive for a commercial computer,
+is introduced for the UNIVAC I computer system. Magnetic tape becomes
+one of the primary media for long-term computer data storage. [5] [6] [7]
 
 - `1952` IBM 726 magnetic tape drive
 
