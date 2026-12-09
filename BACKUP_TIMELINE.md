@@ -12,11 +12,13 @@ data input and output. The emergence of electronic computing
 systems lays the foundation for the development of the
 computer data storage industry. [1] [2] [3] [4]
 
-- `1951` UNIVAC I magnetic tape
+- `1951` UNISERVO magnetic tape drive
 
-A commercial magnetic tape drive is introduced for the
-UNIVAC I computer system. Magnetic tape becomes one of
-the primary media for long-term computer data storage.
+
+The UNISERVO, the first magnetic tape drive for a commercial
+computer, is introduced for the UNIVAC I computer system.
+Magnetic tape becomes one of the primary media for
+long-term computer data storage. [5] [6] [7]
 
 - `1952` IBM 726 magnetic tape drive
 
@@ -464,3 +466,6 @@ Kubernetes и постоянные тома контейнерных прило�
 [2] [Computer History Museum — Timeline of Computer History](https://www.computerhistory.org/timeline/computers/)
 [3] [University of Pennsylvania — Penn’s ENIAC, the world’s first electronic computer, turns 80](https://penntoday.upenn.edu/news/penns-eniac-worlds-first-electronic-computer-turns-80)
 [4] [Wiley — The Architecture of Computer Hardware, Systems Software, and Networking](https://catalogimages.wiley.com/images/db/pdf/9781119495208.excerpt.pdf#page=22)
+[5] [Computer History Museum — Timeline of Computer History: Memory & Storage](https://www.computerhistory.org/timeline/memory-storage/)
+[6] [Computer History Museum — 1951: Tape Unit Developed for Data Storage](https://www.computerhistory.org/storageengine/tape-unit-developed-for-data-storage/)
+[7] [U.S. Census Bureau — UNIVAC I](https://www.census.gov/about/history/bureau-history/census-innovations/technology/univac-i.html)
