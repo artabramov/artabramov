@@ -460,7 +460,7 @@ Kubernetes и постоянные тома контейнерных прило�
 
 ## References
 
-[1] [Smithsonian Institution](https://americanhistory.si.edu/comphist/pr1.pdf)
+[1] [Smithsonian Institution — ENIAC Press Release](https://americanhistory.si.edu/comphist/pr1.pdf)
 [2] [Computer History Museum — Timeline of Computer History](https://www.computerhistory.org/timeline/computers/)
 [3] [University of Pennsylvania — Penn’s ENIAC, the world’s first electronic computer, turns 80](https://penntoday.upenn.edu/news/penns-eniac-worlds-first-electronic-computer-turns-80)
 [4] [Wiley — The Architecture of Computer Hardware, Systems Software, and Networking](https://catalogimages.wiley.com/images/db/pdf/9781119495208.excerpt.pdf#page=22)
