@@ -19,10 +19,10 @@ one of the primary media for long-term computer data storage. [5] [6] [7]
 
 - `1952` IBM 726 magnetic tape drive
 
-IBM announces its first magnetic tape drive, using
-plastic-based magnetic tape. Magnetic tape becomes
-a standard medium for data storage and processing
-in mainframe computers.
+IBM announces its first magnetic tape drive for the IBM 701 computer,
+using plastic-based magnetic tape and vacuum columns for rapid tape
+acceleration and deceleration. Magnetic tape becomes a standard medium
+for data storage and processing in mainframe computers. [5] [6] [8] [9]
 
 - `1956` Жесткий диск IBM 350
 
@@ -466,3 +466,5 @@ Kubernetes и постоянные тома контейнерных прило�
 [5] [Computer History Museum — Timeline of Computer History: Memory & Storage](https://www.computerhistory.org/timeline/memory-storage/)
 [6] [Computer History Museum — 1951: Tape Unit Developed for Data Storage](https://www.computerhistory.org/storageengine/tape-unit-developed-for-data-storage/)
 [7] [U.S. Census Bureau — UNIVAC I](https://www.census.gov/about/history/bureau-history/census-innovations/technology/univac-i.html)
+[8] [IBM — Magnetic Tape](https://www.ibm.com/history/magnetic-tape)
+[9] [R. Bradshaw and C. Schroeder — Fifty Years of IBM Innovation with Information Storage on Magnetic Tape](https://www.ibm-1401.info/history-of-tape.pdf)
