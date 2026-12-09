@@ -27,8 +27,8 @@ function render(markdown) {
             inTimeline = line.slice(3).trim() === 'Timeline';
             current = null;
 
-        } else if (inTimeline && line.startsWith('### ')) {
-            const heading = line.slice(4).trim();
+        } else if (inTimeline && line.startsWith('- ')) {
+            const heading = line.slice(2).trim();
             const match = heading.match(/^(.+?)\s+—\s+(.+)$/);
 
             if (!match) {
