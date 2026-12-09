@@ -12,6 +12,7 @@ function appendInline(element, text) {
 
         if (match[1] !== undefined) {
             const code = document.createElement('code');
+
             code.textContent = match[1];
 
             element.append(code);
@@ -81,12 +82,14 @@ function renderReferences(references) {
     );
 
     for (const [number, reference] of sorted) {
-        const paragraph = document.createElement('p');
+        const row = document.createElement('div');
 
-        paragraph.id = 'reference-' + number;
-        paragraph.style.scrollMarginTop = '24px';
-        paragraph.style.lineHeight = '1.65';
-        paragraph.style.overflowWrap = 'anywhere';
+        row.id = 'reference-' + number;
+        row.style.margin = '0';
+        row.style.padding = '0';
+        row.style.scrollMarginTop = '24px';
+        row.style.lineHeight = '1.5';
+        row.style.overflowWrap = 'anywhere';
 
         const link = document.createElement('a');
 
@@ -95,12 +98,12 @@ function renderReferences(references) {
         link.target = '_blank';
         link.rel = 'noopener noreferrer';
 
-        paragraph.append(
+        row.append(
             document.createTextNode('[' + number + '] '),
             link
         );
 
-        section.append(paragraph);
+        section.append(row);
     }
 
     document.querySelector('footer').before(section);
@@ -118,7 +121,18 @@ function render(markdown) {
     let current = null;
 
     for (const line of lines) {
-        const reference = line.trim().match(
+        const trimmed = line.trim();
+
+        if (trimmed === '## Timeline') {
+            continue;
+        }
+
+        if (trimmed === '## References') {
+            current = null;
+            continue;
+        }
+
+        const reference = trimmed.match(
             /^\[(\d+)\]\s+\[(.+)\]\((https?:\/\/.+)\)$/
         );
 
@@ -158,8 +172,8 @@ function render(markdown) {
         } else if (current) {
             current.body.push(line);
 
-        } else if (line.trim()) {
-            intro.push(line.trim());
+        } else if (trimmed) {
+            intro.push(trimmed);
         }
     }
 
