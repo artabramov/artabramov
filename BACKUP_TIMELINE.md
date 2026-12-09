@@ -126,11 +126,13 @@ includes `dump` for full and incremental file system backups
 and `restor` for data recovery. These utilities establish a
 foundation for UNIX-based backup and recovery practices. [45] [46] [47]
 
-- `1979` Резервный вычислительный центр SunGard
+- `1979` First SunGard disaster recovery center
 
-Открыт первый резервный вычислительный центр SunGard в Филадельфии.
-Организации получают возможность восстанавливать работу систем
-на внешней площадке в случае отказа основной инфраструктуры.
+On January 31, Sun Information Services opens its first SunGard disaster
+recovery center in Philadelphia. Equipped with an IBM 3033 mainframe,
+the facility provides subscribers with guaranteed access to alternative
+computing infrastructure within 24 hours of a disaster notification,
+allowing them to restore business operations. [43] [44] [48]
 
 - `1980` Жесткий диск Seagate ST-506
 
@@ -523,3 +525,4 @@ Kubernetes и постоянные тома контейнерных прило�
 [45] [The Unix Heritage Society — Seventh Edition UNIX](https://www.tuhs.org/cgi-bin/utree.pl?file=V7)
 [46] [Bell Laboratories — UNIX Programmer's Manual, Seventh Edition, Volume 1 (January 1979)](https://bitsavers.org/pdf/att/unix/7th_Edition/UNIX_Programmers_Manual_Seventh_Edition_January_1979_Volume_1_SRI_Reprint_June_1980.pdf#page=83)
 [47] [Bell Laboratories — UNIX Programmer's Manual, Seventh Edition, Volume 2A (January 1979)](https://bitsavers.org/pdf/att/unix/7th_Edition/UNIX_Programmers_Manual_Seventh_Edition_January_1979_Volume_2A_SRI_Reprint_June_1980.pdf#page=21)
+[48] [Sun Information Services — Sungard Advertisement, Datamation (May 1979)](https://bitsavers.computerhistory.org/magazines/Datamation/197905.pdf#page=39)
