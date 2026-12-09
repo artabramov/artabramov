@@ -15,21 +15,18 @@ function render(markdown) {
     const intro = [];
     const events = [];
 
-    let inTimeline = false;
     let current = null;
 
     for (const line of lines) {
         if (line.startsWith('# ')) {
-            document.getElementById('title').textContent = line.slice(2).trim();
-            document.title = line.slice(2).trim();
+            const title = line.slice(2).trim();
 
-        } else if (line.startsWith('## ')) {
-            inTimeline = line.slice(3).trim() === 'Timeline';
-            current = null;
+            document.getElementById('title').textContent = title;
+            document.title = title;
 
-        } else if (inTimeline && line.startsWith('- ')) {
+        } else if (line.startsWith('- ')) {
             const heading = line.slice(2).trim();
-            const match = heading.match(/^(.+?)\s+—\s+(.+)$/);
+            const match = heading.match(/^`([^`]+)`\s+(.+)$/);
 
             if (!match) {
                 throw new Error('Invalid event heading: ' + heading);
@@ -43,10 +40,10 @@ function render(markdown) {
 
             events.push(current);
 
-        } else if (inTimeline && current) {
+        } else if (current) {
             current.body.push(line);
 
-        } else if (!inTimeline && !events.length && line.trim()) {
+        } else if (line.trim()) {
             intro.push(line.trim());
         }
     }
