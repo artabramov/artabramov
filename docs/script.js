@@ -55,7 +55,7 @@ function appendInline(element, text) {
     );
 }
 
-function renderReferences(references) {
+function renderReferences(references, title) {
     const existing = document.getElementById('references');
 
     if (existing) {
@@ -71,11 +71,13 @@ function renderReferences(references) {
     section.id = 'references';
     section.style.marginTop = '48px';
 
-    const heading = document.createElement('h2');
+    if (title) {
+        const heading = document.createElement('h2');
 
-    heading.textContent = 'References';
+        heading.textContent = title;
 
-    section.append(heading);
+        section.append(heading);
+    }
 
     const sorted = [...references.entries()].sort(
         (a, b) => Number(a[0]) - Number(b[0])
@@ -117,18 +119,20 @@ function render(markdown) {
     const intro = [];
     const events = [];
     const references = new Map();
+    const sectionTitles = [];
 
     let current = null;
 
     for (const line of lines) {
         const trimmed = line.trim();
 
-        if (trimmed === '## Timeline') {
-            continue;
-        }
+        if (trimmed.startsWith('## ')) {
+            sectionTitles.push(
+                trimmed.slice(3).trim()
+            );
 
-        if (trimmed === '## References') {
             current = null;
+
             continue;
         }
 
@@ -172,13 +176,28 @@ function render(markdown) {
         } else if (current) {
             current.body.push(line);
 
-        } else if (trimmed) {
+        } else if (trimmed && sectionTitles.length === 0) {
             intro.push(trimmed);
         }
     }
 
     document.getElementById('subtitle').textContent =
         intro.join(' ');
+
+    let sectionHeading = document.getElementById(
+        'section-title'
+    );
+
+    if (!sectionHeading) {
+        sectionHeading = document.createElement('h2');
+        sectionHeading.id = 'section-title';
+
+        document.getElementById('timeline')
+            .before(sectionHeading);
+    }
+
+    sectionHeading.textContent = sectionTitles[0] || '';
+    sectionHeading.hidden = !sectionTitles[0];
 
     if (!events.length) {
         throw new Error('No timeline events found.');
@@ -226,7 +245,10 @@ function render(markdown) {
     document.getElementById('timeline')
         .replaceChildren(fragment);
 
-    renderReferences(references);
+    renderReferences(
+        references,
+        sectionTitles[1] || ''
+    );
 }
 
 (async () => {
