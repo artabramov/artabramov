@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap');
+
 * {
     box-sizing: border-box;
 }
@@ -16,7 +18,7 @@ main {
 }
 
 h1 {
-    font-family: Georgia, serif;
+    font-family: 'Merriweather', serif;
     font-size: clamp(2.5rem, 7vw, 4.5rem);
     line-height: 1.05;
     letter-spacing: -.035em;
@@ -31,7 +33,7 @@ h1 {
 }
 
 h2 {
-    font-family: Georgia, serif;
+    font-family: 'Merriweather', serif;
     font-size: 1.8rem;
     margin: 0 0 28px;
 }
