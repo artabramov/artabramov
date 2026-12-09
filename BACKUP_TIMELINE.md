@@ -13,13 +13,13 @@ the development of the computer data storage industry. [1] [2] [3] [4]
 
 - `1951` UNISERVO magnetic tape drive
 
-The UNISERVO, the first magnetic tape drive for a commercial computer,
-is introduced for the UNIVAC I computer system. Magnetic tape becomes
+The `UNISERVO`, the first magnetic tape drive for a commercial computer,
+is introduced for the `UNIVAC I` computer system. Magnetic tape becomes
 one of the primary media for long-term computer data storage. [5] [6] [7]
 
 - `1952` IBM 726 magnetic tape drive
 
-IBM announces its first magnetic tape drive for the IBM 701 computer,
+IBM announces its first magnetic tape drive for the `IBM 701` computer,
 using plastic-based magnetic tape and vacuum columns for rapid tape
 acceleration and deceleration. Magnetic tape becomes a standard medium
 for data storage and processing in mainframe computers. [5] [6] [8] [9]
@@ -27,14 +27,14 @@ for data storage and processing in mainframe computers. [5] [6] [8] [9]
 - `1956` IBM 350 hard disk drive
 
 The world's first commercial hard disk drive is introduced as part of
-the IBM 305 RAMAC computer system. Random access to data eliminates the
+the `IBM 305 RAMAC` computer system. Random access to data eliminates the
 need for sequential reading characteristic of magnetic tape. [5] [10] [11]
 
 - `1962` IBM 1311 / 1316 removable disk pack
 
-IBM announces the IBM 1311 disk drive with the removable IBM 1316 disk
-pack. The separation of the drive and storage media enables users to
-expand offline storage capacity by exchanging disk packs without
+IBM announces the `IBM 1311` disk drive with the removable `IBM 1316`
+disk pack. The separation of the drive and storage media enables users
+to expand offline storage capacity by exchanging disk packs without
 purchasing additional drives. [5] [12] [13]
 
 - `1964` IBM System/360 mainframe computer family
@@ -48,7 +48,7 @@ different computer models. [14] [15] [16]
 
 IBM begins the development of a flexible magnetic disk, later known as
 the floppy disk. The technology is designed to provide a simple and
-inexpensive way to load microcode into the controller of the IBM 3330
+inexpensive way to load microcode into the controller of the `IBM 3330`
 disk storage system. [17] [18] [19] [20]
 
 - `1971` IBM 23FD 8-inch floppy disk drive
@@ -60,10 +60,10 @@ and storing diagnostic microprograms. [5] [18] [19] [21]
 
 - `1972` 3M DC300 magnetic tape cartridge
 
-3M introduces the DC300 quarter-inch magnetic tape cartridge with two
+3M introduces the `DC300` quarter-inch magnetic tape cartridge with two
 enclosed reels and a continuous drive belt. The cartridge eliminates
 the need for manual tape threading and lays the foundation for the
-subsequent QIC family of tape backup standards. [22] [23] [24] [25]
+subsequent `QIC` family of tape backup standards. [22] [23] [24] [25]
 
 - `1973` Founding of Shugart Associates
 
@@ -73,8 +73,8 @@ disk drives. [18] [26] [27]
 
 - `1973` IBM 3340 Winchester hard disk drive
 
-IBM introduces the 3340 hard disk drive with the sealed, removable
-IBM 3348 data module containing magnetic disks and read/write heads.
+IBM introduces the `IBM 3340` hard disk drive with the sealed, removable
+`IBM 3348` data module containing magnetic disks and read/write heads.
 Low-mass heads with reduced flying height enable higher recording
 density and lay the foundation for subsequent HDD technology. [5] [28] [29]
 
@@ -88,7 +88,7 @@ in early microcomputers. [30] [31] [32]
 
 - `1976` Shugart SA400 5.25-inch floppy disk drive
 
-Shugart Associates introduces the SA400 Minifloppy disk drive,
+Shugart Associates introduces the `SA400 Minifloppy` disk drive,
 developed at the request of Wang Laboratories as a smaller and less
 expensive alternative to 8-inch floppy disk drives. With an initial
 unformatted capacity of approximately 110 KB, the 5.25-inch floppy
@@ -104,8 +104,8 @@ data storage into homes and offices. [2] [36] [37]
 
 - `1978` Apple Disk II floppy disk drive
 
-Apple introduces the Disk II 5.25-inch floppy disk drive for the
-Apple II computer. An innovative controller designed by Steve Wozniak
+Apple introduces the `Disk II` 5.25-inch floppy disk drive for the
+`Apple II` computer. An innovative controller designed by Steve Wozniak
 significantly reduces the cost of the disk storage system. The device
 helps popularize floppy disks as a medium for software distribution
 and personal computer data storage. [38] [39] [40]
@@ -120,7 +120,7 @@ for the commercial disaster recovery industry. [41] [42] [43] [44]
 
 - `1979` UNIX Version 7 backup and archiving utilities
 
-Bell Laboratories releases UNIX Version 7, introducing the `tar`
+Bell Laboratories releases `UNIX Version 7`, introducing the `tar`
 utility for file archiving on magnetic tape. The operating system also
 includes `dump` for full and incremental file system backups
 and `restor` for data recovery. These utilities establish a
@@ -129,82 +129,108 @@ foundation for UNIX-based backup and recovery practices. [45] [46] [47]
 - `1979` First SunGard disaster recovery center
 
 On January 31, Sun Information Services opens its first SunGard disaster
-recovery center in Philadelphia. Equipped with an IBM 3033 mainframe,
+recovery center in Philadelphia. Equipped with an `IBM 3033` mainframe,
 the facility provides subscribers with guaranteed access to alternative
 computing infrastructure within 24 hours of a disaster notification,
 allowing them to restore business operations. [43] [44] [48]
 
-- `1980` Жесткий диск Seagate ST-506
+- `1980` Seagate ST-506 hard disk drive
 
-Представлен первый массовый 5.25-дюймовый жесткий диск для ПК.
-Устройство задает стандарт форм-фактора и интерфейса, делая
-накопители доступными для персональных компьютеров.
+Seagate introduces the `ST-506`, the first 5.25-inch hard disk drive,
+with a formatted capacity of 5 MB. Designed to match the physical
+dimensions of existing floppy disk drives, it facilitates the adoption
+of hard disk storage in personal computers. Its form factor and
+interface become de facto industry standards. [5] [49] [50] [51]
 
-- `1981` Персональный компьютер IBM PC (IBM 5150)
+- `1981` IBM PC (Model 5150) personal computer
 
-Выпущен персональный компьютер с открытой архитектурой.
-Стандартизируются 5.25-дюймовые дискеты как основной носитель
-для распространения ПО и хранения пользовательских данных.
+IBM introduces the `IBM Personal Computer` with an open architecture
+and support for 5.25-inch floppy disk drives with an initial capacity
+of 160 KB per disk. The widespread adoption of IBM-compatible computers
+reinforces the role of floppy disks as a standard medium for software
+distribution and personal computer data storage. [2] [52] [53] [54]
 
-- `1981` 3.5-дюймовая дискета Sony
+- `1981` Sony 3.5-inch floppy disk
 
-Разработан гибкий диск в жестком пластиковом защитном корпусе.
-Формат демонстрирует высокую надежность и закладывает основу
-для нового поколения портативных носителей.
+Sony commercially introduces its 3.5-inch floppy disk and disk drive.
+A rigid plastic enclosure and a sliding metal shutter provide improved
+protection of the magnetic recording surface. The design forms the basis
+of the subsequent industry standard for 3.5-inch removable magnetic
+storage media. [5] [27] [55] [56] [57]
 
-- `1982` Оптический диск CD-DA (Red Book)
+- `1982` Compact Disc Digital Audio (CD-DA)
 
-Утвержден стандарт физического формата цифровых аудиодисков.
-Технология лазерного считывания впоследствии адаптируется
-для хранения компьютерных данных.
+Philips and Sony introduce the `Compact Disc Digital Audio` format
+commercially, based on the jointly developed `Red Book` specification.
+The 120 mm optical disc uses non-contact laser reading and digital
+error correction. The technology lays the foundation for subsequent
+optical computer data storage formats. [58] [59] [60] [61]
 
-- `1983` Компьютер IBM PC/XT
+- `1983` IBM PC/XT (Model 5160) personal computer
 
-Выведен на рынок первый массовый компьютер со встроенным HDD.
-Жесткий диск емкостью 10 МБ становится стандартным устройством
-для размещения операционной системы и рабочих файлов.
+IBM introduces the `PC/XT` with a built-in 10 MB hard disk drive and
+`PC DOS 2.0` supporting hierarchical directories. The computer helps
+establish internal hard disk drives as the standard storage medium
+for operating systems, applications, and user data in personal
+computers. [24] [62]
 
-- `1983` Накопитель Bernoulli Box
+- `1983` Iomega Bernoulli Box removable disk drive
 
-Представлен съемный магнитный накопитель компании Iomega.
-Использование эффекта Бернулли позволяет создавать картриджи
-для хранения и переноса файлов большой емкости.
+Iomega introduces the `Bernoulli Box`, a removable magnetic storage
+system using 10 MB cartridges. The Bernoulli effect keeps the rotating
+flexible disk close to the read/write heads, reducing the risk of head
+crashes. The device combines hard disk storage capacity with removable
+media for data transfer, backup, and archiving. [5] [63] [64] [65]
 
-- `1984` Компьютер Apple Macintosh
+- `1984` Apple Macintosh personal computer
 
-Выпущен первый массовый персональный компьютер с 3.5-дюймовым
-дисководом. Переход на дискеты в твердом корпусе начинает вытеснять
-устаревающие 5.25-дюймовые носители.
+Apple introduces the `Macintosh` with a built-in Sony 3.5-inch floppy
+disk drive and a storage capacity of 400 KB per disk. The commercial
+success of the computer helps popularize the smaller, better-protected
+floppy disk format, contributing to the gradual replacement of 5.25-inch
+floppy disks. [2] [66] [67] [68]
 
-- `1985` Стандарт CD-ROM (Yellow Book)
+- `1985` CD-ROM optical disc format (Yellow Book)
 
-Опубликована спецификация хранения цифровых данных на CD.
-Оптический диск емкостью ~650 МБ становится главным носителем
-для распространения крупного программного обеспечения.
+The `CD-ROM` format, developed jointly by Philips and Sony and defined
+by the `Yellow Book` specification, enters the commercial market.
+Additional error detection and correction mechanisms enable reliable
+storage of computer data. With a capacity of approximately 650 MiB,
+the format becomes widely used for the distribution of software,
+databases, and multimedia content. [58] [69] [70] [71]
 
-- `1986` Интерфейс SCSI-1
+- `1986` Small Computer System Interface (SCSI-1)
 
-Принят официальный стандарт системной шины SCSI.
-Интерфейс обеспечил подключение жестких дисков, ленточных
-накопителей и RAID-массивов к высокопроизводительным серверам.
+ANSI approves the `Small Computer System Interface` standard (X3.131-1986),
+defining an 8-bit parallel bus and command sets for connecting computers
+to hard disk drives, magnetic tape drives, optical drives, and other
+peripheral devices. The standard lays the foundation for interoperable
+storage and backup systems from different manufacturers. [72] [73] [74]
 
-- `1987` 3.5-дюймовая дискета HD (1.44 МБ)
+- `1987` 3.5-inch high-density (HD) floppy disk
 
-Представлена дискета высокой плотности в составе IBM PS/2.
-Формат 1.44 МБ становится финальным стандартом сменных гибких
-дисков для ПК на следующие полтора десятилетия.
+IBM introduces its `Personal System/2` (PS/2) computer family, featuring
+3.5-inch high-density floppy disk drives with a formatted capacity of
+1.44 MB per disk. The format becomes the last widely adopted floppy disk
+standard for personal computers, remaining in common use throughout the
+1990s. [2] [17] [75] [76]
 
-- `1987` Автоматические ленточные библиотеки (Tape Library)
+- `1987` StorageTek 4400 ACS automated tape library
 
-Внедрены массовые роботизированные ленточные библиотеки.
-Автоматическая замена кассет позволяет хранить и архивировать
-большие объемы корпоративных данных без участия оператора.
+Storage Technology announces the `4400 Automated Cartridge System` (ACS).
+Each library module accommodates up to 6,000 magnetic tape cartridges
+with a total capacity of 1.2 TB. Robotic cartridge handling eliminates
+manual tape mounting, enabling large-scale nearline storage and
+automated data archiving. [77] [78] [79]
 
-- `1988` Классификация RAID (Университет Беркли)
+- `1988` RAID architecture and classification
 
-Опубликована фундаментальная статья с описанием уровней RAID 1–5.
-Сформулированы принципы объединения недорогих дисков в единые
-отказоустойчивые и производительные массивы.
+David A. Patterson, Garth Gibson, and Randy H. Katz of the University
+of California, Berkeley, publish their foundational paper on Redundant
+Arrays of Inexpensive Disks (`RAID`). The authors define five RAID levels
+(1–5), comparing different approaches to data redundancy, performance,
+and storage efficiency. The paper stimulates the development of
+commercial fault-tolerant disk storage systems. [80] [81] [82]
 
 - `1988` Ленточный накопитель DLT (Digital Linear Tape)
 
@@ -526,3 +552,37 @@ Kubernetes и постоянные тома контейнерных прило�
 [46] [Bell Laboratories — UNIX Programmer's Manual, Seventh Edition, Volume 1 (January 1979)](https://bitsavers.org/pdf/att/unix/7th_Edition/UNIX_Programmers_Manual_Seventh_Edition_January_1979_Volume_1_SRI_Reprint_June_1980.pdf#page=83)
 [47] [Bell Laboratories — UNIX Programmer's Manual, Seventh Edition, Volume 2A (January 1979)](https://bitsavers.org/pdf/att/unix/7th_Edition/UNIX_Programmers_Manual_Seventh_Edition_January_1979_Volume_2A_SRI_Reprint_June_1980.pdf#page=21)
 [48] [Sun Information Services — Sungard Advertisement, Datamation (May 1979)](https://bitsavers.computerhistory.org/magazines/Datamation/197905.pdf#page=39)
+[49] [Computer History Museum — 1980: Seagate 5.25-inch HDD Becomes PC Standard](https://www.computerhistory.org/storageengine/seagate-5-25-inch-hdd-becomes-pc-standard/)
+[50] [Computer History Museum — ST-506 5MB Hard Disk Drive](https://www.computerhistory.org/revolution/artifact/259/1064)
+[51] [Computer History Museum — Hard Disk Drive Transition for Personal Computers Oral History Panel (2006)](https://archive.computerhistory.org/resources/text/Oral_History/HDD_Transition/HDD_Transition.oral_history.2006.102657960.pdf)
+[52] [IBM — The IBM PC](https://www.ibm.com/history/personal-computer)
+[53] [IBM — Product Announcement: The IBM Personal Computer (August 12, 1981)](https://www.minuszerodegrees.net/5150/doco/IBM%20Product%20Announcement%20-%20IBM%20PC%205150.pdf)
+[54] [European Society for Computer Preservation — IBM PC 5150](https://www.esocop.org/model.php?id=146)
+[55] [Sony — Annual Report 1980](https://www.sony.com/en/SonyInfo/IR/library/ar/8ido18000005fmm3-att/1980-E.pdf#page=5)
+[56] [Computer History Museum — 5.25 and 3.5 Floppy Disk Oral History Panel (2006)](https://archive.computerhistory.org/resources/access/text/2013/05/102657925-05-01-acc.pdf#page=33)
+[57] [BYTE Magazine — September 1983](https://neilrieck.net/misc/pdf/computer-docs/198309_Byte_Magazine_Vol_08-09_Portable_Computers_in_Depth.pdf#page=170)
+[58] [Computer History Museum — 1979: Philips Demonstrates Digital Compact Disc](https://www.computerhistory.org/storageengine/philips-demonstrates-digital-compact-disc/)
+[59] [Sony — Corporate History: Digitizing Music](https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/2-07.html)
+[60] [IEEE Communications Magazine — The Emergence of the Compact Disc (January 2010)](https://www.philips.com/c-dam/corporate/research/technologies/cd/The-Emergence-of-the-Compact-Disc_v2.pdf)
+[61] [Philips and Sony — 1982 Marketing Is Planned for Compact Disc Digital Audio System (May 27, 1981)](https://blogs.loc.gov/now-see-hear/files/2018/05/1982-market-plan.pdf)
+[62] [HomeComputerMuseum — IBM Personal Computer XT (5160)](https://www.homecomputermuseum.nl/en/collectie/ibm/ibm-5160/)
+[63] [Smithsonian Institution — Bernoulli Box Computer Memory Device](https://americanhistory.si.edu/collections/object/nmah_1397468)
+[64] [Iomega — Data Independence, BYTE Magazine (November 1985)](https://www.worldradiohistory.com/Archive-Byte/80s/Byte-1985-11.pdf#page=42)
+[65] [Computer History Museum — Semiconductor Application Markets: Research Newsletters, 1985–1986](https://archive.computerhistory.org/resources/access/text/2013/04/102723444-05-01-acc.pdf#page=251)
+[66] [Apple Computer — Apple Introduces Macintosh Advanced Personal Computer (January 24, 1984)](https://web.stanford.edu/dept/SUL/sites/mac/primary/docs/pr1.html)
+[67] [Apple Computer — Macintosh Advertising Brochure (December 1983)](https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/macintosh/MAC%20128K%20BROCHURE%201983.pdf#page=15)
+[68] [BYTE Magazine — February 1984](https://vintageapple.org/byte/pdf/198402_Byte_Magazine_Vol_09-02_Benchmarks.pdf#page=33)
+[69] [Sony — Annual Report 1983](https://www.sony.com/en/SonyInfo/IR/library/ar/1983-E.pdf#page=8)
+[70] [DECUS — A Brief History of CD ROM (August 1988)](https://bitsavers.computerhistory.org/pdf/dec/decus/DECUS_SIG_Newsletters/DECUS_US_Chapters_SIG_Newsletters_V03_N12_Aug1988.pdf#page=150)
+[71] [Scott Mueller — Upgrading and Repairing PCs, Twentieth Edition](https://ptgmedia.pearsoncmg.com/imprint_downloads/que/bookreg/9780789750006/upgradingandrepairingpcs_20thedition.pdf#page=535)
+[72] [ANSI — Small Computer System Interface (ANSI X3.131-1986)](https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub131.pdf#page=3)
+[73] [Federal Register — Announcing the Standard for Small Computer System Interface (July 16, 1987)](https://www.govinfo.gov/content/pkg/FR-1987-07-16/pdf/FR-1987-07-16.pdf#page=61)
+[74] [T10 Technical Committee — T10 Working Drafts](https://t10.t10.org/drafts.htm)
+[75] [IBM — Personal Computer Seminar Proceedings, Volume 5, Number 3 (May 1987)](https://www.bitsavers.org/pdf/ibm/pc/IBM_Personal_Computer_Seminar_Proceedings/PC_Seminar_V05_N03_198705_MicroChannel_Arch.pdf#page=82)
+[76] [DISK/TREND — 1994 Flexible Disk Drive Report](https://electronicsandbooks.com/edt/manual/Hardware/D/Disk%20Trend/Disk%20Trend%201994%20Flexible%20Disk%20Drives%20c20120724%20%5B164%5D.pdf#page=131)
+[77] [StorageTek — Introducing Nearline, Datamation (March 1, 1987)](https://www.bitsavers.org/magazines/Datamation/Datamation_V33_N05_19870301.pdf#page=3)
+[78] [Computer History Museum — STK 4400 ACS (Automated Cartridge System)](https://s3.computerhistory.org/groups/stk-4400-20121031.pdf)
+[79] [Computer History Museum — Company Backgrounders: Samna–Symantec, 1982–1991](https://archive.computerhistory.org/resources/access/text/2013/04/102723452-05-01-acc.pdf#page=568)
+[80] [University of California, Berkeley — A Case for Redundant Arrays of Inexpensive Disks (RAID), Technical Report UCB/CSD-87-391 (December 1987)](https://www2.eecs.berkeley.edu/Pubs/TechRpts/1987/CSD-87-391.html)
+[81] [David A. Patterson, Garth Gibson and Randy H. Katz — A Case for Redundant Arrays of Inexpensive Disks (RAID), ACM SIGMOD (June 1988)](https://doi.org/10.1145/50202.50214)
+[82] [Computer History Museum — 1988: U.C. Berkeley Paper Catalyses Interest in RAID](https://www.computerhistory.org/storageengine/u-c-berkeley-paper-catalyses-interest-in-raid/)
