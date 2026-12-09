@@ -1,23 +1,136 @@
 function appendInline(element, text) {
-    for (const [i, part] of text.split('`').entries()) {
-        if (i % 2) {
+    const pattern = /`([^`]+)`|\[(\d+)\]/g;
+
+    let lastIndex = 0;
+
+    for (const match of text.matchAll(pattern)) {
+        element.append(
+            document.createTextNode(
+                text.slice(lastIndex, match.index)
+            )
+        );
+
+        if (match[1] !== undefined) {
             const code = document.createElement('code');
-            code.textContent = part;
+            code.textContent = match[1];
+
             element.append(code);
-        } else {
-            element.append(document.createTextNode(part));
+
+        } else if (match[2] !== undefined) {
+            const link = document.createElement('a');
+
+            link.href = '#reference-' + match[2];
+            link.textContent = '[' + match[2] + ']';
+
+            link.addEventListener('click', event => {
+                const target = document.getElementById(
+                    'reference-' + match[2]
+                );
+
+                if (target) {
+                    event.preventDefault();
+
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+
+                    history.replaceState(
+                        null,
+                        '',
+                        link.getAttribute('href')
+                    );
+                }
+            });
+
+            element.append(link);
         }
+
+        lastIndex = match.index + match[0].length;
     }
+
+    element.append(
+        document.createTextNode(text.slice(lastIndex))
+    );
+}
+
+function renderReferences(references) {
+    const existing = document.getElementById('references');
+
+    if (existing) {
+        existing.remove();
+    }
+
+    if (!references.size) {
+        return;
+    }
+
+    const section = document.createElement('section');
+
+    section.id = 'references';
+    section.style.marginTop = '48px';
+
+    const heading = document.createElement('h2');
+
+    heading.textContent = 'References';
+
+    section.append(heading);
+
+    const sorted = [...references.entries()].sort(
+        (a, b) => Number(a[0]) - Number(b[0])
+    );
+
+    for (const [number, reference] of sorted) {
+        const paragraph = document.createElement('p');
+
+        paragraph.id = 'reference-' + number;
+        paragraph.style.scrollMarginTop = '24px';
+        paragraph.style.lineHeight = '1.65';
+        paragraph.style.overflowWrap = 'anywhere';
+
+        const link = document.createElement('a');
+
+        link.href = reference.url;
+        link.textContent = reference.title;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+
+        paragraph.append(
+            document.createTextNode('[' + number + '] '),
+            link
+        );
+
+        section.append(paragraph);
+    }
+
+    document.querySelector('footer').before(section);
 }
 
 function render(markdown) {
-    const lines = markdown.replace(/^\uFEFF/, '').split(/\r?\n/);
+    const lines = markdown
+        .replace(/^\uFEFF/, '')
+        .split(/\r?\n/);
+
     const intro = [];
     const events = [];
+    const references = new Map();
 
     let current = null;
 
     for (const line of lines) {
+        const reference = line.trim().match(
+            /^\[(\d+)\]\s+\[(.+)\]\((https?:\/\/.+)\)$/
+        );
+
+        if (reference) {
+            references.set(reference[1], {
+                title: reference[2],
+                url: reference[3]
+            });
+
+            continue;
+        }
+
         if (line.startsWith('# ')) {
             const title = line.slice(2).trim();
 
@@ -29,7 +142,9 @@ function render(markdown) {
             const match = heading.match(/^`([^`]+)`\s+(.+)$/);
 
             if (!match) {
-                throw new Error('Invalid event heading: ' + heading);
+                throw new Error(
+                    'Invalid event heading: ' + heading
+                );
             }
 
             current = {
@@ -48,7 +163,8 @@ function render(markdown) {
         }
     }
 
-    document.getElementById('subtitle').textContent = intro.join(' ');
+    document.getElementById('subtitle').textContent =
+        intro.join(' ');
 
     if (!events.length) {
         throw new Error('No timeline events found.');
@@ -60,19 +176,32 @@ function render(markdown) {
         const li = document.createElement('li');
 
         const date = document.createElement('div');
+
         date.className = 'date';
         date.textContent = event.date;
 
         const heading = document.createElement('h3');
+
         appendInline(heading, event.title);
 
         li.append(date, heading);
 
-        for (const paragraph of event.body.join('\n').trim().split(/\n\s*\n/)) {
-            if (!paragraph.trim()) continue;
+        const paragraphs = event.body
+            .join('\n')
+            .trim()
+            .split(/\n\s*\n/);
+
+        for (const paragraph of paragraphs) {
+            if (!paragraph.trim()) {
+                continue;
+            }
 
             const p = document.createElement('p');
-            appendInline(p, paragraph.replace(/\s*\n\s*/g, ' '));
+
+            appendInline(
+                p,
+                paragraph.replace(/\s*\n\s*/g, ' ')
+            );
 
             li.append(p);
         }
@@ -80,7 +209,10 @@ function render(markdown) {
         fragment.append(li);
     }
 
-    document.getElementById('timeline').replaceChildren(fragment);
+    document.getElementById('timeline')
+        .replaceChildren(fragment);
+
+    renderReferences(references);
 }
 
 (async () => {
@@ -89,7 +221,7 @@ function render(markdown) {
     try {
         const response = await fetch(
             'https://raw.githubusercontent.com/artabramov/artabramov/master/BACKUP_TIMELINE.md',
-            {cache: 'no-cache'}
+            { cache: 'no-cache' }
         );
 
         if (!response.ok) {
@@ -97,9 +229,11 @@ function render(markdown) {
         }
 
         render(await response.text());
+
         status.hidden = true;
 
     } catch (error) {
-        status.textContent = 'Unable to load timeline: ' + error.message;
+        status.textContent =
+            'Unable to load timeline: ' + error.message;
     }
 })();

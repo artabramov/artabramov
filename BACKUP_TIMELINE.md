@@ -2,24 +2,28 @@
 
 The history of the backup and recovery industry is more than a chronology of technological breakthroughs and corporate milestones. Behind every innovation are people, ideas, decisions, and circumstances that shaped the course of the industry. This project seeks to reconstruct that history through individual stories, with particular emphasis on the firsthand experiences of those who made it possible. Its central mission is to capture and preserve these accounts before they disappear, ensuring that the knowledge and experiences of the people who built the industry remain part of its historical record.
 
-- `1946` Электронный компьютер ENIAC
+## Timeline
 
-Представлен первый электронный цифровой компьютер общего
-назначения. Для ввода и вывода данных используются перфокарты.
-Появление электронных вычислительных систем формирует предпосылки
-для развития индустрии компьютерного хранения данных.
+- `1946` ENIAC electronic computer
 
-- `1951` Магнитная лента UNIVAC I
+The first programmable, general-purpose electronic digital
+computer is publicly unveiled. Punched cards are used for
+data input and output. The emergence of electronic computing
+systems lays the foundation for the development of the
+computer data storage industry. [1] [2] [3] [4]
 
-Представлен коммерческий ленточный накопитель для вычислительной
-системы UNIVAC I. Магнитная лента становится одним из основных
-носителей долговременного хранения компьютерных данных.
+- `1951` UNIVAC I magnetic tape
 
-- `1952` Ленточный накопитель IBM 726
+A commercial magnetic tape drive is introduced for the
+UNIVAC I computer system. Magnetic tape becomes one of
+the primary media for long-term computer data storage.
 
-Выпущен первый ленточный накопитель IBM на базе полимерной магнитной
-ленты. Формируется стандарт использования магнитных лент в мейнфреймах
-для хранения и систематической обработки данных.
+- `1952` IBM 726 magnetic tape drive
+
+IBM announces its first magnetic tape drive, using
+plastic-based magnetic tape. Magnetic tape becomes
+a standard medium for data storage and processing
+in mainframe computers.
 
 - `1956` Жесткий диск IBM 350
 
@@ -453,3 +457,10 @@ Kubernetes и постоянные тома контейнерных прило�
 Представлен корпоративный NVMe SSD Samsung PM1743.
 Пропускная способность интерфейса вновь удваивается,
 позволяя достичь скорости последовательного чтения до 13 ГБ/с.
+
+## References
+
+[1] [Smithsonian Institution](https://americanhistory.si.edu/comphist/pr1.pdf)
+[2] [Computer History Museum — Timeline of Computer History](https://www.computerhistory.org/timeline/computers/)
+[3] [University of Pennsylvania — Penn’s ENIAC, the world’s first electronic computer, turns 80](https://penntoday.upenn.edu/news/penns-eniac-worlds-first-electronic-computer-turns-80)
+[4] [Wiley — The Architecture of Computer Hardware, Systems Software, and Networking](https://catalogimages.wiley.com/images/db/pdf/9781119495208.excerpt.pdf#page=22)
