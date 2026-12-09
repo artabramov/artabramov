@@ -120,10 +120,10 @@ for the commercial disaster recovery industry. [41] [42] [43] [44]
 
 - `1979` UNIX Version 7 backup and archiving utilities
 
-Bell Laboratories releases UNIX Version 7, introducing the <code>tar</code>
+Bell Laboratories releases UNIX Version 7, introducing the `tar`
 utility for file archiving on magnetic tape. The operating system also
-includes <code>dump</code> for full and incremental file system backups
-and <code>restor</code> for data recovery. These utilities establish a
+includes `dump` for full and incremental file system backups
+and `restor` for data recovery. These utilities establish a
 foundation for UNIX-based backup and recovery practices. [45] [46] [47]
 
 - `1979` Резервный вычислительный центр SunGard
