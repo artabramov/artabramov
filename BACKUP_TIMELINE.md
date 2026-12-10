@@ -182,13 +182,23 @@ flexible disk close to the read/write heads, reducing the risk of head
 crashes. The device combines hard disk storage capacity with removable
 media for data transfer, backup, and archiving. [5] [63] [64] [65]
 
+- `1984` DEC TK50 CompacTape magnetic tape drive
+
+Digital Equipment Corporation (DEC) announces the TK50
+tape drive, using half-inch magnetic tape in a single-reel
+CompacTape cartridge with a capacity of 94 MB. Linear
+serpentine recording enables data storage across 22 tracks.
+The technology evolves into Digital Linear Tape (DLT),
+one of the leading enterprise backup tape formats of
+the 1990s. [66] [67] [68] [69]
+
 - `1984` Apple Macintosh personal computer
 
 Apple introduces the `Macintosh` with a built-in Sony 3.5-inch floppy
 disk drive and a storage capacity of 400 KB per disk. The commercial
 success of the computer helps popularize the smaller, better-protected
 floppy disk format, contributing to the gradual replacement of 5.25-inch
-floppy disks. [2] [66] [67] [68]
+floppy disks. [2] [70] [71] [72]
 
 - `1985` CD-ROM optical disc format (Yellow Book)
 
@@ -197,7 +207,7 @@ by the `Yellow Book` specification, enters the commercial market.
 Additional error detection and correction mechanisms enable reliable
 storage of computer data. With a capacity of approximately 650 MiB,
 the format becomes widely used for the distribution of software,
-databases, and multimedia content. [58] [69] [70] [71]
+databases, and multimedia content. [58] [73] [74] [75]
 
 - `1986` Small Computer System Interface (SCSI-1)
 
@@ -205,7 +215,7 @@ ANSI approves the `Small Computer System Interface` standard (X3.131-1986),
 defining an 8-bit parallel bus and command sets for connecting computers
 to hard disk drives, magnetic tape drives, optical drives, and other
 peripheral devices. The standard lays the foundation for interoperable
-storage and backup systems from different manufacturers. [72] [73] [74]
+storage and backup systems from different manufacturers. [76] [77] [78]
 
 - `1987` 3.5-inch high-density (HD) floppy disk
 
@@ -213,7 +223,7 @@ IBM introduces its `Personal System/2` (PS/2) computer family, featuring
 3.5-inch high-density floppy disk drives with a formatted capacity of
 1.44 MB per disk. The format becomes the last widely adopted floppy disk
 standard for personal computers, remaining in common use throughout the
-1990s. [2] [17] [75] [76]
+1990s. [2] [17] [79] [80]
 
 - `1987` StorageTek 4400 ACS automated tape library
 
@@ -221,7 +231,7 @@ Storage Technology announces the `4400 Automated Cartridge System` (ACS).
 Each library module accommodates up to 6,000 magnetic tape cartridges
 with a total capacity of 1.2 TB. Robotic cartridge handling eliminates
 manual tape mounting, enabling large-scale nearline storage and
-automated data archiving. [77] [78] [79]
+automated data archiving. [81] [82] [83]
 
 - `1988` RAID architecture and classification
 
@@ -230,67 +240,79 @@ of California, Berkeley, publish their foundational paper on Redundant
 Arrays of Inexpensive Disks (`RAID`). The authors define five RAID levels
 (1–5), comparing different approaches to data redundancy, performance,
 and storage efficiency. The paper stimulates the development of
-commercial fault-tolerant disk storage systems. [80] [81] [82]
+commercial fault-tolerant disk storage systems. [84] [85] [86]
 
-- `1988` Ленточный накопитель DLT (Digital Linear Tape)
+- `1989` Digital Data Storage (DDS) magnetic tape format
 
-Разработан формат серпентинной магнитной записи CompTape (DLT).
-Технология обеспечивает высокий уровень емкости и скорости,
-становится основным ленточным стандартом 1990-х годов.
+Hewlett-Packard and Sony introduce the `Digital Data Storage` (DDS)
+format, adapting Digital Audio Tape (DAT) technology for computer data
+storage. Using 4 mm magnetic tape and helical scan recording, the
+initial format provides a capacity of 1.3 GB per cartridge without
+compression. DDS becomes a widely adopted backup format for workstations
+and entry-level servers. [87] [88] [89] [90]
 
-- `1989` Стандарт DAT / DDS (Digital Data Storage)
+- `1989` MaynStream backup software and acquisition of Maynard Electronics
 
-Адаптирован формат цифровой аудиоленты для ПК и серверов.
-Компактные картриджи DDS становятся основным стандартом
-резервного копирования серверов начального уровня.
+Archive Corporation acquires Maynard Electronics, a manufacturer of tape
+backup systems and developer of `MaynStream` backup software. Originally
+bundled with tape drives to simplify data backup and recovery, the
+software evolves into a multi-platform backup solution and subsequently
+becomes the foundation of `Backup Exec`. [91] [92] [93] [94]
 
-- `1989` Коммерческое ПО резервного копирования MaynStream
+- `1993` Network Appliance FAServer 400, WAFL, and Snapshot
 
-Развивается семейство программ резервного копирования компании
-Maynard Electronics. Специализированное ПО для ленточных накопителей
-становится основой будущего продукта Backup Exec.
+Network Appliance introduces the `FAServer 400`, a dedicated
+network-attached storage (NAS) appliance providing shared file access
+via NFS and simplified storage administration. The system incorporates
+the `Write Anywhere File Layout` (WAFL) file system, RAID-4, and
+`Snapshot` technology. Read-only, point-in-time copies of the file
+system can be created rapidly without duplicating existing data blocks,
+simplifying data protection and recovery. [95] [96] [97] [98] [99]
 
-- `1992` Снимки файловой системы WAFL (Snapshots)
+- `1993` IBM ADSM centralized backup and archive software
 
-Разработана файловая система WAFL с поддержкой моментальных снимков.
-Технология позволяет фиксировать состояние данных практически
-мгновенно без остановки работы и полного копирования.
+IBM introduces the `ADSTAR Distributed Storage Manager` (ADSM), a
+client-server backup and archive system for heterogeneous computing
+environments. Centralized storage management, policy-based automation,
+and incremental backups simplify enterprise-wide data protection.
+The product subsequently evolves into `IBM Tivoli Storage Manager`
+(TSM). [100] [101] [102] [103]
 
-- `1993` Сетевое хранилище NetApp FAServer 400 (NAS)
+- `1994` EMC SRDF remote data replication
 
-Выпущено специализированное устройство сетевого хранения данных.
-Выделение файлового хранилища в самостоятельное устройство
-упрощает совместный доступ к данным и централизованное управление.
+EMC announces the `Symmetrix Remote Data Facility` (SRDF), a
+storage-based software solution for remote data mirroring between
+Symmetrix disk arrays. Synchronous replication maintains up-to-date
+copies of data at geographically separated sites, enabling rapid
+recovery following a primary site failure. The technology advances
+enterprise disaster recovery and business continuity. [104] [105] [106] [107]
 
-- `1993` Удаленная репликация данных EMC SRDF
+- `1994` Iomega Zip removable disk drive
 
-Представлена технология зеркалирования данных между дисковыми
-массивами Symmetrix. Синхронная репликация позволяет поддерживать
-актуальные копии данных на территориально удаленных площадках.
+Iomega announces the `Zip` drive, using removable magnetic disk
+cartridges with a capacity of 100 MB. Commercial shipments begin
+in March 1995. Offering approximately 70 times the capacity of
+a standard 1.44 MB floppy disk, the device becomes widely used for
+large file transfers, personal computer backup, and data archiving. [108] [109] [110] [111]
 
-- `1993` Система централизованного резервного копирования IBM ADSM
+- `1994` Fibre Channel standard and storage area networks (SAN)
 
-Выпущена клиент-серверная система резервного копирования и
-архивирования данных. Обеспечивается централизованная защита
-разнородных вычислительных систем в корпоративной сети.
+ANSI approves the `Fibre Channel Physical and Signaling Interface`
+standard (X3.230-1994), defining a high-speed serial communication
+technology supporting SCSI and other upper-level protocols. The
+technology lays the foundation for dedicated storage area networks
+(SANs), enabling multiple servers to access shared storage systems
+and facilitating centralized storage management, backup, and disaster
+recovery. [112] [113] [114] [115]
 
-- `1994` Накопитель Iomega Zip
+- `1995` DVD optical disc format
 
-Выпущен сменный магнитный диск большой емкости (100 МБ).
-Устройство широко задействуется для переноса тяжелых файлов
-в условиях емкостных ограничений обычных дискет.
-
-- `1994` Сети хранения данных Fibre Channel (SAN)
-
-Утверждены стандарты высокоскоростной шины Fibre Channel.
-Технология позволяет отделить накопители от серверов
-и сформировать выделенные сети хранения данных.
-
-- `1995` Оптический диск DVD
-
-Принят единый формат оптических дисков высокой емкости (4.7 ГБ).
-Носитель адаптируется для хранения объёмных медиаданных
-и резервирования файловых систем.
+On December 8, Toshiba, Sony, Philips, and other industry participants
+finalize the unified `DVD` optical disc format. A single-sided,
+single-layer disc provides a storage capacity of 4.7 GB. The format
+enables the distribution of large multimedia and software collections.
+Subsequent recordable and rewritable DVD formats provide additional
+options for data backup and archiving. [116] [117] [118] [119]
 
 - `1996` Протокол Rsync
 
@@ -569,20 +591,57 @@ Kubernetes и постоянные тома контейнерных прило�
 [63] [Smithsonian Institution — Bernoulli Box Computer Memory Device](https://americanhistory.si.edu/collections/object/nmah_1397468)
 [64] [Iomega — Data Independence, BYTE Magazine (November 1985)](https://www.worldradiohistory.com/Archive-Byte/80s/Byte-1985-11.pdf#page=42)
 [65] [Computer History Museum — Semiconductor Application Markets: Research Newsletters, 1985–1986](https://archive.computerhistory.org/resources/access/text/2013/04/102723444-05-01-acc.pdf#page=251)
-[66] [Apple Computer — Apple Introduces Macintosh Advanced Personal Computer (January 24, 1984)](https://web.stanford.edu/dept/SUL/sites/mac/primary/docs/pr1.html)
-[67] [Apple Computer — Macintosh Advertising Brochure (December 1983)](https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/macintosh/MAC%20128K%20BROCHURE%201983.pdf#page=15)
-[68] [BYTE Magazine — February 1984](https://vintageapple.org/byte/pdf/198402_Byte_Magazine_Vol_09-02_Benchmarks.pdf#page=33)
-[69] [Sony — Annual Report 1983](https://www.sony.com/en/SonyInfo/IR/library/ar/1983-E.pdf#page=8)
-[70] [DECUS — A Brief History of CD ROM (August 1988)](https://bitsavers.computerhistory.org/pdf/dec/decus/DECUS_SIG_Newsletters/DECUS_US_Chapters_SIG_Newsletters_V03_N12_Aug1988.pdf#page=150)
-[71] [Scott Mueller — Upgrading and Repairing PCs, Twentieth Edition](https://ptgmedia.pearsoncmg.com/imprint_downloads/que/bookreg/9780789750006/upgradingandrepairingpcs_20thedition.pdf#page=535)
-[72] [ANSI — Small Computer System Interface (ANSI X3.131-1986)](https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub131.pdf#page=3)
-[73] [Federal Register — Announcing the Standard for Small Computer System Interface (July 16, 1987)](https://www.govinfo.gov/content/pkg/FR-1987-07-16/pdf/FR-1987-07-16.pdf#page=61)
-[74] [T10 Technical Committee — T10 Working Drafts](https://t10.t10.org/drafts.htm)
-[75] [IBM — Personal Computer Seminar Proceedings, Volume 5, Number 3 (May 1987)](https://www.bitsavers.org/pdf/ibm/pc/IBM_Personal_Computer_Seminar_Proceedings/PC_Seminar_V05_N03_198705_MicroChannel_Arch.pdf#page=82)
-[76] [DISK/TREND — 1994 Flexible Disk Drive Report](https://electronicsandbooks.com/edt/manual/Hardware/D/Disk%20Trend/Disk%20Trend%201994%20Flexible%20Disk%20Drives%20c20120724%20%5B164%5D.pdf#page=131)
-[77] [StorageTek — Introducing Nearline, Datamation (March 1, 1987)](https://www.bitsavers.org/magazines/Datamation/Datamation_V33_N05_19870301.pdf#page=3)
-[78] [Computer History Museum — STK 4400 ACS (Automated Cartridge System)](https://s3.computerhistory.org/groups/stk-4400-20121031.pdf)
-[79] [Computer History Museum — Company Backgrounders: Samna–Symantec, 1982–1991](https://archive.computerhistory.org/resources/access/text/2013/04/102723452-05-01-acc.pdf#page=568)
-[80] [University of California, Berkeley — A Case for Redundant Arrays of Inexpensive Disks (RAID), Technical Report UCB/CSD-87-391 (December 1987)](https://www2.eecs.berkeley.edu/Pubs/TechRpts/1987/CSD-87-391.html)
-[81] [David A. Patterson, Garth Gibson and Randy H. Katz — A Case for Redundant Arrays of Inexpensive Disks (RAID), ACM SIGMOD (June 1988)](https://doi.org/10.1145/50202.50214)
-[82] [Computer History Museum — 1988: U.C. Berkeley Paper Catalyses Interest in RAID](https://www.computerhistory.org/storageengine/u-c-berkeley-paper-catalyses-interest-in-raid/)
+[66] [Digital Equipment Corporation — DIGITAL Computing Timeline](https://archive.computerhistory.org/resources/text/DEC/dec.digital_%28DEC%29_timeline_1957-1997.102630354/timelinetext.htm)
+[67] [Quantum — History of DLTtape Technology](https://www.bitsavers.org/pdf/quantum/DLT/History_of_DLTtape_Technology.pdf)
+[68] [Quantum — DLTtape Handbook](https://oldcomputer.info/media/faq/DLT_handbook.pdf#page=34)
+[69] [Information Processing Society of Japan — Magnetic Tape Units](https://museum.ipsj.or.jp/en/computer/device/magnetic_tape/index.html)
+[70] [Apple Computer — Apple Introduces Macintosh Advanced Personal Computer (January 24, 1984)](https://web.stanford.edu/dept/SUL/sites/mac/primary/docs/pr1.html)
+[71] [Apple Computer — Macintosh Advertising Brochure (December 1983)](https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/macintosh/MAC%20128K%20BROCHURE%201983.pdf#page=15)
+[72] [BYTE Magazine — February 1984](https://vintageapple.org/byte/pdf/198402_Byte_Magazine_Vol_09-02_Benchmarks.pdf#page=33)
+[73] [Sony — Annual Report 1983](https://www.sony.com/en/SonyInfo/IR/library/ar/1983-E.pdf#page=8)
+[74] [DECUS — A Brief History of CD ROM (August 1988)](https://bitsavers.computerhistory.org/pdf/dec/decus/DECUS_SIG_Newsletters/DECUS_US_Chapters_SIG_Newsletters_V03_N12_Aug1988.pdf#page=150)
+[75] [Scott Mueller — Upgrading and Repairing PCs, Twentieth Edition](https://ptgmedia.pearsoncmg.com/imprint_downloads/que/bookreg/9780789750006/upgradingandrepairingpcs_20thedition.pdf#page=535)
+[76] [ANSI — Small Computer System Interface (ANSI X3.131-1986)](https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub131.pdf#page=3)
+[77] [Federal Register — Announcing the Standard for Small Computer System Interface (July 16, 1987)](https://www.govinfo.gov/content/pkg/FR-1987-07-16/pdf/FR-1987-07-16.pdf#page=61)
+[78] [T10 Technical Committee — T10 Working Drafts](https://t10.t10.org/drafts.htm)
+[79] [IBM — Personal Computer Seminar Proceedings, Volume 5, Number 3 (May 1987)](https://www.bitsavers.org/pdf/ibm/pc/IBM_Personal_Computer_Seminar_Proceedings/PC_Seminar_V05_N03_198705_MicroChannel_Arch.pdf#page=82)
+[80] [DISK/TREND — 1994 Flexible Disk Drive Report](https://electronicsandbooks.com/edt/manual/Hardware/D/Disk%20Trend/Disk%20Trend%201994%20Flexible%20Disk%20Drives%20c20120724%20%5B164%5D.pdf#page=131)
+[81] [StorageTek — Introducing Nearline, Datamation (March 1, 1987)](https://www.bitsavers.org/magazines/Datamation/Datamation_V33_N05_19870301.pdf#page=3)
+[82] [Computer History Museum — STK 4400 ACS (Automated Cartridge System)](https://s3.computerhistory.org/groups/stk-4400-20121031.pdf)
+[83] [Computer History Museum — Company Backgrounders: Samna–Symantec, 1982–1991](https://archive.computerhistory.org/resources/access/text/2013/04/102723452-05-01-acc.pdf#page=568)
+[84] [University of California, Berkeley — A Case for Redundant Arrays of Inexpensive Disks (RAID), Technical Report UCB/CSD-87-391 (December 1987)](https://www2.eecs.berkeley.edu/Pubs/TechRpts/1987/CSD-87-391.html)
+[85] [David A. Patterson, Garth Gibson and Randy H. Katz — A Case for Redundant Arrays of Inexpensive Disks (RAID), ACM SIGMOD (June 1988)](https://doi.org/10.1145/50202.50214)
+[86] [Computer History Museum — 1988: U.C. Berkeley Paper Catalyses Interest in RAID](https://www.computerhistory.org/storageengine/u-c-berkeley-paper-catalyses-interest-in-raid/)
+[87] [Sony — Annual Report 1989](https://www.sony.com/en/SonyInfo/IR/library/ar/8ido18000005fm23-att/1989-E.pdf#page=19)
+[88] [Hewlett-Packard Journal — December 1994](https://www.worldradiohistory.com/Archive-Company-Publications/HP-Journal/90s/HPJ-1994-12.pdf#page=6)
+[89] [Sony — DDS: Digital Data Storage](https://pro.sony/s3/cms-static-content/file/56/1237486498856.pdf#page=1)
+[90] [StorageNewsletter — History (1989): Hewlett-Packard First Big Computer Firm to Offer Data-DAT](https://www.storagenewsletter.com/2019/08/01/history-1989-hewlett-packard-first-big-computer-firm-to-offer-data-dat/)
+[91] [Computerwoche — Micro Macro bietet neuen Tape-Streamer an (December 5, 1986)](https://www.computerwoche.de/article/2832895/micro-macro-bietet-neuen-tape-streamer-an.html)
+[92] [Maynard Electronics — MaynStream Tape Backup Advertisement, PC World (January 1988)](https://vintageapple.org/pcworld/pdf/PC_World_8801_January_1988.pdf#page=144)
+[93] [Dataquest — Company Backgrounders: Apple–Cray, 1989–1990](https://archive.computerhistory.org/resources/access/text/2013/04/102723390-05-01-acc.pdf#page=43)
+[94] [StorageNewsletter — The Story of Backup Exec and NetBackup (January 25, 2010)](https://www.storagenewsletter.com/2010/01/25/symantec-backup-exec-netbackup-history/)
+[95] [eWeek — NetApp at 20: 1992–1993 Technology Milestones (June 2012)](https://www.eweek.com/storage/1992-hitz-parade-begins/)
+[96] [Dave Hitz, James Lau and Michael Malcolm — File System Design for an NFS File Server Appliance (USENIX, January 1994)](https://www.usenix.org/conference/usenix-winter-1994-technical-conference/file-system-design-nfs-file-server-appliance)
+[97] [Network Appliance — File System Design for an NFS File Server Appliance, Technical Report 3002, Revision C (March 1995)](https://cs.uwaterloo.ca/~Brecht/courses/702/Possible-Readings/file-systems/netapp-file-system-usenix-1994.pdf#page=10)
+[98] [Jane Majkiewicz — An NFS Server—On a PC?, SunExpert (May 1993)](https://vtda.org/pubs/SunExpert/SunExpert-v04n05-1993-05.pdf#page=20)
+[99] [Network Appliance — Annual Report, Form 10-K (2002)](https://www.sec.gov/Archives/edgar/data/1002047/000089161802003053/f82586e10vk.htm)
+[100] [Luis-Felipe Cabrera, Robert Rees and Wayne Hineman — Applying Database Technology in the ADSM Mass Storage System (1995)](https://www.vldb.org/conf/1995/P597.PDF#page=1)
+[101] [IBM Research — ADSM: A Multi-Platform, Scalable, Backup and Archive Mass Storage System (1995)](https://research.ibm.com/publications/adsm-a-multi-platform-scalable-backup-and-archive-mass-storage-system)
+[102] [IBM Systems Journal — Beyond Backup (2003)](https://www.bitsavers.org/pdf/ibm/IBM_Systems_Journal/422/kaczmarski.pdf)
+[103] [IBM — IBM Storwize Product Name Decoder Ring (2010)](https://www.ibm.com/support/pages/ibm-storwize-product-name-decoder-ring)
+[104] [EMC — Architecture and Computer Storage](https://www.cs.princeton.edu/courses/archive/fall02/cs597A/papers/h749.pdf#page=8)
+[105] [Gil Press — A Very Short History of EMC Corporation (September 2016)](https://tollbit.forbes.com/sites/gilpress/2016/09/06/a-very-short-history-of-emc-corporation/3/)
+[106] [USENIX — Seneca: Remote Mirroring Done Write (2003)](https://www.usenix.org/legacy/event/usenix03/tech/full_papers/full_papers/ji/ji.pdf#page=7)
+[107] [EMC Corporation — Annual Report 1995](https://financialfilings.com/filings/emc-corporation/annual-report/1996/51566703/)
+[108] [DISK/TREND — 1994 Flexible Disk Drive Report](https://electronicsandbooks.com/edt/manual/Hardware/D/Disk%20Trend/Disk%20Trend%201994%20Flexible%20Disk%20Drives%20c20120724%20%5B164%5D.pdf#page=80)
+[109] [DISK/TREND — 1999 Optical and Removable Disk Drive Report](https://www.electronicsandbooks.com/edt/manual/Hardware/D/Disk%20Trend/Disk%20Trend%201999%20Optical%20And%20Removable%20Disk%20Drives%20c20120726%20%5B373%5D.pdf#page=172)
+[110] [Iomega Corporation — Annual Report, Form 10-K (2002)](https://www.sec.gov/Archives/edgar/data/352789/000104746903009856/a2105859z10-k.htm)
+[111] [Iomega Corporation — Annual Report 2003](https://media.corporate-ir.net/media_files/NYS/iom/reports/Iomega_Corporation_2003_Annual_Report.pdf#page=12)
+[112] [ANSI — Fibre Channel Physical and Signaling Interface (ANSI X3.230-1994)](https://webstore.ansi.org/standards/incits/ANSIINCITS2301994R1999)
+[113] [IEEE Computer — Fibre Channel: A Connection to the Future (August 1995)](https://doi.org/10.1109/2.402088)
+[114] [Storage Networking Industry Association — What Is Fibre Channel?](https://www.snia.org/education/what-is-fibre-channel)
+[115] [Fibre Channel Industry Association — Fibre Channel Overview and Standards](https://www.snia.org/node/14500)
+[116] [Toshiba — DVD Format Unification (December 8, 1995)](https://www.global.toshiba/ww/news/corporate/1995/12/pr0802.html)
+[117] [Toshiba Review — Science and Technology Highlights 1996: DVD High-Density Optical Disc](https://www.global.toshiba/content/dam/toshiba/migration/corp/techReviewAssets/tech/review/1996/high96/high1996pdf/9601.pdf#page=1)
+[118] [ECMA — Standard ECMA-267: 120 mm DVD Read-Only Disk, First Edition (December 1997)](https://dev.ecma-international.org/wp-content/uploads/ECMA-267_1st_edition_december_1997.pdf)
+[119] [Range Commanders Council — Multimedia Archiving: Videotape, Compact Disc, Digital Versatile Disc and Blu-ray Disc Media (February 2010)](https://www.trmc.osd.mil/wiki/download/attachments/113019937/462-10_Multimedia%20Archiving%20-%20CD%2C%20DVD%2C%20and%20Blu-ray.pdf?api=v2&modificationDate=1623181169429&version=1#page=19)
