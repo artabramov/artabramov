@@ -1,5 +1,5 @@
 function appendInline(element, text) {
-    const pattern = /`([^`]+)`|\[(\d+)\]/g;
+    const pattern = /`([^`]+)`/g;
 
     let lastIndex = 0;
 
@@ -10,42 +10,11 @@ function appendInline(element, text) {
             )
         );
 
-        if (match[1] !== undefined) {
-            const code = document.createElement('code');
+        const code = document.createElement('code');
 
-            code.textContent = match[1];
+        code.textContent = match[1];
 
-            element.append(code);
-
-        } else if (match[2] !== undefined) {
-            const link = document.createElement('a');
-
-            link.href = '#reference-' + match[2];
-            link.textContent = '[' + match[2] + ']';
-
-            link.addEventListener('click', event => {
-                const target = document.getElementById(
-                    'reference-' + match[2]
-                );
-
-                if (target) {
-                    event.preventDefault();
-
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-
-                    history.replaceState(
-                        null,
-                        '',
-                        link.getAttribute('href')
-                    );
-                }
-            });
-
-            element.append(link);
-        }
+        element.append(code);
 
         lastIndex = match.index + match[0].length;
     }
@@ -55,62 +24,6 @@ function appendInline(element, text) {
     );
 }
 
-function renderReferences(references, title) {
-    const existing = document.getElementById('references');
-
-    if (existing) {
-        existing.remove();
-    }
-
-    if (!references.size) {
-        return;
-    }
-
-    const section = document.createElement('section');
-
-    section.id = 'references';
-    section.style.marginTop = '48px';
-
-    if (title) {
-        const heading = document.createElement('h2');
-
-        heading.textContent = title;
-
-        section.append(heading);
-    }
-
-    const sorted = [...references.entries()].sort(
-        (a, b) => Number(a[0]) - Number(b[0])
-    );
-
-    for (const [number, reference] of sorted) {
-        const row = document.createElement('div');
-
-        row.id = 'reference-' + number;
-        row.style.margin = '0';
-        row.style.padding = '0';
-        row.style.scrollMarginTop = '24px';
-        row.style.lineHeight = '1.5';
-        row.style.overflowWrap = 'anywhere';
-
-        const link = document.createElement('a');
-
-        link.href = reference.url;
-        link.textContent = reference.title;
-        link.target = '_blank';
-        link.rel = 'noopener noreferrer';
-
-        row.append(
-            document.createTextNode('[' + number + '] '),
-            link
-        );
-
-        section.append(row);
-    }
-
-    document.querySelector('footer').before(section);
-}
-
 function render(markdown) {
     const lines = markdown
         .replace(/^\uFEFF/, '')
@@ -118,7 +31,6 @@ function render(markdown) {
 
     const intro = [];
     const events = [];
-    const references = new Map();
     const sectionTitles = [];
 
     let current = null;
@@ -137,13 +49,13 @@ function render(markdown) {
         }
 
         const reference = trimmed.match(
-            /^\[(\d+)\]\s+\[(.+)\]\((https?:\/\/.+)\)$/
+            /^\[(.+)\]\((https?:\/\/.+)\)$/
         );
 
-        if (reference) {
-            references.set(reference[1], {
-                title: reference[2],
-                url: reference[3]
+        if (reference && current) {
+            current.references.push({
+                title: reference[1],
+                url: reference[2]
             });
 
             continue;
@@ -168,7 +80,8 @@ function render(markdown) {
             current = {
                 date: match[1],
                 title: match[2],
-                body: []
+                body: [],
+                references: []
             };
 
             events.push(current);
@@ -239,16 +152,30 @@ function render(markdown) {
             li.append(p);
         }
 
+        if (event.references.length) {
+            const references = document.createElement('div');
+
+            references.className = 'event-references';
+
+            for (const reference of event.references) {
+                const link = document.createElement('a');
+
+                link.href = reference.url;
+                link.textContent = reference.title;
+                link.target = '_blank';
+                link.rel = 'noopener noreferrer';
+
+                references.append(link);
+            }
+
+            li.append(references);
+        }
+
         fragment.append(li);
     }
 
     document.getElementById('timeline')
         .replaceChildren(fragment);
-
-    renderReferences(
-        references,
-        sectionTitles[1] || ''
-    );
 }
 
 (async () => {

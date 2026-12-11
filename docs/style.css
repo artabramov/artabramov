@@ -93,6 +93,23 @@ h3 {
     margin: 0 0 8px;
 }
 
+.event-references {
+    margin-top: 12px;
+    font-size: .85rem;
+    line-height: 1.5;
+}
+
+.event-references a {
+    display: block;
+    color: #6b7280;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.event-references a:hover {
+    text-decoration: underline;
+}
+
 code {
     background: #f3f4f6;
     border-radius: 4px;
