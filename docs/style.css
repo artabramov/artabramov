@@ -17,6 +17,13 @@ main {
     padding: 64px 24px;
 }
 
+.cover-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 0 24px;
+}
+
 h1 {
     font-family: 'Merriweather', serif;
     font-size: clamp(2.5rem, 7vw, 4.5rem);
