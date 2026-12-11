@@ -29,7 +29,7 @@ h1 {
     color: #666;
     font-size: 1.15rem;
     line-height: 1.6;
-    margin: 0 0 48px;
+    margin: 0 0 24px;
 }
 
 h2 {
@@ -85,6 +85,27 @@ h2 {
 h3 {
     font-size: 1.15rem;
     margin: 5px 0 8px;
+}
+
+.author-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    margin: 0 0 48px;
+}
+
+.author-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #6b7280;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.author-links a:hover {
+    color: #000;
 }
 
 .author-links iconify-icon {
