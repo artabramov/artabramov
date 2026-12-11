@@ -102,7 +102,7 @@ h3 {
 .event-references a {
     display: block;
     color: #6b7280;
-    text-decoration: none;
+    text-decoration: underline;
     overflow-wrap: anywhere;
 }
 
