@@ -87,6 +87,10 @@ h3 {
     margin: 5px 0 8px;
 }
 
+.author-links iconify-icon {
+    font-size: 1.5rem;
+}
+
 .timeline p {
     color: #4b5563;
     line-height: 1.65;
