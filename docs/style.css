@@ -22,7 +22,7 @@ h1 {
     font-size: clamp(2.5rem, 7vw, 4.5rem);
     line-height: 1.05;
     letter-spacing: -.035em;
-    margin: 0 0 20px;
+    margin: 0 0 40px;
 }
 
 .subtitle {
@@ -92,7 +92,7 @@ h3 {
     justify-content: center;
     align-items: center;
     gap: 32px;
-    margin: 0 0 48px;
+    margin: 0 0 72px;
 }
 
 .author-links a {
