@@ -1,6 +1,6 @@
 # 80 Years of Data Backup and Recovery
 
-The history of the backup and recovery industry is more than a chronology of technological breakthroughs and corporate milestones. Behind every innovation are people, ideas, decisions, and circumstances that shaped the course of the industry. This project seeks to reconstruct that history through individual stories, with particular emphasis on the firsthand experiences of those who made it possible. Its central mission is to capture and preserve these accounts before they disappear, ensuring that the knowledge and experiences of the people who built the industry remain part of its historical record.
+The history of the backup and recovery industry is more than a chronology of technological breakthroughs and corporate milestones. This project explores the people, ideas, and decisions that shaped the industry, with an emphasis on firsthand accounts. Its purpose is to document and preserve these stories before they are lost, ensuring that the experiences of those who built the industry remain part of its historical record.
 
 ## Timeline
 
