@@ -29,24 +29,12 @@ function render(markdown) {
         .replace(/^\uFEFF/, '')
         .split(/\r?\n/);
 
-    const intro = [];
     const events = [];
-    const sectionTitles = [];
 
     let current = null;
 
     for (const line of lines) {
         const trimmed = line.trim();
-
-        if (trimmed.startsWith('## ')) {
-            sectionTitles.push(
-                trimmed.slice(3).trim()
-            );
-
-            current = null;
-
-            continue;
-        }
 
         const reference = trimmed.match(
             /^\[(.+)\]\((https?:\/\/.+)\)$/
@@ -61,13 +49,7 @@ function render(markdown) {
             continue;
         }
 
-        if (line.startsWith('# ')) {
-            const title = line.slice(2).trim();
-
-            document.getElementById('title').textContent = title;
-            document.title = title;
-
-        } else if (line.startsWith('- ')) {
+        if (line.startsWith('- ')) {
             const heading = line.slice(2).trim();
             const match = heading.match(/^`([^`]+)`\s+(.+)$/);
 
@@ -88,29 +70,8 @@ function render(markdown) {
 
         } else if (current) {
             current.body.push(line);
-
-        } else if (trimmed && sectionTitles.length === 0) {
-            intro.push(trimmed);
         }
     }
-
-    document.getElementById('subtitle').textContent =
-        intro.join(' ');
-
-    let sectionHeading = document.getElementById(
-        'section-title'
-    );
-
-    if (!sectionHeading) {
-        sectionHeading = document.createElement('h2');
-        sectionHeading.id = 'section-title';
-
-        document.getElementById('timeline')
-            .before(sectionHeading);
-    }
-
-    sectionHeading.textContent = sectionTitles[0] || '';
-    sectionHeading.hidden = !sectionTitles[0];
 
     if (!events.length) {
         throw new Error('No timeline events found.');
