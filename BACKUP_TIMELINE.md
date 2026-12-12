@@ -9,10 +9,13 @@ The history of the backup and recovery industry is more than a chronology of tec
 In February 1946, `ENIAC` (Electronic Numerical Integrator and Computer),
 the first programmable, general-purpose electronic digital computer, is
 publicly unveiled. Developed by `John W. Mauchly` and `J. Presper Eckert`
-at the University of Pennsylvania, `ENIAC` uses 20 accumulators, each
-capable of storing a 10-digit decimal number. Punched cards are used
-for data input and output. The emergence of electronic computing lays
-the foundation for the development of the computer data storage industry.
+at the University of Pennsylvania, the project is promoted within the
+U.S. Army by mathematician `Herman Goldstine` and supervised
+administratively by `John G. Brainerd`. ENIAC uses 20 accumulators, each
+capable of storing a 10-digit decimal number. Punched cards are used for
+data input and output, while programs are initially configured through
+cables and switches. The emergence of electronic computing lays the
+foundation for the development of the computer data storage industry.
 
 [U.S. War Department — ENIAC Press Release, February 16, 1946](https://americanhistory.si.edu/comphist/pr1.pdf)
 [Computer History Museum — Timeline of Computer History](https://www.computerhistory.org/timeline/computers/)
