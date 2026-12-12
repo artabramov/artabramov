@@ -17,6 +17,24 @@ main {
     padding: 64px 24px;
 }
 
+a {
+    color: #3366cc;
+    text-decoration: none;
+}
+
+a:visited {
+    color: #795cb2;
+}
+
+a:hover {
+    color: #3056a9;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #233566;
+}
+
 h1 {
     font-family: 'Merriweather', serif;
     font-size: clamp(2.5rem, 7vw, 4.5rem);
@@ -107,13 +125,7 @@ h3 {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    color: #6b7280;
-    text-decoration: none;
     font-size: 1rem;
-}
-
-.author-links a:hover {
-    color: #000;
 }
 
 .author-links iconify-icon {
@@ -134,14 +146,7 @@ h3 {
 
 .event-references a {
     display: block;
-    color: #6b7280;
-    text-decoration: none;
     overflow-wrap: anywhere;
-}
-
-.event-references a:hover {
-    color: #000;
-    text-decoration: underline;
 }
 
 code {
@@ -157,13 +162,4 @@ footer {
     padding-top: 20px;
     color: #666;
     font-size: .85rem;
-}
-
-footer a {
-    color: #6b7280;
-    text-decoration: none;
-}
-
-footer a:hover {
-    color: #000;
 }
