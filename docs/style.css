@@ -125,7 +125,13 @@ h3 {
     display: inline-flex;
     align-items: center;
     gap: 8px;
+    color: #6b7280;
+    text-decoration: none;
     font-size: 1rem;
+}
+
+.author-links a:hover {
+    color: #000;
 }
 
 .author-links iconify-icon {
@@ -146,14 +152,7 @@ h3 {
 
 .event-references a {
     display: block;
-    color: #6b7280;
-    text-decoration: none;
     overflow-wrap: anywhere;
-}
-
-.event-references a:hover {
-    color: #000;
-    text-decoration: underline;
 }
 
 code {
