@@ -101,20 +101,18 @@ computer systems, and physically isolate sensitive data.
 [IBM — Executive Guide to the IBM 1440 Data Processing System (1962)](https://s3data.computerhistory.org/brochures/ibm.1440.1962.102646251.pdf)
 [IBM — IBM 1311 Disk Storage Drive, Systems Reference Library, Form A26-5991-0](https://bitsavers.org/pdf/ibm/dasd/1311/A26-5991-0_IBM_1311_Disk_Storage_Drive.pdf#page=6)
 
-
-
-
 - `1964` IBM System/360 mainframe computer family
 
-On April 7, 1964, `IBM` announces the `System/360` family of mainframe
-computers based on a unified architecture designed under the leadership
-of `Gene Amdahl` and `Fred Brooks`. The adoption of the 8-bit byte,
-compatible I/O channels, and a standardized I/O interface enables
-different computer models to share compatible peripheral devices,
-including magnetic tape and disk drives. This architectural
-standardization facilitates the development of interoperable storage
-systems and reduces the need to replace peripheral equipment when
-upgrading computers.
+On April 7, 1964, IBM announces the **System/360** family of mainframe
+computers, comprising six processor models and 54 peripheral devices.
+Its unified architecture is designed by **Gene Amdahl**, **Gerrit Blaauw**,
+and **Fred Brooks**, with the project led by Brooks. The adoption of the
+8-bit byte, compatible I/O channels, and a standardized I/O interface
+enables different computer models to share compatible peripheral
+devices, including magnetic tape and disk drives. This architectural
+standardization facilitates the emergence of independent peripheral
+manufacturers and  reduces the need to replace storage equipment or
+rewrite software when upgrading computers.
 
 [IBM — The IBM System/360](https://www.ibm.com/history/system-360)
 [IBM — Customer Engineering Announcement: IBM System/360 (1964)](https://s3data.computerhistory.org/brochures/ibm.system-360.1964.102646081.pdf)
@@ -123,14 +121,16 @@ upgrading computers.
 
 - `1967` IBM Minnow project
 
-`IBM` launches `Project Minnow` at its San Jose laboratory, assigning
-`David L. Noble` to lead the development of an inexpensive system for
-loading microcode into the controller of the `IBM 3330` disk storage
-system. The team develops a flexible, magnetically coated Mylar disk
-enclosed in a protective jacket. The project results in the introduction
-of the `IBM 23FD` drive in 1971, laying the foundation for the widespread
-use of floppy disks for data storage, software distribution, and personal
-computer backups.
+In 1967, IBM launches **Project Minnow** at its San Jose laboratory,
+where product manager **Alan Shugart** assigns **David L. Noble** to
+lead the development of an inexpensive system for loading microcode
+into the controller of the **IBM 3330** disk storage system.
+**Warren L. Dalziel** leads the development of the drive, while
+**Ralph Flores** and **Herbert E. Thompson** design a protective jacket
+with a cleaning liner for the flexible magnetic disk. The project results
+in the introduction of the **IBM 23FD** drive in 1971, paving the way
+for the widespread use of floppy disks for data storage, software
+distribution, and personal computer backups.
 
 [IBM — Floppy Disk Storage](https://www.ibm.com/history/floppy-disk)
 [Computer History Museum — 1971: Floppy Disk Loads Mainframe Computer Data](https://www.computerhistory.org/storageengine/floppy-disk-loads-mainframe-computer-data/)
@@ -141,13 +141,15 @@ computer backups.
 
 - `1971` IBM 23FD 8-inch floppy disk drive
 
-`IBM` ships the world's first commercial floppy disk drive, the `IBM 23FD`,
-developed under `Project Minnow`. The drive uses removable, read-only
-8-inch magnetic disks with a storage capacity of approximately 80 KB,
-equivalent to about 3,000 punched cards. It is used for loading control
-programs, retaining backup copies of microcode, and storing diagnostic
-microprograms. The technology introduces an inexpensive and portable
-random-access storage medium.
+IBM ships the world's first commercial floppy disk drive, the **IBM 23FD**,
+developed under Project Minnow by a team led by **David L. Noble**,
+with **Warren L. Dalziel** as the lead inventor of the drive. The drive
+uses removable, read-only 8-inch magnetic disks with a storage capacity
+of approximately 80 KB, equivalent to about 3,000 punched cards.
+It is used for loading control programs, retaining backup copies of
+microcode, and storing diagnostic microprograms. The technology
+introduces an inexpensive and portable random-access storage medium,
+offering a practical alternative to punched cards and paper tape.
 
 [Computer History Museum — Timeline of Computer History: Memory & Storage](https://www.computerhistory.org/timeline/memory-storage/)
 [Computer History Museum — 1971: Floppy Disk Loads Mainframe Computer Data](https://www.computerhistory.org/storageengine/floppy-disk-loads-mainframe-computer-data/)
