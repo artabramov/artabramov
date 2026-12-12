@@ -6,16 +6,16 @@ The history of the backup and recovery industry is more than a chronology of tec
 
 - `1946` ENIAC electronic computer
 
-In February 1946, **ENIAC** (Electronic Numerical Integrator and Computer),
-the first programmable, general-purpose electronic digital computer, is
-publicly unveiled. Developed by **John W. Mauchly** and **J. Presper Eckert**
-at the University of Pennsylvania, the project is promoted within the
-U.S. Army by mathematician **Herman Goldstine** and supervised
-administratively by **John G. Brainerd**. ENIAC uses 20 accumulators, each
-capable of storing a 10-digit decimal number. Punched cards are used for
-data input and output, while programs are initially configured through
-cables and switches. The emergence of electronic computing lays the
-foundation for the development of the computer data storage industry.
+In February 1946, **ENIAC** (Electronic Numerical Integrator and
+Computer), the first programmable, general-purpose electronic digital
+computer, is publicly unveiled. Developed by **John W. Mauchly** and
+**J. Presper Eckert** at the University of Pennsylvania, the project is
+promoted within the U.S. Army by mathematician **Herman Goldstine** and
+supervised administratively by **John G. Brainerd**. ENIAC uses 20
+accumulators, each capable of storing a 10-digit decimal number. Punched
+cards are used for data input and output, while programs are initially
+configured through cables and switches. The era of electronic computing
+begins.
 
 [U.S. War Department — ENIAC Press Release, February 16, 1946](https://americanhistory.si.edu/comphist/pr1.pdf)
 [Computer History Museum — Timeline of Computer History](https://www.computerhistory.org/timeline/computers/)
@@ -25,13 +25,16 @@ foundation for the development of the computer data storage industry.
 
 - `1951` UNISERVO magnetic tape drive
 
-The `UNISERVO`, the first magnetic tape drive for a commercial computer,
-is introduced by `Remington Rand` for the `UNIVAC I` computer system.
-Originally developed by the `Eckert-Mauchly Computer Corporation`, the
-drive uses half-inch-wide nickel-plated phosphor-bronze tape and achieves
-a transfer rate of approximately 7,200 characters per second. Magnetic
-tape emerges as an alternative to punched cards and subsequently becomes
-a major medium for data storage, backup, and archiving.
+The **UNISERVO**, the first magnetic tape drive for a commercial
+computer, is introduced by Remington Rand for the **UNIVAC I** computer
+system. Development begins at the Eckert-Mauchly Computer Corporation,
+founded by **John W. Mauchly** and **J. Presper Eckert**. The drive uses
+half-inch-wide nickel-plated phosphor-bronze tape and achieves an
+effective transfer rate of approximately 7,200 characters per second.
+A single reel can store up to 1,440,000 decimal digits. Magnetic tape
+emerges as an alternative to punched cards and subsequently becomes
+a major medium for data storage, backup, and archiving. UNISERVO lays
+the technological foundation for modern data backup and recovery.
 
 [Computer History Museum — Timeline of Computer History: Memory & Storage](https://www.computerhistory.org/timeline/memory-storage/)
 [Computer History Museum — 1951: Tape Unit Developed for Data Storage](https://www.computerhistory.org/storageengine/tape-unit-developed-for-data-storage/)
@@ -41,13 +44,16 @@ a major medium for data storage, backup, and archiving.
 
 - `1952` IBM 726 magnetic tape drive
 
-On May 21, 1952, `IBM` announces its first magnetic tape drive, the
-`IBM 726`, alongside the `IBM 701` computer. Unlike the UNISERVO, the
-drive uses lightweight, oxide-coated plastic tape. Vacuum columns,
-developed by engineers `James A. Weidenhammer` and `Walter S. Buslik`,
-enable rapid tape acceleration and deceleration without damaging the
-medium. This innovation helps establish magnetic tape as a standard
-medium for mainframe data storage, backup, and archiving.
+On May 21, 1952, IBM announces its first magnetic tape drive, the
+**IBM 726**, alongside the **IBM 701** computer. The transition to
+magnetic tape is supported by IBM executive vice president
+**Thomas J. Watson Jr.** despite internal opposition. Unlike the
+UNISERVO, the drive uses lightweight, oxide-coated plastic tape
+developed by 3M to IBM specifications. Vacuum columns, developed by
+engineers **James A. Weidenhammer** and **Walter S. Buslik**, enable
+rapid tape acceleration and deceleration without damaging the medium.
+This innovation helps establish magnetic tape as a standard medium
+for mainframe data storage, backup, and archiving.
 
 [Computer History Museum — Timeline of Computer History: Memory & Storage](https://www.computerhistory.org/timeline/memory-storage/)
 [Computer History Museum — 1951: Tape Unit Developed for Data Storage](https://www.computerhistory.org/storageengine/tape-unit-developed-for-data-storage/)
@@ -59,14 +65,16 @@ medium for mainframe data storage, backup, and archiving.
 
 - `1956` IBM 350 hard disk drive
 
-On September 4, 1956, `IBM` announces the `IBM 305 RAMAC` (Random Access
-Method of Accounting and Control) computer system, featuring the `IBM 350`,
-the world's first commercial hard disk drive. Developed by a team led by
-`Reynold B. Johnson` at San Jose laboratory, the drive stores five
-million characters on 50 magnetic disks, each 24 inches in diameter.
-Unlike magnetic tape, it provides direct access to stored data without
-sequential reading, laying the foundation for the modern disk storage
-industry.
+On September 4, 1956, IBM announces the **IBM 305 RAMAC** (Random Access
+Method of Accounting and Control) computer system, featuring the
+**IBM 350**, the world's first commercial hard disk drive. Developed
+by a team led by **Reynold B. Johnson** at IBM's San Jose laboratory,
+the drive builds upon earlier magnetic disk storage concepts proposed
+by **Jacob Rabinow**. It stores five million characters on 50 magnetic
+disks, each 24 inches in diameter, rotating at 1,200 revolutions per
+minute. Unlike magnetic tape, it provides direct access to stored data
+in less than a second on average, laying the foundation for the modern
+disk storage industry.
 
 [Computer History Museum — Timeline of Computer History: Memory & Storage](https://www.computerhistory.org/timeline/memory-storage/)
 [IBM — RAMAC](https://www.ibm.com/history/ramac)
@@ -76,20 +84,25 @@ industry.
 
 - `1962` IBM 1311 / 1316 removable disk pack
 
-In October 1962, `IBM` announces the `IBM 1311` disk drive with the
-removable `IBM 1316` disk pack. Developed by a team led by `Jack Harker`
-at San Jose laboratory, the disk pack contains six 14-inch magnetic
-disks and stores two million characters in its standard format.
-Interchangeable disk packs combine random access with the portability
-and offline storage capabilities of magnetic tape, allowing users to
-expand storage capacity, transfer data between computer systems, and
-physically isolate sensitive data.
+In October 1962, IBM announces the **IBM 1311** disk drive with the
+removable **IBM 1316** disk pack. Development begins in 1959 at IBM's
+San Jose laboratory under the direction of **Lou Stevens**, with
+**Jack Harker** leading a team that includes **Jim Carothers**,
+**Jack Clemens**, and **Erik Solyst**. The disk pack contains six
+14-inch magnetic disks and stores two million characters across ten
+recording surfaces. Interchangeable disk packs combine random access
+with the portability and offline storage capabilities of magnetic tape,
+allowing users to expand storage capacity, transfer data between
+computer systems, and physically isolate sensitive data.
 
 [Computer History Museum — Timeline of Computer History: Memory & Storage](https://www.computerhistory.org/timeline/memory-storage/)
 [Computer History Museum — 1962: Disk Packs Offer Portability & Security](https://www.computerhistory.org/storageengine/disk-packs-offer-portability-security/)
 [Computer History Museum — Oral History of IBM 1311 and 2311 Disk Drive Panel](https://archive.computerhistory.org/resources/text/Oral_History/IBM_1311_2311/IBM_1311_2311.oral_history.2005.102657931.pdf)
 [IBM — Executive Guide to the IBM 1440 Data Processing System (1962)](https://s3data.computerhistory.org/brochures/ibm.1440.1962.102646251.pdf)
 [IBM — IBM 1311 Disk Storage Drive, Systems Reference Library, Form A26-5991-0](https://bitsavers.org/pdf/ibm/dasd/1311/A26-5991-0_IBM_1311_Disk_Storage_Drive.pdf#page=6)
+
+
+
 
 - `1964` IBM System/360 mainframe computer family
 
