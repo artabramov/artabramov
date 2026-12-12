@@ -146,7 +146,14 @@ h3 {
 
 .event-references a {
     display: block;
+    color: #6b7280;
+    text-decoration: none;
     overflow-wrap: anywhere;
+}
+
+.event-references a:hover {
+    color: #000;
+    text-decoration: underline;
 }
 
 code {
