@@ -1,5 +1,5 @@
 function appendInline(element, text) {
-    const pattern = /`([^`]+)`/g;
+    const pattern = /`([^`]+)`|\*\*(.+?)\*\*|\*([^*]+)\*/g;
 
     let lastIndex = 0;
 
@@ -10,11 +10,27 @@ function appendInline(element, text) {
             )
         );
 
-        const code = document.createElement('code');
+        if (match[1] !== undefined) {
+            const code = document.createElement('code');
 
-        code.textContent = match[1];
+            code.textContent = match[1];
 
-        element.append(code);
+            element.append(code);
+
+        } else if (match[2] !== undefined) {
+            const strong = document.createElement('strong');
+
+            strong.textContent = match[2];
+
+            element.append(strong);
+
+        } else if (match[3] !== undefined) {
+            const em = document.createElement('em');
+
+            em.textContent = match[3];
+
+            element.append(em);
+        }
 
         lastIndex = match.index + match[0].length;
     }
