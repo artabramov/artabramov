@@ -205,6 +205,30 @@ the technological foundation for subsequent hard disk drives.
 [Computer History Museum — Oral History Panel on IBM 3340 and 3350 Disk Drives (2004)](https://archive.computerhistory.org/resources/text/Oral_History/IBM_3340_3350/3340_3350.oral_history.2004.102657933.pdf)
 [R. B. Mulvany — Engineering Design of a Disk Storage Facility with Data Modules, IBM Journal of Research and Development (November 1974)](http://bitsavers.informatik.uni-stuttgart.de/pdf/ibm/IBM_Journal_of_Research_and_Development/186/ibmrd1806D.pdf)
 
+- `1974` IBM 3850 Mass Storage System
+
+In October 1974, IBM announces the **IBM 3850 MSS** (Mass
+Storage System), developed at its Boulder laboratory in
+Colorado under the code name Comanche. The system combines
+robotic magnetic tape storage with IBM 3330 disk drives,
+providing up to 472 GB of storage in its largest configuration.
+Cylindrical cartridges, each storing 50 MB of data using
+helical scan recording, are housed in hexagonal honeycomb
+storage bins and retrieved automatically by robotic mechanisms.
+Data is transparently transferred between tape cartridges
+and disk drives through staging and destaging operations,
+presenting applications with virtual disk volumes. The system
+pioneers storage virtualization and automated hierarchical
+storage, laying the foundation for subsequent nearline
+storage systems and virtual tape libraries.
+
+[IBM — Introduction to the IBM 3850 Mass Storage System (MSS), GA32-0028-2 (July 1975)](https://vtda.org/docs/computing/IBM/Mainframe/Hardware/DataStor/GA32-0028-2_Intro3850MassStorage_Jul75.pdf)
+[R. Bradshaw and C. Schroeder — Fifty Years of IBM Innovation with Information Storage on Magnetic Tape (2003)](https://www.ibm-1401.info/history-of-tape.pdf#page=5)
+[Computer History Museum — 1962: Bulk Storage Systems Add Low-Cost Capacity](https://www.computerhistory.org/storageengine/bulk-storage-systems-add-low-cost-capacity/)
+[Computer History Museum — IBM 3850 Mass Storage System](https://www.computerhistory.org/revolution/memory-storage/8/258/1031)
+[Columbia University — The IBM 3850 Mass Storage System](https://www.cc.columbia.edu/cu/computinghistory/mss.html)
+[Computer History Museum — Masstor Systems Corporation](https://archive.computerhistory.org/resources/access/text/2017/02/102770546-05-01-acc.pdf#page=2)
+
 - `1975` Kansas City Standard for audio cassette data storage
 
 On November 7–8, 1975, a provisional standard for recording digital
@@ -276,25 +300,6 @@ distribution, file management, and personal data backups.
 [Steven Weyhrich — Apple II History: The Disk II](https://www.apple2history.org/history/ah05/)
 [Stephen G. Wozniak — US Patent 4210959: Controller for Magnetic Disc, Recorder, or the Like (1980)](https://patents.google.com/patent/US4210959A/en)
 
-- `1978` SunGard commercial disaster recovery services
-
-Sun Information Services, the data processing subsidiary of Sun Co.
-and predecessor of SunGard, introduces commercial disaster recovery
-services in response to demand from a group of Philadelphia businesses.
-Under the leadership of **John Ryan**, the company adapts its existing
-internal contingency plan, based on off-site storage of backup tapes,
-into a subscription-based service guaranteeing access to an alternative
-computing facility within 24 hours of a disaster. The first recovery
-center opens in Philadelphia on January 31, 1979, equipped with an
-**IBM System/370 Model 158** mainframe. This initiative pioneers the
-commercial hot-site model and lays the foundation for the disaster
-recovery services industry.
-
-[Sun Information Services — Sungard Advertisement, Datamation (November 1978)](https://www.bitsavers.org/magazines/Datamation/19781101.pdf#page=64)
-[Computer History Museum — Oral History of James Mann (2002)](https://archive.computerhistory.org/resources/text/Oral_History/Mann_James/1027020048.05.01.acc.pdf#page=19)
-[International Directory of Company Histories — SunGard Data Systems Inc.](https://www.referenceforbusiness.com/history2/89/SunGard-Data-Systems-Inc.html)
-[Public Safety Canada — SunGard & STM Disaster Recovery Services (1989)](https://www.publicsafety.gc.ca/lbrr/archives/hf%205548.37%20r47%201989-eng.pdf#page=68)
-
 - `1978` IBM Hierarchical Storage Manager
 
 On March 31, 1978, IBM releases **HSM** (Hierarchical Storage Manager)
@@ -334,21 +339,30 @@ archiving, and recovery practices.
 
 - `1979` First SunGard disaster recovery center
 
-On January 31, 1979, Sun Information Services opens its first SunGard
-disaster recovery center in Philadelphia. Initially equipped with an
-**IBM System/370 Model 158** mainframe, the facility offers **IBM 3033**
-computing services by May 1979. Subscribers are guaranteed access to
-an operational computing environment within 24 hours of notification,
-with a four-hour option also available. Customers can restore data
-from backup tapes and resume operations using their own personnel
-and previously tested programs. The service attracts 80 subscribers
-within its first year, demonstrating the commercial viability of
-the disaster recovery hot-site model.
+Sun Information Services, the data processing subsidiary of Sun Co.
+and predecessor of SunGard, introduces commercial disaster recovery
+services in response to demand from a group of Philadelphia businesses.
+Under the leadership of **John Ryan**, the company adapts its existing
+internal contingency plan, based on off-site storage of backup tapes,
+into a subscription-based service. On January 31, 1979, the company
+opens its first disaster recovery center in Philadelphia, initially
+equipped with an **IBM System/370 Model 158** mainframe and offering
+**IBM 3033** computing services by May 1979. Subscribers are guaranteed
+access to an operational computing environment within 24 hours of
+notification, with a four-hour option also available. Customers can
+restore data from backup tapes and resume operations using their own
+personnel and previously tested programs. The service attracts 80
+subscribers within its first year, demonstrating the commercial
+viability of the hot-site model and laying the foundation for the
+disaster recovery services industry.
 
+[Sun Information Services — Sungard Advertisement, Datamation (November 1978)](https://www.bitsavers.org/magazines/Datamation/19781101.pdf#page=64)
+[Computer History Museum — Oral History of James Mann (2002)](https://archive.computerhistory.org/resources/text/Oral_History/Mann_James/1027020048.05.01.acc.pdf#page=19)
 [International Directory of Company Histories — SunGard Data Systems Inc.](https://www.referenceforbusiness.com/history2/89/SunGard-Data-Systems-Inc.html)
 [Public Safety Canada — SunGard & STM Disaster Recovery Services (1989)](https://www.publicsafety.gc.ca/lbrr/archives/hf%205548.37%20r47%201989-eng.pdf#page=68)
 [Sun Information Services — Sungard Advertisement, Datamation (May 1979)](https://bitsavers.computerhistory.org/magazines/Datamation/197905.pdf#page=39)
 [Sun Information Services — Sungard Advertisement, Datamation (May 1980)](https://bitsavers.computerhistory.org/magazines/Datamation/198005.pdf#page=195)
+
 
 - `1980` Seagate ST-506 hard disk drive
 
@@ -469,24 +483,6 @@ backup, and archiving.
 [Iomega — US Patent 4400748: Flexible Magnetic Disk Drive Using a Rigid Cartridge (August 23, 1983)](https://uspto.report/patent/grant/4400748)
 [Randall C. Bauck, S. Peter Kleczkowski and Anton J. Radman — US Patent 4400748: Flexible Magnetic Disk Drive Using a Rigid Cartridge (Original Patent Document)](https://patentimages.storage.googleapis.com/d5/91/e4/3575362a734698/US4400748.pdf)
 
-- `1984` DEC TK50 CompacTape magnetic tape drive
-
-In February 1984, DEC (Digital Equipment Corporation) announces the
-**TK50** magnetic tape drive, developed by an engineering team led by
-**Fred Hertrick**. Designed to fit a standard 5.25-inch drive bay,
-the drive uses 600 feet of half-inch magnetic tape in a single-reel
-**CompacTape** cartridge with a capacity of 94 MB. Automatic tape
-threading, linear serpentine recording across 22 tracks, and
-read-after-write verification with automatic rewriting of defective
-data blocks improve reliability and ease of use. Introduced with
-the MicroVAX II in 1985, the technology evolves into **DLT**
-(Digital Linear Tape), one of the leading enterprise backup tape
-formats of the 1990s.
-
-[Digital Equipment Corporation — DIGITAL Computing Timeline](https://archive.computerhistory.org/resources/text/DEC/dec.digital_%28DEC%29_timeline_1957-1997.102630354/timelinetext.htm)
-[Quantum — DLTtape Handbook](https://oldcomputer.info/media/faq/DLT_handbook.pdf#page=33)
-[Digital Equipment Corporation — The TK50 Cartridge Tape Drive, Digital Technical Journal (March 1986)](https://bitsavers.trailing-edge.com/pdf/dec/dtj/dtj_v01-02_mar1986.pdf#page=87)
-
 - `1984` Apple Macintosh personal computer
 
 On January 24, 1984, Apple Computer introduces the **Macintosh** with
@@ -506,6 +502,52 @@ the gradual replacement of 5.25-inch floppy disks.
 [Andy Hertzfeld — Quick, Hide In This Closet! (1983)](https://www.folklore.org/StoryView.py?project=Macintosh&story=Hide_Under_This_Desk.txt)
 [Computer History Museum — MacPaint Oral History (2004)](https://archive.computerhistory.org/resources/access/text/2013/05/102658007-05-01-acc.pdf#page=44)
 [IEEE — Milestone Proposal: Introduction of the Apple Macintosh Computer, 1984](https://ieeemilestones.ethw.org/Milestone-Proposal%3AIntroduction_of_the_Apple_Macintosh_Computer%2C_1984)
+
+- `1984` DEC TK50 CompacTape magnetic tape drive
+
+In February 1984, DEC (Digital Equipment Corporation) announces the
+**TK50** magnetic tape drive, based on a tape format developed by
+**Fred Hertrick** under contract to DEC. **Guenter E. Schneider**
+contributes to the drive design, while **Steven E. Boone** supervises
+the engineering work on its controller. Designed to fit a standard
+5.25-inch drive bay, the drive uses 600 feet of half-inch magnetic
+tape in a single-reel **CompacTape** cartridge with a capacity of
+94 MB. Automatic tape threading, linear serpentine recording across
+22 tracks, and read-after-write verification with automatic rewriting
+of defective data blocks improve reliability and ease of use.
+Introduced with the MicroVAX II in 1985, the technology evolves
+into **DLT** (Digital Linear Tape), one of the leading enterprise
+backup tape formats of the 1990s.
+
+[Digital Equipment Corporation — DIGITAL Computing Timeline](https://archive.computerhistory.org/resources/text/DEC/dec.digital_%28DEC%29_timeline_1957-1997.102630354/timelinetext.htm)
+[Quantum — DLTtape Handbook](https://oldcomputer.info/media/faq/DLT_handbook.pdf#page=33)
+[Computer History Museum — 1997: Tape Storage Thrives in Archival Applications](https://www.computerhistory.org/storageengine/tape-storage-thrives-in-archival-applications/)
+[Steven E. Boone and Guenter E. Schneider — The TK50 Cartridge Tape Drive, Digital Technical Journal (March 1986)](https://bitsavers.trailing-edge.com/pdf/dec/dtj/dtj_v01-02_mar1986.pdf#page=87)
+
+- `1984` IBM 3480 magnetic tape cartridge
+
+On March 22, 1984, IBM announces the **IBM 3480** Magnetic
+Tape Subsystem, replacing traditional open-reel magnetic
+tape with compact, single-reel cartridges. The cartridge
+and tape transport mechanism are developed with contributions
+from **D. J. Winarski**, **W. W. Chow**, **J. G. Bullock**,
+**F. B. Froehlich**, and **T. G. Osterday**. Using half-inch
+magnetic tape and thin-film magnetoresistive heads, the drive
+records 18 parallel tracks, providing a storage capacity of
+200 MB per cartridge and a data transfer rate of 3 MB/s.
+Automatic tape threading and a protective cartridge enclosure
+improve reliability and simplify media handling. The format
+becomes an industry standard, facilitating the development
+of automated tape libraries for enterprise data storage,
+backup, and archiving.
+
+[IBM — Magnetic Tape](https://www.ibm.com/history/magnetic-tape)
+[Computer History Museum — 1984: Tape Cartridge Improves Ease of Use](https://www.computerhistory.org/storageengine/tape-cartridge-improves-ease-of-use/)
+[Computer History Museum — IBM 3480 Tape Cartridge (200 MB)](https://www.computerhistory.org/revolution/memory-storage/8/258/1038)
+[IBM — IBM 3480 Magnetic Tape Subsystem: Introduction, GA32-0041-03 (September 1986)](https://www.bitsavers.org/pdf/ibm/3480/GA32-0041-03_IBM_3480_Introduction_Sep86.pdf)
+[IBM — IBM Tape Library Guide for Open Systems](https://www.redbooks.ibm.com/redbooks/pdfs/sg245946.pdf#page=43)
+[The Centre for Computing History — IBM Introduces the 3480 Cartridge Tape System (March 22, 1984)](https://www.computinghistory.org.uk/det/6033/IBM-introduces-the-3480-cartridge-tape-system/)
+[NIST — Special Publication 500-199: The 3480 Type Tape Cartridge](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication500-199.pdf)
 
 - `1985` CD-ROM optical disc format
 
@@ -608,6 +650,55 @@ backup and recovery solutions.
 [Linux Just 4 U — History of NetBackup (June 4, 2014)](https://linuxjust4u.com/storage/netbackup/history-netbackup/)
 [TechTarget — Veritas NetBackup (Symantec NetBackup)](https://www.techtarget.com/news/Veritas-NetBackup-Symantec-NetBackup/845914/)
 
+- `1987` Exabyte 8 mm magnetic tape drive
+
+In November 1987, Exabyte Corporation, founded on June 5,
+1985, by **Juan A. Rodriguez** and former StorageTek engineers,
+introduces the **EXB-8200** magnetic tape drive. Developed
+by adapting Sony's 8 mm consumer video recording technology
+for computer data storage, the drive uses helical scan
+recording with rotating read/write heads. Packaged in a
+standard 5.25-inch form factor, it provides approximately
+2.3 GB of uncompressed storage capacity per cartridge
+and a sustained data transfer rate of 246 KB/s.
+An integrated SCSI controller, read-after-write verification,
+and onboard error correction facilitate reliable, unattended
+backup operations. The combination of high recording density
+and inexpensive removable media makes 8 mm magnetic tape
+a widely adopted backup medium for UNIX workstations,
+minicomputers, and networked servers.
+
+[Exabyte Corporation — EXB-8200 8mm Cartridge Tape Subsystem (August 1988)](https://vtda.org/docs/computing/Exabyte/MKT-001-02_EXB-2000_8MM_Tape_Subsystem_Aug88.pdf)
+[Exabyte Corporation — EXB-8200 Theory of Operations](https://bitsavers.trailing-edge.com/pdf/exabyte/8200/510007-000_EXB-8200_Theory.pdf)
+[Exabyte Corporation — Exabyte Announces Events to Celebrate Its 18th Year (June 7, 2002), SEC](https://www.sec.gov/Archives/edgar/data/855109/000085510902000025/exh991delist.htm)
+[Exabyte Corporation — 8mm Data Storage Advertisement, Datamation (July 15, 1990)](https://bitsavers.computerhistory.org/magazines/Datamation/19900715.pdf#page=15)
+[StorageNewsletter — History (1988): Exabyte Shipped 12,000 8mm Tape Cartridge Subsystems](https://www.storagenewsletter.com/2019/06/13/history-1988-exabyte-shipped-12000-8mm-tape-cartridge-subsystems/)
+[StorageNewsletter — History (1991): How Far Can Go 8mm Company Exabyte?](https://www.storagenewsletter.com/2020/05/25/history-1991-how-far-can-go-8mm-company-exabyte/)
+[International Directory of Company Histories — Exabyte Corporation](https://www.fundinguniverse.com/company-histories/exabyte-corporation-history/)
+
+- `1987` NAND flash memory
+
+In December 1987, Toshiba engineers **Fujio Masuoka**,
+**Masaki Momodomi**, **Yoshihisa Iwata**, and **Riichiro Shirota**
+present the **NAND flash memory** architecture at the IEEE
+International Electron Devices Meeting (IEDM) in Washington, D.C.
+Building upon Masuoka's earlier flash memory design, presented
+in 1984, the new architecture connects memory cells in series,
+reducing cell area and manufacturing cost per bit. The proposed
+design reduces cell area per bit by approximately 30% compared
+with conventional EPROM technology using the same manufacturing
+process. Data is retained without electrical power and can be
+electrically erased and rewritten. Commercial production of
+16-megabit NAND flash memory begins in 1992. The technology
+lays the foundation for memory cards, USB flash drives, and
+modern solid-state drives.
+
+[Fujio Masuoka, Masaki Momodomi, Yoshihisa Iwata and Riichiro Shirota — New Ultra High Density EPROM and Flash EEPROM with NAND Structure Cell (IEDM, 1987)](https://doi.org/10.1109/IEDM.1987.191485)
+[Computer History Museum — Oral History of Fujio Masuoka (September 21, 2012)](https://archive.computerhistory.org/resources/access/text/2013/01/102746492-05-01-acc.pdf)
+[Computer History Museum — Pioneers of Semiconductor Non-Volatile Memory (NVM): The First Four Decades](https://computerhistory.org/blog/pioneers-of-semiconductor-non-volatile-memory-nvm-the-first-four-decades/)
+[Computer History Museum — 1971: Reusable Semiconductor ROM Introduced](https://www.computerhistory.org/storageengine/reusable-semiconductor-rom-introduced/)
+[IEEE Electron Devices Society — Newsletter (April 2020)](https://www.ieee.org/ns/periodicals/EDS/EDS-APRIL-2020-HTML/InnerFiles/LandPage.html)
+
 - `1988` RAID architecture and classification
 
 In June 1988, **David A. Patterson**, **Garth A. Gibson**, and
@@ -689,6 +780,31 @@ systems.
 [Legato Systems — Legato NetWorker 1.0 Product Announcement, SunFLASH (July 1990)](http://egle.lanet.lv/ftp/sun-info/sunflash/1990/Jul/19.14.legato.networker)
 [Legato Systems — Annual Report, Form 10-K (2002), SEC](https://www.sec.gov/Archives/edgar/data/859360/000101287003000944/d10k.htm)
 
+- `1991` SunDisk commercial flash solid-state drive
+
+In 1991, SunDisk (later renamed SanDisk), founded in 1988
+by **Eli Harari**, **Jack Yuan**, and **Sanjay Mehrotra**,
+begins shipping its first commercial flash-based **SSD**
+(Solid-State Drive) to IBM. Developed with contributions
+from system architect **Robert Norman**, the 2.5-inch drive
+provides 20 MB of non-volatile storage and uses an intelligent
+controller to manage flash memory and correct errors.
+Designed as a direct replacement for a Conner Peripherals
+hard disk drive, it maintains compatibility with the ATA
+interface. IBM orders 10,000 units for its early pen-based
+ThinkPad computer at approximately $1,000 per drive.
+Despite its high cost, the technology demonstrates the
+commercial viability of flash-based mass storage, offering
+greater mechanical reliability and lower power consumption
+than conventional hard disk drives.
+
+[Computer History Museum — 1991: Solid State Drive Module Demonstrated](https://www.computerhistory.org/storageengine/solid-state-drive-module-demonstrated/)
+[Computer History Museum — Oral History of Eli Harari (June 15, 2011)](https://archive.computerhistory.org/resources/access/text/2012/03/102745933-05-01-acc.pdf#page=11)
+[Computer History Museum — Pioneers of Semiconductor Non-Volatile Memory (NVM): The First Four Decades](https://computerhistory.org/blog/pioneers-of-semiconductor-non-volatile-memory-nvm-the-first-four-decades/)
+[National Inventors Hall of Fame — Eli Harari](https://www.invent.org/inductees/eli-harari)
+[U.S. International Trade Commission — Certain Flash Memory Circuits and Products Containing Same](https://www.usitc.gov/publications/337/pub3046.pdf#page=199)
+[EDN — Eli's Big Adventure](https://www.edn.com/elis-big-adventure/)
+
 - `1992` Amanda open-source network backup software
 
 In June 1992, **James da Silva**, **Ólafur Guðmundsson**, and
@@ -740,8 +856,8 @@ optical, and tape storage. Its progressive incremental approach
 eliminates the need for recurring full backups. An integrated
 transactional database manages file metadata, retention policies,
 and storage locations, supporting up to three replicated copies
-of metadata and automated recovery from system failures. The product
-subsequently evolves into **TSM** (Tivoli Storage Manager).
+of metadata and automated database recovery following system failures.
+The product subsequently evolves into **TSM** (Tivoli Storage Manager).
 
 [Luis-Felipe Cabrera, Robert Rees and Wayne Hineman — Applying Database Technology in the ADSM Mass Storage System (1995)](https://www.vldb.org/conf/1995/P597.PDF#page=1)
 [IBM Research — ADSM: A Multi-Platform, Scalable, Backup and Archive Mass Storage System (1995)](https://research.ibm.com/publications/adsm-a-multi-platform-scalable-backup-and-archive-mass-storage-system)
@@ -834,6 +950,28 @@ and **DVD-RAM**, provide additional options for data backup and archiving.
 [Toshiba Review — Science and Technology Highlights 1996: DVD High-Density Optical Disc](https://www.global.toshiba/content/dam/toshiba/migration/corp/techReviewAssets/tech/review/1996/high96/high1996pdf/9601.pdf#page=1)
 [ECMA — Standard ECMA-267: 120 mm DVD Read-Only Disk, First Edition (December 1997)](https://dev.ecma-international.org/wp-content/uploads/ECMA-267_1st_edition_december_1997.pdf)
 [Range Commanders Council — Multimedia Archiving: Videotape, Compact Disc, Digital Versatile Disc and Blu-ray Disc Media (February 2010)](https://www.trmc.osd.mil/wiki/download/attachments/113019937/462-10_Multimedia%20Archiving%20-%20CD%2C%20DVD%2C%20and%20Blu-ray.pdf?api=v2&modificationDate=1623181169429&version=1#page=19)
+
+- `1996` Ghost disk imaging software
+
+In 1996, Binary Research, a New Zealand software company
+founded in 1991 by **Murray Haszard**, releases the first
+commercial version of **Ghost** (General Hardware-Oriented
+System Transfer), a disk cloning and imaging utility developed
+by Haszard. Unlike conventional file-level backup software,
+Ghost captures the contents and structure of an entire hard
+disk, including the operating system, applications, and user
+data. The software allows disk contents to be transferred
+directly to another drive or stored as an image file for
+subsequent restoration. Version 3.1, released in 1997,
+introduces individual partition cloning. The technology
+gains widespread adoption in system recovery and large-scale
+operating system deployment. In July 1998, Symantec acquires
+Ghost from Binary Research for $27.5 million.
+
+[Enterprise Systems — Symantec Revs up Drive-Imaging Market (August 12, 1998)](https://esj.com/articles/1998/08/12/symantec-revs-up-driveimaging-market.aspx)
+[TechTarget — Ghost Imaging (Disk Imaging)](https://www.techtarget.com/news/ghost-imaging-disk-imaging/859200/)
+[Corum Group — Acquisition Experience: Symantec and Binary Research (2014)](https://www.corumgroup.com/sites/default/files/Corum_Experience_Brochure_JUNE14_sm.pdf#page=14)
+[Softpanorama — Ghosting as a New Backup Method (October 2003)](https://softpanorama.org/Bulletin/Sp2003_v15/bulletin15_04.shtml)
 
 - `1996` rsync file synchronization algorithm and utility
 
@@ -1009,47 +1147,64 @@ as a leading enterprise backup and long-term data archiving format.
 [Enterprise Systems — IBM, ADIC Ship LTO Products (October 2, 2000)](https://esj.com/articles/2000/10/02/ibm-adic-ship-lto-products.aspx)
 [IBM — IBM Celebrates 10 Year Anniversary for LTO Tape](https://www.ibm.com/support/pages/ibm-celebrates-10-year-anniversary-lto-tape)
 
-- `2001` Serial ATA (SATA 1.0) storage interface
+- `2001` Serial ATA storage interface
 
-On August 29, 2001, the Serial ATA Working Group, led by `Dell`, `IBM`,
-`Intel`, `Maxtor`, `APT Technologies`, and `Seagate`, publishes the
-final `Serial ATA 1.0` specification at the Intel Developer Forum in
-San Jose, California. The point-to-point serial interface provides a
-signaling rate of 1.5 Gbit/s, corresponding to 150 MB/s after 8b/10b
-encoding. Smaller seven-pin data connectors and thinner cables simplify
-system design and improve airflow. SATA gradually replaces Parallel ATA
-(PATA) as the standard storage interface in personal computers and
-entry-level storage systems.
+On August 29, 2001, the Serial ATA Working Group, chaired by
+**Jason Ziller** of Intel and with **Klaus-Peter Deyring** of APT
+Technologies serving as technical editor, publishes the final
+**SATA** (Serial ATA) 1.0 specification at the Intel Developer Forum
+in San Jose, California. The point-to-point serial interface provides
+a signaling rate of 1.5 Gbit/s, corresponding to 150 MB/s after
+8b/10b encoding. Smaller seven-pin data connectors and thinner cables
+simplify system design and improve airflow. Compatibility with the
+existing ATA command set facilitates migration without changes to
+operating system software. SATA gradually replaces Parallel ATA
+(PATA) as the standard storage interface in personal computers
+and entry-level storage systems.
 
 [Intel — Serial ATA Final Specification Released Amid Broad Industry Support (August 29, 2001)](https://www.intel.com/pressroom/archive/releases/2001/20010829tech_a.htm)
 [Serial ATA Working Group — Serial ATA: High Speed Serialized AT Attachment, Revision 1.0 (August 29, 2001)](https://www.seagate.com/support/disc/manuals/sata/sata_im.pdf)
 [Hewlett-Packard — Serial ATA and Serial Attached SCSI Technologies (2004)](https://h10032.www1.hp.com/ctg/Manual/c00256909.pdf#page=7)
+[Intel — Serial ATA Working Group Completes Ultra SATA/1500 Draft Specification 1.0 (November 21, 2000)](https://www.intel.com/pressroom/archive/releases/2000/cn112100.htm)
+[Intel — Serial ATA Draft Specification 1.0 Now Available (December 18, 2000)](https://www.intel.com/pressroom/archive/releases/2000/cn121800.htm)
+[SATA-IO — Serial ATA: Celebrating 20 Years (2020)](https://sata-io.org/sites/default/files/documents/SATA_Infographic_20_Years.pdf)
 
 - `2002` EMC Centera content-addressed storage
 
-On April 29, 2002, `EMC` introduces `Centera`, a storage system based on
-`CAS` (Content-Addressed Storage), incorporating technology acquired from
-the Belgian company `FilePool` in 2001. Its `CentraStar` operating software
-identifies stored objects using content-derived addresses rather than
-physical storage locations. The distributed architecture, based on a
-Redundant Array of Independent Nodes (RAIN), provides data redundancy,
-integrity verification, duplicate elimination, and scalability beyond
-one petabyte. Designed specifically for fixed-content data, Centera
+On April 29, 2002, EMC introduces **Centera**, a storage system based
+on **CAS** (Content-Addressed Storage), incorporating technology
+acquired from the Belgian company FilePool in 2001. The underlying
+technology is developed by **Paul Carpentier**, **Jan Van Riel**,
+and **Tom Teugels**, whose related patent applications date back
+to 1998–1999. Its **CentraStar** operating software identifies stored
+objects using content-derived addresses rather than physical storage
+locations. Modifying an object's content results in a new content
+address. The distributed architecture, based on a **RAIN** (Redundant
+Array of Independent Nodes), provides data redundancy, integrity
+verification, duplicate elimination, and scalability beyond one
+petabyte. Designed specifically for fixed-content data, Centera
 advances enterprise object storage and long-term digital archiving.
 
 [EMC — Innovations for the Content Wave: Introducing Centera (April 29, 2002)](https://media.corporate-ir.net/media_files/nys/emc/emc_042902.pdf#page=23)
 [Joseph F. Kovar — EMC's New Centera Array Aimed at Storing Content as Objects, CRN (April 29, 2002)](https://www.crn.com/news/storage/18828313/emcs-new-centera-array-aimed-at-storing-content-as-objects)
 [Dan Neel — EMC Uncorks New CAS Storage Architecture, Computerworld (April 29, 2002)](https://www.computerworld.com/article/1327420/emc-uncorks-new-cas-storage-architecture.html)
 [EMC Corporation — Annual Report, Form 10-K (2002)](https://www.sec.gov/Archives/edgar/data/790070/000092701603001155/d10k.htm)
+[Paul R. Carpentier, Jan F. Van Riel, and Tom Teugels — System and Method for Secure Storage, Transfer and Retrieval of Content Addressable Information, GB2382179A (2003)](https://patents.google.com/patent/GB2382179A/en)
+[WIPO — PCT Gazette, International Patent Application WO 01/18633 (March 15, 2001)](https://www.wipo.int/edocs/pctdocs/en/2001/pct_2001_11-section1.pdf#page=246)
+[Paul R. Carpentier, Jan F. Van Riel, and Tom Teugels — Access to Content Addressable Data Over a Network, US20050283613A1 (2005)](https://patentimages.storage.googleapis.com/8e/84/12/9f918bc311e516/US20050283613A1.pdf)
 
-- `2003` Microsoft Volume Shadow Copy Service (VSS)
+- `2003` Microsoft Volume Shadow Copy Service
 
-`Microsoft` integrates the `VSS` (Volume Shadow Copy Service), previously
-introduced in `Windows XP`, into `Windows Server 2003`. The service provides
-a standardized framework for coordinating backup applications (requesters),
-application-specific components (writers), and software or hardware snapshot
-providers. By temporarily suspending write operations and flushing pending
-data before creating a snapshot, VSS enables application-consistent
+Microsoft integrates **VSS** (Volume Shadow Copy Service), previously
+introduced in Windows XP, into Windows Server 2003. Based on COM
+interfaces, the service provides a standardized framework for
+coordinating backup applications (requesters), application-specific
+components (writers), and software or hardware snapshot providers.
+Through Freeze and Thaw operations, VSS coordinates the flushing
+of pending data, temporary suspension of write operations, snapshot
+creation, and resumption of application activity. The built-in system
+provider uses a copy-on-write mechanism to preserve original data
+blocks before modification. VSS enables application-consistent
 point-in-time copies of databases, file systems, and other application
 data without shutting down running applications. The technology becomes
 a fundamental component of Windows-based backup and recovery solutions.
@@ -1058,213 +1213,310 @@ a fundamental component of Windows-based backup and recovery solutions.
 [Microsoft — Volume Shadow Copy Service: Win32 API](https://learn.microsoft.com/en-us/windows/win32/vss/volume-shadow-copy-service-portal)
 [Microsoft — Volume Shadow Copy Service SDK 7.2](https://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=23490)
 [Microsoft — The Volume Shadow Copy Service: System Infrastructure](https://learn.microsoft.com/en-us/windows/win32/vss/the-volume-shadow-copy-service)
+[Microsoft — Windows Storage Server 2003 Released to Manufacturing in June (June 2, 2003)](https://news.microsoft.com/source/2003/06/02/microsoft-windows-storage-server-2003-released-to-manufacturing-in-june/)
+[Bill Boswell — Freeze Frame, Microsoft Certified Professional Magazine (March 1, 2004)](https://mcpmag.com/articles/2004/03/01/freeze-frame.aspx)
+[Mark E. Russinovich and David A. Solomon — Microsoft Windows Internals, Fourth Edition (2005)](https://empyreal96.github.io/nt-info-depot/Windows-Internals-PDFs/WindowsInternals-4e.pdf#page=680)
+[Raymond Chen — Windows Server 2003 Can Take You Back in Time (September 6, 2005)](https://devblogs.microsoft.com/oldnewthing/20050906-11/?p=34313%2F)
 
-- `2003` Continuous Data Protection (CDP)
+- `2003` Google File System
 
-In June 2003, `Revivio`, founded in 2001, unveils its `TAS` (Time
-Addressable Storage) technology. The system combines data mirroring
-with continuous, time-stamped journaling of block-level changes,
-enabling recovery to selected points in time without relying exclusively
-on scheduled backups or periodic snapshots. On September 23, `Michael Rowan`
-and `Kevin Rodgers` file a patent application describing the underlying
-storage and recovery mechanisms. `CDP` (Continuous Data Protection)
-subsequently emerges as a distinct segment of the enterprise data protection
-industry.
+In October 2003, Google engineers **Sanjay Ghemawat**,
+**Howard Gobioff**, and **Shun-Tak Leung** present the
+**GFS** (Google File System) architecture at the 19th ACM
+Symposium on Operating Systems Principles (SOSP).
+Designed for large-scale data processing on commodity
+hardware, the system divides files into 64 MB chunks,
+replicated across multiple storage servers with three
+replicas by default. A centralized master manages metadata,
+replica placement, and automatic recovery following component
+failures. Each 64 KB data block is protected by a 32-bit
+checksum, allowing corrupted data to be detected and
+reconstructed from valid replicas. The system also supports
+copy-on-write snapshots of files and directory trees.
+GFS influences subsequent distributed storage architectures,
+including the Hadoop Distributed File System (HDFS).
+
+[Sanjay Ghemawat, Howard Gobioff and Shun-Tak Leung — The Google File System (October 2003)](https://static.googleusercontent.com/media/research.google.com/en/us/archive/gfs-sosp2003.pdf)
+[Google Research — The Google File System](https://research.google/pubs/the-google-file-system/)
+[ACM — The Google File System, SOSP '03](https://doi.org/10.1145/945445.945450)
+
+- `2003` Continuous Data Protection
+
+In June 2003, Revivio, founded in 2001, unveils its **TAS** (Time
+Addressable Storage) technology. A dedicated storage appliance
+combines data mirroring with continuous, time-stamped journaling
+of block-level changes, enabling recovery to arbitrary points in
+time within the retained history. Unlike conventional split-mirror
+techniques, the system reconstructs historical data images without
+maintaining separate physical copies for each recovery point.
+On September 23, **Michael T. Rowan** and **Kevin F. Rodgers**
+file a patent application describing the underlying storage and
+recovery mechanisms. **CDP** (Continuous Data Protection)
+subsequently emerges as a distinct segment of the enterprise
+data protection industry.
 
 [Jon William Toigo — Revivio Takes on Mirror-Splits, Enterprise Systems (June 19, 2003)](https://esj.com/articles/2003/06/19/revivio-takes-on-mirrorsplits.aspx)
 [Jon William Toigo — Revivio Redux, Enterprise Systems (August 7, 2003)](https://esj.com/articles/2003/08/07/revivio-redux.aspx)
 [Michael Rowan and Kevin Rodgers — Systems and Methods for Time Dependent Data Storage and Recovery, US20050066222A1 (Filed September 23, 2003)](https://patents.google.com/patent/US20050066222A1/en)
 [Deni Connor — Symantec Snaps Up Revivio, Computerworld (November 28, 2006)](https://www.computerworld.com/article/1649221/symantec-snaps-up-revivio.html)
+[Michael T. Rowan and Kevin F. Rodgers — Method for Identifying the Time at Which Data Was Written to a Data Store, US20050063374A1 (2005)](https://patents.google.com/patent/US20050063374A1/en)
+[Michael T. Rowan and Kevin F. Rodgers — Method and System for Obtaining Data Stored in a Data Store, US20050076261A1 (2005)](https://patents.google.com/patent/US20050076261A1/en)
+[Michael Rowan and Kevin Rodgers — Methods and Devices for Restoring a Portion of a Data Store, US20050076264A1 (2005)](https://patentimages.storage.googleapis.com/e1/3a/f8/8bf736ea2b9f1b/US20050076264A1.pdf)
 
 - `2004` Data Domain commercial inline deduplication
 
-In February 2004, `Data Domain`, founded in October 2001, begins commercial
-shipments of its `DD200 Restorer` storage appliance. Its `Global Compression`
-technology combines inline data deduplication with local data compression,
-eliminating redundant data segments during the write process. The appliance
-integrates with existing backup infrastructure through standard NFS, CIFS,
-and NDMP interfaces. By substantially reducing physical storage requirements,
-the technology makes disk-based backup economically competitive with
-tape-based systems and accelerates the adoption of enterprise deduplication
-storage.
+In February 2004, Data Domain, founded in October 2001, begins
+commercial shipments of its **DD200 Restorer** storage appliance.
+The underlying technology is described in a patent application
+filed on December 20, 2002, by **Benjamin Zhu**, **Kai Li**, and
+**Hugo Patterson**. Its **Global Compression** technology combines
+inline deduplication of variable-length data segments with local
+data compression, eliminating redundant segments during the write
+process. The appliance integrates with existing backup infrastructure
+through standard NFS, CIFS, and NDMP interfaces. By substantially
+reducing physical storage requirements, the technology makes
+disk-based backup economically competitive with tape-based systems
+and accelerates the adoption of enterprise deduplication storage.
 
 [Data Domain — Registration Statement, Form S-1 (2007)](https://www.sec.gov/Archives/edgar/data/1391984/000119312507070662/ds1.htm)
 [Data Domain — Annual Report, Form 10-K (2007)](https://www.sec.gov/Archives/edgar/data/1391984/000119312508043239/d10k.htm)
 [Barb Goldworm — Data Domain Reduces Data Storage Requirements by 20:1, Computerworld (June 13, 2005)](https://www.computerworld.com/article/1695453/data-domain-reduces-data-storage-requirements-by-20-1.html)
 [Kai Li — Emerging Technology: DD200 Restorer (February 2004)](https://msstconference.org/MSST-history/2004/Presentations/Panel/KaiLi.pdf)
 [Benjamin Zhu, Kai Li and Hugo Patterson — Avoiding the Disk Bottleneck in the Data Domain Deduplication File System, USENIX FAST (February 2008)](https://www.usenix.org/legacy/events/fast08/tech/full_papers/zhu/zhu.pdf)
+[Benjamin Zhu, Kai Li, and Hugo Patterson — Efficient Data Storage System, US6928526B1 (Filed December 20, 2002)](https://patentimages.storage.googleapis.com/db/c9/55/a7377bd1dbc2ba/US6928526.pdf)
+[Retrospective: Avoiding the Disk Bottleneck in the Data Domain Deduplication File System (2024)](https://drops.dagstuhl.de/storage/00lipics/lipics-vol291-fun2024/LIPIcs.FUN.2024.33/LIPIcs.FUN.2024.33.pdf)
 
 - `2005` Sun ZFS file system
 
-On November 16, 2005, `Sun Microsystems` releases the source code of `ZFS`
-as part of `OpenSolaris` Build 27 under the CDDL license. Developed since
-2001 by a team led by `Jeff Bonwick`, the 128-bit file system integrates
-volume management, pooled storage, end-to-end checksums, transactional
-copy-on-write, and point-in-time snapshots. Its self-healing architecture
+On November 16, 2005, Sun Microsystems releases the source code of
+**ZFS** as part of OpenSolaris Build 27 under the CDDL license.
+Developed since 2001 by a team led by **Jeff Bonwick** and
+**Bill Moore**, the 128-bit file system integrates volume management,
+pooled storage, end-to-end checksums, transactional copy-on-write,
+and point-in-time snapshots. Its self-healing architecture
 automatically repairs corrupted data when redundancy is available.
-Snapshot replication through send/receive operations simplifies backup
-and recovery, while the integrated architecture improves data integrity
-and simplifies storage management.
+The integrated RAID-Z mechanism addresses the traditional RAID-5
+write hole through transactional writes. Snapshot replication
+through send/receive operations enables full and incremental data
+transfers, simplifying backup and recovery. In June 2006, ZFS
+becomes part of the commercial Solaris 10 distribution. The
+integrated architecture improves data integrity and simplifies
+storage management.
 
 [Bryan Cantrill — Welcome to ZFS! (November 16, 2005)](https://bcantrill.dtrace.org/2005/11/16/welcome-to-zfs/)
 [Jim Grisanzio — OpenSolaris Source Publication History](https://grisanzio.com/opensolaris/)
+[Matthew Ahrens — OpenZFS: A Community of Open Source ZFS Developers (2015)](https://www.open-zfs.org/w/images/0/0f/AsiaBSDcon_paper.pdf)
 
 - `2005` 3-2-1 backup rule
 
 In November 2005, photographer and digital asset management specialist
-`Peter Krogh` publishes `The DAM Book: Digital Asset Management for Photographers`.
-He recommends maintaining primary data on local hard drives, a backup on
-external hard drives stored off-site, and another backup on DVDs or other
-write-once media. This approach embodies the principles later widely known
-as the `3-2-1 backup rule`: maintaining at least three copies of data on
-two different types of storage media, with at least one copy stored off-site.
-The rule becomes a widely adopted practice in personal and enterprise
-data protection.
+**Peter Krogh** publishes The DAM Book: Digital Asset Management for
+Photographers. He recommends maintaining primary data on local hard
+drives, a backup on hard drives stored off-site, and another backup
+on DVDs kept in the studio. Combining different storage media reduces
+exposure to common failure mechanisms, while write-once media provide
+additional protection against malicious software and accidental
+modification. This approach embodies the principles later widely known
+as the **3-2-1 backup rule**: maintaining at least three copies of data
+on two different types of storage media, with at least one copy stored
+off-site. The rule becomes a widely adopted practice in personal and
+enterprise data protection.
 
 [Peter Krogh — The DAM Book: Digital Asset Management for Photographers (November 2005)](https://www.oreilly.com/library/view/the-dam-book/0596100183/)
 [Peter Krogh — Keeping It Live and Local, The DAM Book (2005)](https://www.oreilly.com/library/view/the-dam-book/0596100183/chapter-55.html)
 [Peter Krogh — Backing Up Your Archive: How Safe Is Safe?, The DAM Book (2005)](https://www.oreilly.com/library/view/the-dam-book/0596100183/chapter-63.html)
+[Peter Krogh — Choosing Backup Media, The DAM Book (2005)](https://www.oreilly.com/library/view/the-dam-book/0596100183/chapter-65.html)
+[W. Curtis Preston — Peter Krogh, Who Coined the 3-2-1 Rule, on Our Podcast! (November 22, 2021)](https://www.backupwrapup.com/peter-krogh-who-coined-the-3-2-1-rule-on-our-podcast/)
 
 - `2006` Amazon S3 cloud object storage
 
-On March 14, 2006, `AWS` (Amazon Web Services) launches `S3` (Amazon Simple
-Storage Service), providing scalable object storage through REST and SOAP
-interfaces. Objects of up to 5 GB are organized into buckets and identified
-by user-defined keys, with associated metadata and access control lists.
-The pay-as-you-go pricing model eliminates the need for customers to maintain
-dedicated storage infrastructure. Amazon S3 lays the foundation for
-cloud-based backup and archiving, and its API subsequently becomes
-a de facto industry standard for object storage.
+On March 14, 2006, AWS (Amazon Web Services), under the leadership
+of **Andy Jassy**, launches **S3** (Amazon Simple Storage Service),
+providing scalable object storage through REST and SOAP interfaces.
+Objects of up to 5 GB are organized into buckets and identified
+by user-defined keys, with associated metadata and access control
+lists. Data is transparently replicated across multiple locations,
+with the service designed for 99.99% availability. The pay-as-you-go
+pricing model charges $0.15 per GB per month for storage and
+$0.20 per GB for data transfers, eliminating the need for customers
+to maintain dedicated storage infrastructure. Amazon S3 lays the
+foundation for cloud-based backup and archiving, and its API
+subsequently becomes a de facto industry standard for object storage.
 
 [Amazon — Amazon Web Services Launches Amazon S3 (March 14, 2006)](https://press.aboutamazon.com/news-releases/news-release-details/amazon-web-services-launches-amazon-s3-simple-storage-service/)
 [Jeff Barr — Amazon S3, AWS News Blog (March 14, 2006)](https://aws.amazon.com/blogs/aws/amazon_s3/)
 [Werner Vogels — S3: The Amazon Simple Storage Service (March 14, 2006)](https://www.allthingsdistributed.com/2006/03/s3.html)
 [Amazon — Businesses of All Sizes Are Scoring with Cheap and Reliable Web-Scale Storage from Amazon S3 (July 2006)](https://press.aboutamazon.com/2006/7/goooaaalll-goooaaalll-from-surviving-world-cup-traffic-to-storing-huge-image-libraries-businesses-of-all-sizes-are-scoring-with-cheap-and-reliable-web-scale-storage-from-amazon-s3)
+[Amazon — Announcing Amazon S3: Simple Storage Service (March 2006)](https://aws.amazon.com/about-aws/whats-new/2006/03/13/announcing-amazon-s3---simple-storage-service/)
+[Jeff Barr — Eight Years (And Counting) of Cloud Computing (March 14, 2014)](https://aws.amazon.com/blogs/aws/eight-years-and-counting-of-cloud-computing/)
+[Andy Jassy — 2023 Letter to Shareholders (April 2024)](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2023-letter-to-shareholders)
+[Sébastien Stormacq — Twenty Years of Amazon S3 and Building What's Next (March 13, 2026)](https://aws.amazon.com/blogs/aws/twenty-years-of-amazon-s3-and-building-whats-next/)
 
-- `2006` VMware Consolidated Backup (VCB)
+- `2006` VMware Consolidated Backup
 
-On June 15, 2006, `VMware` releases `VCB` (VMware Consolidated Backup) 1.0
-as part of `VMware Infrastructure 3`. The technology combines virtual
-machine snapshots with direct access to virtual disks over a storage area
-network (SAN) through a dedicated Windows Server 2003 backup proxy. It
-supports image-level backups of virtual machines and file-level backups
-of Windows guests. Offloading backup operations from production ESX hosts
-reduces their processing overhead, while integration with third-party
-backup software facilitates centralized protection of virtualized
-environments.
+On June 15, 2006, VMware releases **VCB** (VMware Consolidated Backup)
+1.0 as part of VMware Infrastructure 3. The technology combines virtual
+machine snapshots with direct access to virtual disks over a storage
+area network (SAN) through a dedicated Windows Server 2003 backup
+proxy. Pre-backup and post-backup scripts coordinate snapshot creation,
+mounting, and removal, while third-party backup software handles
+data transfer to backup storage. VCB supports full image-level backups
+of virtual machines and full, incremental, and differential file-level
+backups of Windows guests. Offloading backup operations from production
+ESX hosts reduces their processing overhead and facilitates centralized
+protection of virtualized environments.
 
 [VMware — Product Lifecycle Matrix](https://nl.insight.com/content/dam/insight-web/nl_NL/learn/techbooks/hostingproviders/VMware-product-lifecycle-matrix.pdf#page=18)
 [VMware — Virtual Machine Backup Guide, VMware Infrastructure 3 (September 25, 2006)](https://ptacts.uspto.gov/ptacts/public-informations/petitions/1547111/download-documents?artifactId=pVzrbQYP-DCTT9KqkqUMD0JdP4U-wC3bA7-b3yq4g1Kh4xnVwjkS3CU)
+[Jason Ferris Basler, David George Derk, and James Patrick Smith — Method for Application Backup in the VMware Consolidated Backup Framework, US8458419B2 (Filed February 27, 2008)](https://patents.google.com/patent/US8458419B2/en)
 
-- `2006` Blu-ray Disc (BD) optical disc format
+- `2006` Blu-ray Disc optical disc format
 
-On March 16, 2006, `Sony` announces its first Blu-ray Disc products for
-the US market, including VAIO computers and the `BWU-100A` internal
-optical drive. Originally developed by nine electronics manufacturers,
-the `BD` (Blu-ray Disc) format uses a 405 nm blue-violet laser, enabling
-storage capacities of 25 GB per single-layer disc and 50 GB per dual-layer
-disc. In May, Sony confirms commercial shipments of 25 GB recording media.
-Recordable (BD-R) and rewritable (BD-RE) discs provide a high-capacity
-optical storage medium for data backup and archiving.
+On March 16, 2006, Sony announces its first Blu-ray Disc products for
+the US market, including VAIO computers and an internal optical drive.
+Originally introduced on February 19, 2002, by nine electronics
+manufacturers, the **BD** (Blu-ray Disc) format uses a 405 nm blue-violet
+laser, a numerical aperture of 0.85, and a track pitch of 0.32 μm.
+Sony introduces the first commercial Blu-ray recorder in Japan in
+April 2003, using 23 GB cartridge-enclosed discs. The subsequent
+format provides storage capacities of 25 GB per single-layer disc
+and 50 GB per dual-layer disc. On May 5, 2006, Sony confirms shipments
+of cartridge-free 25 GB recording media. Recordable (BD-R) and
+rewritable (BD-RE) discs provide a high-capacity optical storage
+medium for data backup and archiving.
 
 [Sony — Annual Report 2003](https://www.sony.com/en/SonyInfo/IR/library/ar/qfhh7c000000g7z4-att/e_ar2003.pdf#page=28)
 [Sony — Sony Enhances High Definition Experience With Introduction of First Blu-ray Disc Products (March 16, 2006)](https://sony.mediaroom.com/2006-03-16-Sony-Enhances-High-Definition-Experience-With-Introduction-of-First-Blu-ray-Disc-Products)
 [Sony — Sony Delivers HD Quality With Blu-Ray Disc Media (May 5, 2006)](https://www.webwire.com/ViewPressRel.asp?aId=13722)
+[Sony — Large Capacity Optical Disc Video Recording Format "Blu-ray Disc" Established (February 19, 2002)](https://www.sony.com/en/SonyInfo/News/Press/200202/02-0219E/)
+[Sony — The Nine Blu-ray Disc Founder Companies Begin Licensing of the Rewritable Format of the Large Capacity Optical Disc (February 13, 2003)](https://www.sony.com/en/SonyInfo/News/Press/200302/03-0213E/)
 
 - `2006` Mozy cloud backup service
 
-In December 2006, `Berkeley Data Systems` introduces its commercial
-`Mozy Unlimited Backup` service for consumers, offering unlimited online
-backup for a fixed monthly fee. The service provides automatic, encrypted
-off-site backup over the Internet without requiring dedicated backup
-hardware. In April 2007, the company launches `MozyPro` for business users,
-extending its services to the corporate market. On October 4, 2007, `EMC`
-announces the acquisition of Berkeley Data Systems. Mozy contributes to
-the development of the BaaS (Backup as a Service) market.
+On December 14, 2006, Berkeley Data Systems, founded by
+**Josh Coates**, introduces its commercial **Mozy Unlimited Backup**
+service for consumers. The company offers 2 GB of free storage
+and unlimited online backup and recovery for $4.95 per month.
+The service provides automatic, encrypted off-site backup over
+the Internet, using block-level incremental transfers to reduce
+bandwidth consumption. In April 2007, the company launches
+**MozyPro** for business users, introducing centralized administration,
+reporting, and configuration capabilities. On October 4, 2007,
+EMC announces the acquisition of Berkeley Data Systems. Mozy
+contributes to the development of the **BaaS** (Backup as a Service)
+market.
 
 [Chris Preimesberger — Berkeley Data Systems Unveils Unlimited Online Storage, eWeek (December 15, 2006)](https://www.eweek.com/de/storage/berkeley-data-systems-unveils-unlimited-online-storage/)
 [Chris Preimesberger — Enterprises Gain Low-Cost Online Backup Option, eWeek (April 4, 2007)](https://www.eweek.com/de/storage/enterprises-gain-low-cost-online-backup-option/)
 [EMC — EMC Acquires Berkeley Data Systems Provider of Mozy Online Backup and Recovery Services (October 4, 2007)](https://www.dell.com/en-us/dt/corporate/newsroom/announcements/2007/10/10042007-5368.htm)
+[United States Patent and Trademark Office — Berkeley Data Systems, Inc., Trademark Opposition No. 91183001 (2011)](https://ttab-reading-room.uspto.gov/cms/rest/legal-proceeding/91183001/decision/OPP_47.PDF#page=8)
+[Peter Cohen — Mozy Offers Unlimited Online Backup, Macworld (April 25, 2007)](https://www.macworld.com/article/185386/mozy.html)
+[John Leyden — EMC Buys into Online Backup via Berkeley Data Systems, The Register (October 4, 2007)](https://www.theregister.com/on-prem/2007/10/04/emc-buys-into-online-backup-via-berkeley-data-systems/1325503)
 
 - `2007` Apple Time Machine personal backup software
 
-On October 26, 2007, `Apple` releases `Mac OS X 10.5 Leopard`, introducing
-`Time Machine`, an integrated automatic backup and recovery utility. The
-software maintains historical versions of files on external storage and
-provides a graphical interface for browsing previous states of the file system.
-Integration with Spotlight enables users to search for and
-recover deleted files, while system recovery functionality
-allows restoration of an entire Mac from a backup.
-Integration into the operating system simplifies personal
-computer backup and recovery.
+On October 26, 2007, Apple releases Mac OS X 10.5 Leopard, introducing
+**Time Machine**, an integrated automatic backup and recovery utility
+first demonstrated by **Steve Jobs** on August 7, 2006. The software
+uses FSEvents to identify file system changes and hard links to preserve
+unchanged files and directories without duplicating their contents.
+It maintains hourly backups for the previous 24 hours, daily backups
+for the previous month, and weekly backups thereafter, subject to
+available storage capacity. A graphical interface integrated with
+Spotlight enables users to browse historical file system states and
+recover deleted files, while system recovery functionality allows
+restoration of an entire Mac. Integration into the operating system
+simplifies personal computer backup and recovery.
 
 [Apple — Apple Unveils Near Final Mac OS X Leopard (June 11, 2007)](https://www.apple.com/newsroom/2007/06/11Apple-Unveils-Near-Final-Mac-OS-X-Leopard/)
 [Apple — Apple to Ship Mac OS X Leopard on October 26 (October 16, 2007)](https://www.apple.com/newsroom/2007/10/16Apple-to-Ship-Mac-OS-X-Leopard-on-October-26/)
 [John Siracusa — Mac OS X 10.5 Leopard: the Ars Technica Review (October 29, 2007)](https://arstechnica.com/gadgets/2007/10/mac-os-x-10-5/)
+[Apple — Apple Previews Mac OS X Leopard (August 7, 2006)](https://www.apple.com/ie/newsroom/2006/08/07Apple-Previews-Mac-OS-X-Leopard/)
+[Apple — Introducing Time Machine, WWDC 2006, Session 135](https://nonstrict.eu/wwdcindex/wwdc2006/135/)
 
-- `2008` Enterprise solid-state drives (SSD)
+- `2008` Enterprise solid-state drives
 
-On January 14, 2008, `EMC` and `STEC` announce the integration
-of `Zeus-IOPS` flash-based solid-state drives (SSDs) into
-`Symmetrix DMX-4` enterprise storage systems, introducing
-a new high-performance storage tier. On October 15, `Intel`
-begins shipping its 32 GB `X25-E Extreme` SATA SSD, based
-on 50 nm single-level cell (SLC) NAND flash memory, delivering
-35,000 random read IOPS and a read latency of 75 microseconds.
-The absence of moving parts, lower access latency, and improved
-energy efficiency accelerate the adoption of flash-based
-storage in enterprise computing environments.
+On January 14, 2008, EMC and STEC announce the integration
+of **Zeus-IOPS** flash-based solid-state drives (SSDs) into
+Symmetrix DMX-4 enterprise storage systems. Following a year
+of joint testing and qualification, the companies introduce
+a high-performance storage tier based on 73 GB and 146 GB
+Fibre Channel SSDs. On October 15, Intel begins shipping its
+32 GB **X25-E Extreme** SATA SSD, based on 50 nm single-level
+cell (SLC) NAND flash memory. Its ten-channel NAND architecture
+and advanced wear-leveling mechanisms deliver 35,000 random
+read IOPS and a read latency of 75 microseconds. The absence
+of moving parts, lower access latency, and improved energy
+efficiency accelerate the adoption of flash-based storage
+in enterprise computing environments.
 
 [STEC — STEC's Zeus-IOPS Solid State Drives Selected by EMC Corporation for Symmetrix DMX-4 Enterprise Storage Systems (January 14, 2008)](https://www.globenewswire.com/news-release/2008/01/14/371552/3590/en/stec-s-zeus-iops-solid-state-drives-selected-by-emc-corporation-for-symmetrix-dmx-4-enterprise-storage-systems.html)
 [Intel — Intel Ships Enterprise-Class Solid-State Drives (October 15, 2008)](https://www.intel.com/pressroom/archive/releases/2008/20081015comp.htm)
 [Joseph F. Kovar — Intel Intros Enterprise-Class SSDs For Hi-Performance Data, CRN (October 15, 2008)](https://www.crn.com/news/storage/211200715/intel-intros-enterprise-class-ssds-for-hi-performance-data)
+[EMC and STEC — EMC With STEC for Enterprise Flash Drives, StorageNewsletter (January 14, 2008)](https://www.storagenewsletter.com/2008/01/14/emc-enterprise-flash-drives-stec/)
+[Joseph F. Kovar — EMC Adds Flash Drives, Thin Provisioning To Flagship Arrays, CRN (January 14, 2008)](https://www.crn.com/news/storage/205604763/emc-adds-flash-drives-thin-provisioning-to-flagship-arrays)
+[Joel Hruska — EMC Offers SSDs in Enterprise Storage Array, Ars Technica (January 15, 2008)](https://arstechnica.com/gadgets/2008/01/emc-offers-ssds-in-enterprise-storage-array/)
 
 - `2008` Amazon EBS Snapshots
 
-On August 20, 2008, `Amazon Web Services` launches
-`Amazon Elastic Block Store` (EBS), providing persistent
-block storage volumes for `Amazon EC2` instances.
-The service supports point-in-time volume snapshots
-stored in `Amazon S3`. Subsequent snapshots incrementally
-preserve changed data blocks, reducing backup storage
-requirements. Each snapshot can be used to create a new
-storage volume, enabling data recovery and duplication
-within the cloud infrastructure. The technology establishes
-a foundation for native cloud-based backup and recovery.
+On August 20, 2008, Amazon Web Services launches **Amazon Elastic
+Block Store** (EBS), providing persistent block storage volumes
+ranging from 1 GB to 1 TB that exist independently of Amazon EC2
+instances. The service supports point-in-time volume snapshots
+stored in Amazon S3. Subsequent snapshots incrementally preserve
+changed data blocks, reducing backup storage requirements.
+Each snapshot represents a complete recoverable volume state,
+allowing earlier snapshots to be deleted without compromising
+subsequent recovery points. Users can create new storage volumes
+from snapshots, enabling data recovery and duplication through
+the service API. The technology establishes a foundation for
+native cloud-based backup and recovery.
 
 [Amazon Web Services — Amazon Elastic Block Store Now Available (August 20, 2008)](https://aws.amazon.com/about-aws/whats-new/2008/08/20/amazon-elastic-block-store-now-available/)
 [Jeff Barr — Amazon EBS (Elastic Block Store): Bring Us Your Data (August 20, 2008)](https://aws.amazon.com/blogs/aws/amazon-elastic/)
 [Jeff Barr — New: Lifecycle Management for Amazon EBS Snapshots (July 12, 2018)](https://aws.amazon.com/blogs/aws/new-lifecycle-management-for-amazon-ebs-snapshots/)
+[Amazon — Amazon Web Services Launches the Amazon Elastic Block Store for Amazon EC2 (August 2008)](https://press.aboutamazon.com/2008/8/amazon-web-services-launches-the-amazon-elastic-block-store-for-amazon-ec2)
+[Amazon Web Services — Amazon Elastic Compute Cloud Developer Guide (December 1, 2008)](https://s3.amazonaws.com/awsdocs/EC2/2008-12-01/ec2-dg-2008-12-01.pdf)
 
 - `2008` Veeam Backup for virtual machines
 
 On February 26, 2008, at VMworld Europe in Cannes, France,
-`Veeam Software` announces the availability of `Veeam Backup`
-1.0, combining image-level backup and replication of VMware
-virtual machines in a single product. The software incorporates
-block-level deduplication, synthetic full backups, replication
-rollback, and granular file-level recovery without extracting
-the entire virtual machine image. It operates with or without
-`VMware Consolidated Backup` (VCB). On July 30, version 2.0
-introduces Microsoft VSS integration for application-consistent
-backups. Veeam contributes to the adoption of agentless data
-protection at the virtualization platform level.
+Veeam Software, founded in 2006 by **Ratmir Timashev** and
+**Andrei Baronov**, announces **Veeam Backup** 1.0, combining
+image-level backup and replication of VMware virtual machines
+in a single product. The software incorporates block-level
+deduplication, synthetic full backups, multiple replication
+restore points, and granular file-level recovery without
+extracting the entire virtual machine image. It operates with
+or without VMware Consolidated Backup (VCB). On July 30,
+the company announces version 2.0, introducing VMware ESXi
+support, Microsoft VSS integration for application-consistent
+backups, and an optimized backup engine. Veeam contributes
+to the adoption of agentless data protection at the
+virtualization platform level.
 
 [Veeam — Veeam Software Unveils New Products at VMworld 2007 (September 11, 2007)](https://www.veeam.com/company/press-release/veeam-software-unveils-new-products-at-vmworld-2007.html)
 [Veeam — Veeam Backup Now Available for VMware Backup and Replication (February 26, 2008)](https://www.veeam.com/company/press-release/veeam-backup-now-available-for-vmware-backup-and-replication.html)
 [Veeam — Veeam Backup 2.0 for VMware Infrastructure Now Available (July 30, 2008)](https://www.veeam.com/company/press-release/veeam-backup-2.0-for-vmware-infrastructure-now-available.html)
 [Cristian-Antonio Puricica — Happy 9th Birthday Veeam Backup & Replication!, Veeam Blog (February 28, 2017)](https://www.veeam.com/blog/happy-9th-birthday-veeam-backup-replication.html)
+[Veeam — Build Numbers and Versions of Veeam Backup & Replication](https://www.veeam.com/kb2680)
+[David Marshall — Veeam Releases Its New VMware Backup Software, InfoWorld (July 31, 2008)](https://www.infoworld.com/article/2312289/veeam-releases-its-new-vmware-backup-software.html)
+[Sramana Mitra — Unicorn in the Making: Veeam CEO Ratmir Timashev, Part 4 (August 23, 2014)](https://www.sramanamitra.com/2014/08/23/unicorn-in-the-making-veeam-ceo-ratmir-timashev-part-4/)
+[Veeam — 20,000 Customers Worldwide Now Use Veeam Backup & Replication (May 10, 2011)](https://www.veeam.com/company/press-release/20000-customers-worldwide-now-use-veeam-backup-replication.html)
 
-- `2009` VMware Changed Block Tracking (CBT)
+- `2009` VMware Changed Block Tracking
 
-In 2009, `VMware` introduces `Changed Block Tracking` (CBT)
-in `vSphere 4.0` as a native feature of the VMkernel storage
-stack. Backup applications access information about modified
-virtual disk blocks through the vStorage APIs for Data
-Protection (VADP). Using change identifiers (change IDs) and
-the `QueryChangedDiskAreas` API method, applications identify
-disk regions modified since a previous backup without scanning
-entire virtual disks. The technology significantly reduces
+In 2009, VMware introduces **CBT** (Changed Block Tracking)
+in vSphere 4.0 as a native feature of the VMkernel storage
+stack. On June 23, **Andrew Tucker**, **Krishna Yadappanavar**,
+and **Christian Czezatke** file a patent application describing
+a method for tracking changes in virtual disks. Backup applications
+access information about modified blocks through the vStorage
+APIs for Data Protection (VADP). Using change identifiers
+(change IDs) and the QueryChangedDiskAreas API method,
+applications identify disk regions modified since a previous
+backup without scanning entire virtual disks or relying on
+guest file systems. The technology significantly reduces
 incremental backup and replication times, storage I/O, and
 the associated workload on production hosts.
 
@@ -1272,16 +1524,46 @@ the associated workload on production hosts.
 [Veeam — Warp Speed Ahead: Veeam Backup Is 10+ Times Faster (October 28, 2009)](https://www.veeam.com/company/press-release/veeam-backup-is10-times-faster.html)
 [George Winter, Roger Andersson and Paul Vasquez — Symantec NetBackup, Cisco UCS, and VMware vSphere Joint Backup Performance Benchmark (October 2010)](https://vox.veritas.com/legacyfs/online/veritasdata/Symantec%20NetBackup_Cisco%20UCS_VMware%20vSphere%20Joint%20Performance%20Benchmark%20WP_Oct2010_final.pdf#page=19)
 [Broadcom — Virtual Disk API: Design and Implementation Overview](https://developer.broadcom.com/xapis/virtual-disk-api/latest/vddkBkupVadp.9.2.html)
+[Andrew Tucker, Krishna Yadappanavar, and Christian Czezatke — Method for Tracking Changes in Virtual Disks, US20100228913A1 (Filed June 23, 2009)](https://patents.google.com/patent/US20100228913A1/en)
+[Broadcom — vSphere Web Services API: QueryChangedDiskAreas](https://developer-prdsgn.broadcom.com/xapis/vsphere-web-services-api/latest/vim.VirtualMachine.html)
+
+- `2010` Linear Tape File System
+
+On April 12, 2010, IBM and the LTO Consortium publish
+the specification and implementation of **LTFS** (Linear
+Tape File System), developed by IBM researchers **David Pease**,
+**Arnon Amir**, **Lucas Villa Real**, **Brian Biskeborn**,
+**Michael Richmond**, and **Atsushi Abe**. First demonstrated
+in April 2009 using modified LTO-4 drives, the technology
+utilizes the native dual-partition capability of LTO-5
+magnetic tape. A dedicated index partition stores file
+system metadata in XML format, while a larger data partition
+stores file contents and historical copies of the index.
+A FUSE-based implementation provides access to files through
+standard operating system interfaces. The self-describing
+format eliminates dependence on external catalogs and
+proprietary storage management software, improving media
+portability and long-term data accessibility. In April 2016,
+LTFS becomes an international standard, ISO/IEC 20919:2016.
+
+[David Pease et al. — The Linear Tape File System (May 6, 2010)](https://msstconference.org/MSST-history/2010/Papers/MSST/Pease.pdf)
+[IBM Research — The Linear Tape File System (May 6, 2010)](https://research.ibm.com/publications/the-linear-tape-file-system)
+[IBM Almaden Research Center — Linear Tape File System, MSST Presentation (2010)](https://msstconference.org/MSST-history/2010/Presentations/Research/8.Pease.pdf)
+[Arnon Amir et al. — File-Based Media Workflows using LTFS Tapes (October 2010)](https://lucasvr.gobolinux.org/publications/2010-ACMMM-FileBasedWorkflows-LTFS.pdf)
+[IBM — IBM System Storage Solutions Handbook (2016)](https://www.redbooks.ibm.com/redbooks/pdfs/sg245250.pdf#page=59)
+[David Pease — Linear Tape File System Now an International Standard (June 9, 2016)](https://www.snia.org/blog/2016/linear-tape-file-system-now-international-standard)
 
 - `2010` Backupify SaaS data backup
 
-On July 12, 2010, `Backupify` introduces `Backupify for Google
-Apps`, its first enterprise-focused backup service. Designed
-primarily for small and medium-sized businesses, the service
-provides automated daily backups of Gmail, Google Docs,
-Calendar, Contacts, and Sites using `Amazon S3` as an
-independent storage infrastructure. Administrators can access
-backup data through a web interface or download it locally.
+On July 12, 2010, Backupify, founded in 2008 by **Rob May**,
+introduces **Backupify for Google Apps**, its first enterprise-focused
+backup service. Previously focused on protecting consumer social
+media data, the company extends its technology to business SaaS
+applications. The service provides automated daily backups of Gmail,
+Google Docs, Calendar, Contacts, and Sites using Amazon S3 as an
+independent storage infrastructure. Subscription plans range from
+$9.95 to $59.95 per month. Administrators can access backup data
+through a web interface or download it locally for manual recovery.
 The service extends data protection beyond locally managed
 infrastructure and contributes to the development of the
 cloud-to-cloud backup market.
@@ -1290,111 +1572,145 @@ cloud-to-cloud backup market.
 [Andrew R. Hickey — Backupify Eyes Channel For Google Apps Cloud Backup, CRN (July 12, 2010)](https://www.crnfrance.fr/news/storage/225702938/backupify-eyes-channel-for-google-apps-cloud-backup)
 [Daniel Dern — Backupify Offers Business Backup For Google Apps Data, InformationWeek (July 22, 2010)](https://www.informationweek.com/cyber-resilience/backupify-offers-business-backup-for-google-apps-data)
 [John DeWolf — Our Journey to the Enterprise, Backupify (May 17, 2013)](https://www.backupify.com/blog/our-journey-to-the-enterprise/)
+[Erick Schonfeld — First Round, Betaworks, And Angels Back Up Backupify With $900K, TechCrunch (February 16, 2010)](https://techcrunch.com/2010/02/16/backupify-900k/)
+[Leena Rao — Backupify Raises $4.5 Million To Back Up Data In The Cloud, TechCrunch (September 7, 2010)](https://techcrunch.com/2010/09/07/backupify-raises-4-5-million-to-back-up-data-in-the-cloud/)
+[Leena Rao — Backupify Backupified 136 Million Tweets, 713 Million Emails In 2010, TechCrunch (January 18, 2011)](https://techcrunch.com/2011/01/18/backupify-backupified-136-million-tweets-713-million-emails-in-2010/)
 
 - `2010` Veeam Instant VM Recovery
 
-On October 20, 2010, `Veeam Software` releases
-`Veeam Backup & Replication 5.0`, introducing
-`Instant VM Recovery` based on its `vPower` technology.
-Virtual machines can run directly from compressed and
-deduplicated backup files without prior restoration to
-production storage. The technology also enables automated
-backup recoverability verification through `SureBackup`
-and the execution of virtual machines in isolated test
-environments. This approach significantly reduces recovery
-times and enables rapid resumption of business operations.
+On October 20, 2010, Veeam Software releases Veeam Backup &
+Replication 5.0, introducing **Instant VM Recovery** based on
+its **vPower** technology. Virtual machines can run directly
+from compressed and deduplicated backup files through an emulated
+NFS datastore without prior restoration to production storage.
+The underlying recovery mechanism is described in patent
+applications by **Ratmir Timashev** and **Anton Gostev**, with
+a priority date of July 19, 2010. The technology also enables
+automated backup recoverability verification through **SureBackup**
+and the execution of virtual machines in isolated test environments.
+This approach significantly reduces recovery times and enables
+rapid resumption of business operations.
 
 [Veeam — Veeam Takes VMware Backup to a New Level (August 30, 2010)](https://www.veeam.com/company/press-release/veeam-takes-vmware-backup-to-a-new-level.html)
 [Veeam — New Veeam Backup & Replication v5 Encourages Organizations to Virtualize Enterprise Applications on VMware vSphere (October 20, 2010)](https://www.veeam.com/company/press-release/new-veeam-backup-and-replication-v5-encourages-organizations-to-virtualize-enterprise-applications-on-vmware-vsphere.html)
 [virtualization.info — Release: Veeam Backup & Replication 5.0 (October 20, 2010)](https://virtualization.info/2010/10/20/release-veeam-backup-replication-5-0/)
+[Ratmir Timashev and Anton Gostev — Systems, Methods, and Computer Program Products for Instant Recovery of Image Level Backups, US20120017114A1 (2012)](https://patents.google.com/patent/US20120017114/en)
+[Ratmir Timashev and Anton Gostev — Systems, Methods, and Computer Program Products for Instant Recovery of Image Level Backups, US8332689B2 (2012)](https://patents.google.com/patent/US8332689B2/en)
+[Veeam — Veeam Software Announces Five Pending Patents for VMware Data Protection and Disaster Recovery (August 30, 2010)](https://www.veeam.com/company/press-release/veeam-software-announces-five-pending-patents-for-vmware-data-protection-and-disaster-recovery.html)
 
-- `2011` NVM Express (NVMe 1.0) specification
+- `2011` NVM Express storage interface
 
 On March 1, 2011, the NVM Express Working Group, chaired
-by Amber Huffman of `Intel`, releases the first `NVM Express`
-(NVMe) specification after 18 months of collaborative
-development involving 80 companies. The specification defines
-a standardized host controller interface for non-volatile
-memory storage over `PCI Express` (PCIe). Its architecture
-supports up to approximately 65,000 I/O queues with up to
-65,536 entries per queue. Separate submission and completion
-queues and a streamlined command set reduce processing
-overhead and access latency, enabling efficient utilization
-of solid-state drives and multicore processors.
+by **Amber Huffman** of Intel, releases the first **NVMe**
+(NVM Express) specification after 18 months of collaborative
+development involving 80 companies. Unlike legacy storage
+interfaces designed primarily for mechanical hard drives,
+NVMe provides a standardized host controller interface
+optimized for non-volatile memory storage over PCI Express
+(PCIe). Its architecture supports up to 65,535 I/O submission
+and completion queues of each type, with up to 65,536 entries
+per queue. Independent queues allow processor cores to handle
+I/O operations in parallel, reducing synchronization overhead.
+A streamlined command set reduces processing overhead and
+access latency, enabling efficient utilization of solid-state
+drives and multicore processors.
 
 [NVM Express Working Group — NVM Express 1.0 Specification (March 1, 2011)](https://nvmexpress.org/wp-content/uploads/NVM-Express-1_0-Gold.pdf)
 [NVM Express — 2011 Publication Archive](https://nvmexpress.org/2011/)
 [NVM Express — NVMe Overview (2016)](https://www.nvmexpress.org/wp-content/uploads/NVMe_Overview.pdf)
 [NVM Express — NVM Express FAQ (2014)](https://www.nvmexpress.org/wp-content/uploads/NVMe-FAQ.pdf)
+[Amber Huffman — Welcome to NVM Express (May 31, 2011)](https://nvmexpress.org/welcome-to-nvm-express/)
+[NVM Express — New Promoter Group Formed to Advance NVM Express (June 1, 2011)](https://nvmexpress.org/wp-content/uploads/2013/04/NVMe_Press_Release_New-Promoter-Group_20110601.pdf)
 
-- `2011` Nutanix hyperconverged infrastructure (HCI)
+- `2011` Nutanix hyperconverged infrastructure
 
-On August 16, 2011, `Nutanix` launches its `Complete Cluster`
-platform, integrating compute and distributed storage within
-a single scale-out architecture. Each `Complete Block`
+On August 16, 2011, Nutanix, founded in 2009 by
+**Dheeraj Pandey**, **Mohit Aron**, and **Ajeet Singh**,
+launches its **Complete Cluster** platform, integrating compute
+and distributed storage within a single scale-out architecture
+inspired by Google's infrastructure. Each Complete Block
 contains four x86 server nodes running VMware ESXi, with
-local flash storage and hard disk drives managed by a
-distributed software layer. The platform eliminates the need
-for separate SAN infrastructure and incorporates snapshots,
-replication, virtual machine cloning, and integrated backup
-and recovery capabilities. This architecture contributes
-to the emergence of the hyperconverged infrastructure (HCI)
-market.
+local flash storage and hard disk drives aggregated into a
+shared storage pool by a distributed software layer. Storage
+capacity and computing resources scale together as new nodes
+are added. The platform eliminates the need for separate SAN
+infrastructure and incorporates snapshots, replication, virtual
+machine cloning, and integrated backup and recovery capabilities.
+This architecture contributes to the emergence of the
+hyperconverged infrastructure (HCI) market.
 
 [Nutanix — Nutanix Aims to Ban the SAN from Virtualized Datacenters (August 16, 2011)](https://www.nutanix.com/press-releases/2011/nutanix-aims-to-ban-the-san-from-virtualized-datacenters)
 [Deni Connor — Nutanix Launches Server/Storage Appliance for Virtual Environments, Network World (August 17, 2011)](https://www.networkworld.com/article/696796/network-storage-nutanix-launches-server-storage-appliance-for-virtual-environments.html)
 [Leila Meyer — Nutanix Complete Cluster Combines Server and Storage Infrastructure, THE Journal (August 22, 2011)](https://thejournal.com/articles/2011/08/22/nutanix-complete-cluster-combines-server-and-storage-for-enterprise-class-virtualization.aspx)
 [Nutanix — Registration Statement, Amendment No. 1 to Form S-1 (April 4, 2016)](https://www.sec.gov/Archives/edgar/data/1618732/000119312516529509/d937439ds1a.htm)
+[Nutanix — Nutanix Raises $13.2 Million in Oversubscribed Series A Round of Funding (2011)](https://www.nutanix.com/en_gb/press-releases/2011/press-release-1)
+[StorageNewsletter — One More Start-Up Discovered: Nutanix (March 23, 2011)](https://www.storagenewsletter.com/2011/03/23/one-more-new-start-up-discovered-nutanix/)
 
 - `2012` AWS Storage Gateway hybrid cloud storage
 
-On January 25, 2012, `Amazon Web Services` introduces
-`AWS Storage Gateway` in beta, connecting on-premises
-infrastructure with `Amazon S3` through a virtual storage
-appliance initially supporting VMware ESXi. Local iSCSI
-volumes are backed up asynchronously to the cloud as
-encrypted `Amazon EBS` snapshots. Data can be restored
-locally or accessed through Amazon EC2 instances. On
-October 29, the service becomes generally available,
-introducing gateway-cached volumes that store primary
-data in the cloud while caching frequently accessed data
-locally. The service facilitates hybrid cloud storage,
+On January 25, 2012, Amazon Web Services introduces
+**AWS Storage Gateway** in beta, connecting on-premises
+infrastructure with Amazon S3 through a virtual storage
+appliance initially supporting VMware ESXi 4.1. Local
+iSCSI volumes are backed up asynchronously to the cloud
+as AES-256-encrypted Amazon EBS snapshots. Data can be
+restored locally or accessed through Amazon EC2 instances.
+On October 29, the service becomes generally available,
+introducing gateway-cached volumes that store primary data
+in the cloud while caching frequently accessed data locally.
+On October 31, **David Carl Salyers**, **Pradeep Vincent**,
+**Ankur Khetrapal**, and **Kestutis Patiejunas** file patent
+applications describing cached volume management and recovery
+mechanisms. The service facilitates hybrid cloud storage,
 backup, and disaster recovery.
 
 [Amazon — Amazon Web Services Announces AWS Storage Gateway to Connect Enterprise Data with the Cloud (January 25, 2012)](https://press.aboutamazon.com/2012/1/amazon-web-services-announces-aws-storage-gateway-to-connect-enterprise-data-with-the-cloud)
 [Jeff Barr — The AWS Storage Gateway: Integrate Your Existing On-Premises Applications with AWS Cloud Storage (January 25, 2012)](https://aws.amazon.com/blogs/aws/the-aws-storage-gateway-integrate-your-existing-on-premises-applications-with-aws-cloud-storage/)
 [Liam Tung — Amazon Primes S3 as Backup Facility, iTnews (January 27, 2012)](https://www.itnews.com.au/news/amazon-primes-s3-as-backup-facility-288243)
 [Jeff Barr — AWS Storage Gateway: Now Generally Available and New Support for Gateway-Cached Volumes (October 29, 2012)](https://aws.amazon.com/blogs/aws/aws-storage-gateway-new-gateway-cached-volume-model/)
+[David Carl Salyers, Pradeep Vincent, Ankur Khetrapal, and Kestutis Patiejunas — Cached Volumes at Storage Gateways, US9268652B1 (Filed October 31, 2012)](https://patents.google.com/patent/US9268652B1/en)
+[David Carl Salyers, Pradeep Vincent, Ankur Khetrapal, and Kestutis Patiejunas — Efficient Recovery of Storage Gateway Cached Volumes, US9268651B1 (Filed October 31, 2012)](https://patents.google.com/patent/US9268651B1/en)
+[Amazon Web Services — Document History for the Volume Gateway User Guide](https://docs.aws.amazon.com/storagegateway/latest/vgw/DocumentHistory.html)
 
-- `2012` Erasure Coding in distributed cloud storage
+- `2012` Local Reconstruction Codes in cloud storage
 
-In June 2012, Cheng Huang and seven other researchers from
-`Microsoft` present `Local Reconstruction Codes` (LRC) at
-the USENIX Annual Technical Conference in Boston. Implemented
-in `Windows Azure Storage`, the technology uses 12 data
-fragments, two local parity fragments, and two global parity
-fragments, achieving a storage overhead of approximately 33%.
-Reconstruction of a single missing data fragment requires
-reading only six fragments instead of twelve with conventional
-Reed-Solomon coding. This approach reduces network bandwidth
-and disk I/O requirements during recovery, improving the
-efficiency of large-scale distributed cloud storage systems.
+In June 2012, **Cheng Huang**, **Huseyin Simitci**,
+**Yikang Xu**, **Aaron Ogus**, **Brad Calder**,
+**Parikshit Gopalan**, **Jin Li**, and **Sergey Yekhanin**
+from Microsoft present **LRC** (Local Reconstruction Codes)
+at the USENIX Annual Technical Conference in Boston.
+Implemented in Windows Azure Storage, the technology divides
+12 data fragments into two local groups, adding two local
+and two global parity fragments. This configuration achieves
+a storage overhead of approximately 33% and tolerates any
+three simultaneous fragment failures. Reconstruction of a
+single missing data fragment requires reading only six
+fragments instead of twelve with conventional Reed-Solomon
+coding. This approach reduces network bandwidth and disk
+I/O requirements during recovery, improving the efficiency
+of large-scale distributed cloud storage systems.
 
 [Cheng Huang et al. — Erasure Coding in Windows Azure Storage, USENIX ATC (June 2012)](https://www.usenix.org/conference/atc12/technical-sessions/presentation/huang)
 [Cheng Huang et al. — Erasure Coding in Windows Azure Storage, Conference Presentation (June 2012)](https://www.usenix.org/sites/default/files/conference/protected-files/huang_atc12_slides_0.pdf)
 [Osama Khan et al. — Rethinking Erasure Codes for Cloud File Systems: Minimizing I/O for Recovery and Degraded Reads (February 2012)](https://www.microsoft.com/en-us/research/publication/rethinking-erasure-codes-cloud-file-systems-minimizing-io-recovery-degraded-reads/)
 [Rob Knies — The Code That No One in the Cloud Can Live Without, Microsoft Research (July 2, 2014)](https://www.microsoft.com/en-us/research/blog/the-code-that-no-one-in-the-cloud-can-live-without/)
+[Cheng Huang et al. — Erasure Coding in Windows Azure Storage, Full Conference Proceedings (June 2012)](https://www.usenix.org/system/files/tech-schedule/atc12_proceedings_0.pdf#page=25)
+[USENIX — 2012 USENIX Annual Technical Conference Reports (October 2012)](https://www.usenix.org/system/files/login/articles/login1210_reports.pdf)
+[USENIX — Erasure Coding in Windows Azure Storage, Original Conference Presentation Video (June 2012)](https://www.youtube.com/watch?v=ExVw_Qc2-Qo)
 
 - `2012` Ceph distributed storage system
 
-On July 3, 2012, the `Ceph` project releases `Argonaut`
+On July 3, 2012, the **Ceph** project releases Argonaut
 (v0.48), establishing its first long-term stable release
-series. Originally developed by Sage Weil at the University
-of California, Santa Cruz, Ceph is built on the distributed
-`RADOS` object storage layer and uses the `CRUSH` algorithm
-to determine data placement without a centralized lookup
-table. Its unified architecture integrates object storage,
-block storage (RBD), and a distributed file system (CephFS).
+series. Development begins in 2004 under **Sage Weil** at
+the University of California, Santa Cruz, with the initial
+architecture presented in November 2006. Ceph is built on
+the distributed **RADOS** object storage layer and uses the
+**CRUSH** algorithm to determine data placement without a
+centralized lookup table, distributing replicas across failure
+domains and minimizing data movement during cluster expansion.
+Its unified architecture integrates object storage, block
+storage (RBD), and a distributed file system (CephFS).
 The system enables scalable, self-healing, and fault-tolerant
 storage clusters built using commodity server hardware.
 
@@ -1403,384 +1719,555 @@ storage clusters built using commodity server hardware.
 [Ceph — Argonaut Release Notes](https://github.com/ceph/ceph/blob/main/doc/releases/argonaut.rst)
 [IBM — IBM Storage Ceph Concepts and Architecture Guide (June 2024)](https://www.redbooks.ibm.com/redpapers/pdfs/redp5721.pdf)
 [Sage A. Weil, Scott A. Brandt, Ethan L. Miller, Darrell D. E. Long and Carlos Maltzahn — Ceph: A Scalable, High-Performance Distributed File System, OSDI (November 2006)](https://www.usenix.org/legacy/events/osdi06/tech/full_papers/weil/weil.pdf)
+[Sage A. Weil, Scott A. Brandt, Ethan L. Miller and Carlos Maltzahn — CRUSH: Controlled, Scalable, Decentralized Placement of Replicated Data, SC (November 2006)](https://ceph.io/assets/pdfs/weil-crush-sc06.pdf)
 
 - `2012` Amazon Glacier cloud archival storage
 
-On August 21, 2012, `Amazon Web Services` announces
-`Amazon Glacier`, a cloud storage service designed for
+On August 21, 2012, Amazon Web Services announces
+**Amazon Glacier**, a cloud storage service designed for
 long-term data retention and infrequently accessed information.
-The service organizes archives into logical containers called
-vaults and is designed to provide annual data durability of
-99.999999999%. Storage prices start at $0.01 per GB per month,
-with data retrieval typically requiring three to five hours.
-The service offers a scalable, low-cost alternative to
-locally managed tape-based archival infrastructure and
-facilitates long-term cloud-based backup and archiving.
+Introduced under **Alyssa Henry**, Vice President of AWS
+Storage Services, the service organizes archives into logical
+containers called vaults. Data is automatically replicated
+across multiple facilities, with continuous integrity checks
+and automatic repair mechanisms designed to provide annual
+data durability of 99.999999999%. Storage prices start at
+$0.01 per GB per month, with data retrieval typically
+requiring three to five hours. The service offers a scalable,
+low-cost alternative to locally managed tape-based archival
+infrastructure and facilitates long-term cloud-based backup
+and archiving.
 
 [Amazon — Amazon Web Services Announces Amazon Glacier (August 21, 2012)](https://press.aboutamazon.com/2012/8/amazon-web-services-announces-amazon-glacier)
 [Jeff Barr — Amazon Glacier: Archival Storage for One Penny Per GB Per Month (August 21, 2012)](https://aws.amazon.com/blogs/aws/amazon-glacier-offsite-archival-storage-for-one-penny-per-gb-per-month/)
 [Steve O'Hear — Amazon Web Services Announces Amazon Glacier: Cheap Cloud Storage for Archives and Backups, TechCrunch (August 21, 2012)](https://techcrunch.com/2012/08/21/amazon-web-services-announces-amazon-glacier-cheap-cloud-storage-for-archives-and-backups/)
 [Channy Yun — Happy 10th Anniversary, Amazon S3 Glacier: A Decade of Cold Storage in the Cloud (August 22, 2022)](https://aws.amazon.com/blogs/aws/happy-10th-anniversary-amazon-s3-glacier-a-decade-of-cold-storage-in-the-cloud/)
+[Amazon Web Services — Amazon Glacier Developer Guide, API Version 2012-06-01](https://docs.aws.amazon.com/pdfs/amazonglacier/latest/dev/glacier-dg.pdf)
 
-- `2012` Microsoft Resilient File System (ReFS)
+- `2012` Microsoft Resilient File System
 
-In 2012, `Microsoft` introduces the `Resilient File System`
-(ReFS) with `Windows Server 2012`. Designed to improve data
-integrity, availability, and scalability, the file system
-uses transactional allocate-on-write metadata updates,
-mandatory metadata checksums, and optional file data
-checksums through Integrity Streams. A background data
-scrubber periodically scans storage volumes to detect
-latent corruption. Integration with mirrored `Storage Spaces`
-enables automatic repair of corrupted data using redundant
-copies without taking the affected volume offline.
+On January 16, 2012, **Surendra Verma**, a development
+manager on Microsoft's Storage and File System team,
+presents **ReFS** (Resilient File System), subsequently
+released with Windows Server 2012. Retaining compatibility
+with widely used NTFS features, the file system uses
+transactional allocate-on-write metadata updates, mandatory
+metadata checksums, and optional file data checksums through
+Integrity Streams. A background data scrubber periodically
+scans storage volumes to detect latent corruption. Integration
+with mirrored **Storage Spaces** enables automatic repair of
+corrupted data using redundant copies. When automatic repair
+is impossible, ReFS isolates unrecoverable corruption without
+taking the entire volume offline, improving data integrity,
+availability, and scalability.
 
 [Microsoft — Resilient File System](https://learn.microsoft.com/en-us/windows/win32/w8cookbook/resilient-file-system--refs-)
 [Microsoft — Resilient File System Overview](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/hh831724%28v%3Dws.11%29)
 [Steven Sinofsky — Building the Next Generation File System for Windows: ReFS, Building Windows 8 (January 16, 2012)](https://learn.microsoft.com/en-us/archive/blogs/b8/building-the-next-generation-file-system-for-windows-refs)
+[Microsoft — Windows Server 2012 Evaluation Guide (2012)](https://download.microsoft.com/download/5/b/2/5b254183-fa53-4317-b577-7561058cef42/ws%202012%20evaluation%20guide.pdf#page=148)
+[Microsoft — Windows Server 2012 File System Enhancements: ReFS & Storage Spaces, TechEd New Zealand (September 5, 2012)](https://learn.microsoft.com/en-us/shows/teched-new-zealand-2012/wsv309)
+[Microsoft Engineers File System for a New Era, PCWorld (January 17, 2012)](https://www.pcworld.com/article/473662/microsoft_engineers_file_system_for_a_new_era.html)
 
 - `2013` Separation of compute and storage in cloud analytics
 
-In August 2013, `Amazon Web Services` publishes architectural
-guidelines authored by Parviz Deyhim describing the use of
-`Amazon S3` instead of `HDFS` as the persistent storage layer
-for `Amazon EMR`. Hadoop processing nodes stream data directly
-from object storage through parallel HTTP connections.
+In August 2013, Amazon Web Services publishes architectural
+guidelines authored by **Parviz Deyhim**, describing the use
+of Amazon S3 instead of HDFS as the persistent storage layer
+for Amazon EMR, a Hadoop-based processing service introduced
+on April 2, 2009. Hadoop processing nodes stream data directly
+from object storage through parallel HTTP connections, while
+local storage remains available for temporary processing data.
 This architecture enables independent scaling of compute
 and storage resources, allows multiple computing clusters
 to process shared datasets, and permits clusters to be
 terminated after processing without losing persistent data.
 The approach reduces infrastructure costs and eliminates
-the need to maintain dedicated HDFS storage capacity.
+the need to maintain dedicated HDFS storage capacity for
+persistent datasets.
 
 [Parviz Deyhim — Best Practices for Amazon EMR, Amazon Web Services (August 2013)](https://d0.awsstatic.com/whitepapers/aws-amazon-emr-best-practices.pdf#page=24)
 [Amazon Web Services — Nasdaq’s Architecture Using Amazon EMR and Amazon S3 for Ad Hoc Access to a Massive Data Set (2015)](https://aws.amazon.com/blogs/big-data/nasdaqs-architecture-using-amazon-emr-and-amazon-s3-for-ad-hoc-access-to-a-massive-data-set/)
+[Amazon — Amazon Web Services Launches Amazon Elastic MapReduce — a Web Service for Processing Vast Amounts of Data (April 2, 2009)](https://press.aboutamazon.com/2009/4/amazon-web-services-launches-amazon-elastic-mapreduce-a-web-service-for-processing-vast-amounts-of-data)
+[Jeff Barr — Announcing Amazon Elastic MapReduce (April 2, 2009)](https://aws.amazon.com/blogs/aws/announcing-amazon-elastic-mapreduce/)
+[Jeff Barr — Amazon Elastic MapReduce Now Available in Europe (July 7, 2009)](https://aws.amazon.com/blogs/aws/amazon-elastic-mapreduce-now-available-in-europe/)
 
 - `2014` VMware Virtual SAN software-defined storage
 
-On March 12, 2014, `VMware` announces the general availability
-of `VMware Virtual SAN` (VSAN), initially presented at VMworld
-in August 2013. Integrated directly into the `vSphere` kernel,
-the software aggregates local hard disks and flash devices
-across x86 servers into a resilient distributed datastore.
-Flash-based read and write caching accelerates storage
-operations, while Storage Policy-Based Management (SPBM)
-automates storage provisioning and management at the individual
-virtual machine level. The architecture enables incremental
+On March 12, 2014, VMware announces the general availability
+of **VMware Virtual SAN** (VSAN), initially presented at VMworld
+in August 2013. Development begins in the summer of 2010
+under architect **Christos Karamanolis**. Integrated directly
+into the vSphere kernel, the software aggregates local hard
+disks and flash devices across x86 servers into a resilient
+distributed datastore. Flash-based read and write caching
+accelerates storage operations, while **SPBM** (Storage
+Policy-Based Management) automates storage provisioning
+and defines performance and fault-tolerance requirements
+for individual virtual machines. The object-based architecture
+distributes data across multiple hosts and enables incremental
 scaling by adding disks or server nodes to the cluster.
 
 [VMware — VMware Announces General Availability of VMware Virtual SAN (March 12, 2014)](https://www.globenewswire.com/news-release/2014/03/12/1325240/0/en/vmware-announces-general-availability-of-vmware-virtual-san.html)
 [Lyle Smith — VMware Virtual SAN (VSAN) Now Generally Available, StorageReview (March 12, 2014)](https://www.storagereview.com/news/vmware-virtual-san-vsan-now-generally-available)
 [Joab Jackson — VMware Launches Virtual SAN Software, Network World (March 12, 2014)](https://www.networkworld.com/article/688400/data-center-vmware-launches-virtual-san-software.html)
 [VMware — VMware Reports First Quarter 2014 Results, SEC Exhibit 99.1 (April 22, 2014)](https://www.sec.gov/Archives/edgar/data/1124610/000119312514152662/d715342dex991.htm)
+[Computer History Museum — Oral History of Christos Karamanolis (2024)](https://archive.computerhistory.org/resources/access/text/2024/08/102808973-05-01-acc.pdf#page=28)
+[Cormac Hogan and Duncan Epping — Essential Virtual SAN (VSAN): Administrator’s Guide to VMware Virtual SAN (July 2014)](https://www.oreilly.com/library/view/essential-virtual-san/9780133855036/pref06.html)
+[Christos Karamanolis and Soam Vasani — Scalable Distributed Storage Architecture, WO2015030901A1 (2015)](https://patents.google.com/patent/WO2015030901A1/en)
+[Christos Karamanolis, Mansi Shah and Nathan Burnett — Virtual Disk Blueprints for a Virtualized Storage Area Network, US20150058555A1 (Filed August 26, 2013)](https://patents.google.com/patent/US20150058555A1/en)
 
 - `2014` Ceph Erasure Coding
 
-On May 7, 2014, the `Ceph` project releases `Firefly`
+On May 7, 2014, the Ceph project releases Firefly
 (v0.80), its first stable release supporting erasure-coded
-storage pools within `RADOS`. Previously introduced for
-testing in version 0.78, the technology divides objects
-into data and coding fragments distributed across storage
-devices using the `CRUSH` algorithm. Missing fragments
-can be reconstructed from surviving fragments without
-maintaining complete copies of each object. Support for
-multiple erasure coding schemes enables configurable
-fault tolerance with lower storage overhead than full
-replication, improving the efficiency of distributed
-storage systems.
+storage pools within RADOS. Previously introduced for
+testing on March 22 in version 0.78, the implementation
+includes contributions from **Loïc Dachary**, **Samuel Just**,
+and **David Zafman**. The technology divides objects into
+K data fragments and M coding fragments distributed across
+storage devices using the CRUSH algorithm. A pluggable
+architecture supports multiple coding schemes, with the
+Jerasure implementation of Reed-Solomon coding enabled
+by default. Missing fragments can be reconstructed from
+surviving fragments without maintaining complete copies
+of each object, enabling configurable fault tolerance
+with lower storage overhead than full replication.
 
 [Sage Weil — v0.80 Firefly released (May 7, 2014)](https://ceph.io/en/news/blog/2014/v0-80-firefly-released/)
 [Ceph — Firefly Release Notes](https://docs.ceph.com/en/latest/releases/firefly/)
 [Sage Weil — v0.78 released (March 22, 2014)](https://www.ceph.io/en/news/blog/2014/v0-78-released/)
 [Sage Weil — v0.79 released (April 7, 2014)](https://www.ceph.com/en/news/blog/2014/v0-79-released/)
+[Loïc Dachary — Benchmarking Ceph Erasure Code Plugins (December 21, 2013)](https://www.ceph.com/en/news/blog/2013/benchmarking-ceph-erasure-code-plugins/)
+[Loïc Dachary — Ceph Erasure Code Jerasure Plugin Benchmarks (May 28, 2014)](https://blog.dachary.org/2014/05/28/ceph-erasure-code-jerasure-plugin-benchmarks/)
+[Ceph — Jerasure Plugin Architecture](https://docs.ceph.com/en/tentacle/dev/osd_internals/erasure_coding/jerasure/)
 
-- `2014` Microsoft Azure Site Recovery (DRaaS)
+- `2014` Microsoft Azure Site Recovery
 
-On October 2, 2014, `Microsoft` announces the general
+On October 2, 2014, Microsoft announces the general
 availability of disaster recovery to Azure through
-`Azure Site Recovery` (ASR), an evolution of Hyper-V
-Recovery Manager introduced in January 2014. Built on
-`Hyper-V Replica` and System Center Virtual Machine Manager,
-the service enables encrypted replication of on-premises
-virtual machines to Azure at intervals as short as 30 seconds,
-automated failover, failback, and non-disruptive recovery
-plan testing. The Disaster Recovery as a Service (DRaaS)
-model enables organizations to use cloud infrastructure
-instead of maintaining a dedicated secondary data center.
+**ASR** (Azure Site Recovery), an evolution of Hyper-V
+Recovery Manager released on January 16, 2014, for
+orchestrating recovery between customer-managed data centers.
+Direct replication to Azure becomes available in public
+preview on June 19. Built on Hyper-V Replica and System
+Center Virtual Machine Manager, the service enables encrypted
+replication of on-premises virtual machines to geo-redundant
+Azure Storage, automated failover, failback, and non-disruptive
+recovery plan testing. Integration with Azure Automation
+enables customized recovery workflows. The **DRaaS** (Disaster
+Recovery as a Service) model enables organizations to use
+cloud infrastructure instead of maintaining a dedicated
+secondary data center.
 
 [Microsoft — Windows Azure Hyper-V Recovery Manager is Now Generally Available (January 16, 2014)](https://www.microsoft.com/en-us/windows-server/blog/2014/01/16/windows-azure-hyper-v-recovery-manager-is-now-generally-available/)
 [Microsoft — Disaster Recovery to Microsoft Azure – Part 2 (June 21, 2014)](https://techcommunity.microsoft.com/blog/Virtualization/disaster-recovery-to-microsoft-azure-8211-part-2/382173)
 [Simon Sharwood — Azure Turns on Disaster Recovery Service, The Register (June 20, 2014)](https://www.theregister.com/off-prem/2014/06/20/azure-turns-on-disaster-recovery-service/740627)
 [Microsoft — Announcing the GA of Disaster Recovery to Azure using Azure Site Recovery (October 2, 2014)](https://techcommunity.microsoft.com/blog/systemcenterblog/announcing-the-ga-of-disaster-recovery-to-azure-using-azure-site-recovery/349836)
+[Microsoft — Upcoming Preview of 'Disaster Recovery to Azure' Functionality in Hyper-V Recovery Manager (May 15, 2014)](https://techcommunity.microsoft.com/blog/Virtualization/upcoming-preview-of-disaster-recovery-to-azure-functionality-in-hyper-v-recovery/382176)
+[Microsoft — Disaster Recovery to Microsoft Azure – Part 1 (June 20, 2014)](https://techcommunity.microsoft.com/blog/Virtualization/disaster-recovery-to-microsoft-azure-8211-part-1/382174)
+[Microsoft — Azure Site Recovery FAQ (June 25, 2014)](https://techcommunity.microsoft.com/blog/Virtualization/azure-site-recovery---faq/382168)
+
+- `2015` Rubrik converged data management
+
+On March 24, 2015, Rubrik, founded in 2014 by **Bipul Sinha**
+(CEO), **Arvind Nithrakashyap** (CTO), **Arvind Jain** (VP of
+Engineering), and **Soham Mazumdar** (Architect), introduces
+its **Converged Data Management** platform. On May 26, the
+company announces general availability of the r300 Series
+Hybrid Cloud Appliance, a 2U system containing up to four
+x86 nodes. Built upon a distributed, version-aware file
+system combining flash memory and hard disk drives, the
+platform integrates backup, deduplication, compression,
+search, recovery, and cloud archiving. Virtual machines
+can be recovered by mounting backup snapshots directly
+from the appliance without waiting for full data restoration.
+The scale-out architecture eliminates the need for separate
+backup servers and dedicated storage systems. In August 2015,
+version 2.0 introduces native asynchronous replication and
+integrated disaster recovery capabilities.
+
+[Jason Verge — Rubrik Raises $10M for Converged Data Management System (March 24, 2015)](https://www.datacenterknowledge.com/management/rubrik-raises-10m-for-converged-data-management-system)
+[Joseph F. Kovar — Rubrik Exits Stealth With $10M and Plans to Simplify Data Protection (March 27, 2015)](https://www.crn.com/news/storage/300076310/rubrik-exits-stealth-with-10m-and-plans-to-simplify-data-protection)
+[Rubrik — General Availability of r300 Series Hybrid Cloud Appliance (May 26, 2015)](https://www.rubrik.com/company/newsroom/press-releases/15/rubrik-raises-41-million-series-b-led-by-greylock-partners-announces-general-availability-of-r300-series-hybrid-cloud-appliance)
+[Rubrik — Unlimited Replication for Disaster Recovery and Version 2.0 (August 19, 2015)](https://www.rubrik.com/company/newsroom/press-releases/15/rubrik-introduces-unlimited-replication-for-disaster-recovery-and-a-new-hybrid-cloud-appliance-model-with-version-2-0)
+[Rubrik — Company History](https://www.rubrik.com/company)
+
+- `2015` Cohesity hyperconverged secondary storage
+
+On June 17, 2015, Cohesity, founded in June 2013 by
+**Mohit Aron**, a former Google File System engineer and
+co-founder of Nutanix, unveils the **Cohesity Data Platform**.
+On October 14, the platform becomes commercially available
+with the C2000 Series appliances, combining four clustered
+nodes in a 2U chassis. The underlying **OASIS** (Open
+Architecture for Scalable, Intelligent Storage) operating
+environment integrates backup and recovery, global
+deduplication, snapshots, thin cloning, file services,
+and in-place data analytics. Native NFS and SMB support
+allows backup data to be reused for development and testing
+without creating full physical copies. The scale-out
+architecture extends the principles of hyperconvergence
+from primary to secondary storage, consolidating previously
+isolated data management workloads into a unified platform.
+
+[Cohesity — Cohesity Shines a Light on Dark Data with its Radically Efficient Secondary Storage Platform (June 17, 2015)](https://www.cohesity.com/newsroom/press/cohesity-shines-a-light-on-dark-data-with-its-radically-efficient-secondary-storage-platform/)
+[Cohesity — Cohesity Launches the Industry's First Secondary Storage Solution to Unify Fragmented Data Landscape (October 14, 2015)](https://www.cohesity.com/newsroom/press/cohesity-data-platform-ga/)
+[Mohit Aron — The Cohesity Data Platform Is Generally Available (October 14, 2015)](https://www.cohesity.com/blogs/the-cohesity-data-platform-is-ga/)
+[Network World — Google-infused Storage Startup Cohesity Reveals Itself (June 17, 2015)](https://www.networkworld.com/article/940170/google-infused-storage-startup-cohesity-reveals-itself.html)
+[Joseph F. Kovar — Cohesity Exits Stealth With $70M Cash, Converged Secondary Storage Solution (June 18, 2015)](https://www.crn.com/news/storage/300077210/cohesity-exits-stealth-with-70m-cash-converged-secondary-storage-solution)
 
 - `2016` Microsoft ReFS Block Cloning
 
-In 2016, `Microsoft` introduces `Block Cloning` in the
-`Resilient File System` (ReFS) with `Windows Server 2016`.
+In 2016, Microsoft introduces **Block Cloning** in the
+Resilient File System (ReFS) with Windows Server 2016.
 The technology enables file regions within the same volume
-to share physical storage blocks through metadata operations
-instead of physical data copying. Reference counting and
-an allocate-on-write mechanism preserve file independence
-by allocating new blocks when shared data is modified.
+to share physical storage blocks by remapping logical clusters
+through metadata operations instead of physical data copying.
+Applications initiate cloning operations through the
+FSCTL_DUPLICATE_EXTENTS_TO_FILE control code. Reference
+counting and an allocate-on-write mechanism preserve file
+independence by allocating new storage clusters when shared
+data is modified, while unmodified clusters remain shared.
 This approach reduces storage consumption and disk I/O,
-accelerating synthetic full backup creation and `Hyper-V`
+accelerating synthetic full backup creation and Hyper-V
 virtual disk checkpoint merge operations.
 
 [Microsoft — Block Cloning](https://learn.microsoft.com/en-us/windows/win32/fileio/block-cloning)
 [Microsoft — Block Cloning on ReFS](https://learn.microsoft.com/en-gb/windows-server/storage/refs/block-cloning)
+[Microsoft — FSCTL_DUPLICATE_EXTENTS_TO_FILE IOCTL](https://learn.microsoft.com/windows/win32/api/winioctl/ni-winioctl-fsctl_duplicate_extents_to_file)
+[Microsoft — What's New in Windows Server 2016](https://learn.microsoft.com/en-us/windows-server/security/credentials-protection-and-management/whats-new-in-credential-protection)
 
 - `2017` Heptio Ark Kubernetes backup and recovery
 
-On August 3, 2017, `Heptio` releases `Ark`, an open-source
-backup and disaster recovery tool for `Kubernetes`.
-Rather than directly accessing the underlying `etcd`
-database, Ark uses the Kubernetes API to capture cluster
-resources and application configurations, alongside native
-snapshots of supported persistent storage volumes. This
-architecture enables selective application recovery,
+On August 3, 2017, Heptio, founded in November 2016 by
+Kubernetes co-creators **Craig McLuckie** and **Joe Beda**,
+releases **Ark**, an open-source backup and disaster recovery
+tool for Kubernetes. Rather than directly accessing the
+underlying etcd database, Ark uses the Kubernetes API to
+capture cluster resources and application configurations,
+storing backup metadata in object storage and coordinating
+native snapshots of supported persistent storage volumes.
+This architecture enables selective application recovery,
 cluster restoration, and workload migration between
-Kubernetes environments. In February 2019, the project
-is renamed `Velero` with the release of version 0.11.
+Kubernetes environments. On December 7, Heptio announces
+a collaboration with Microsoft to extend Azure support.
+On February 28, 2019, version 0.11 is released under
+the new project name, **Velero**.
 
 [Frederic Lardinois — Heptio Launches Two New Open Source Projects That Make Using Kubernetes Easier, TechCrunch (August 3, 2017)](https://techcrunch.com/2017/08/03/heptio-launches-two-new-open-source-projects-that-make-using-kubernetes-easier/)
 [Craig McLuckie — Heptio and Microsoft Collaborate to Bring Heptio Ark to Azure (December 7, 2017)](https://medium.com/heptio-blog/heptio-and-microsoft-collaborate-to-bring-heptio-ark-to-azure-7b8960666094)
 [Frederic Lardinois — Heptio Teams Up with Microsoft to Build a Better Kubernetes Disaster Recovery Solution, TechCrunch (December 7, 2017)](https://techcrunch.com/2017/12/07/heptio-teams-up-with-microsoft-to-build-a-better-kubernetes-disaster-recovery-solution/)
 [VMware Tanzu Team — Velero v0.11 Delivers an Open Source Tool to Back up and Migrate Kubernetes Clusters (February 28, 2019)](https://blogs.vmware.com/tanzu/velero-v0-11-delivers-an-open-source-tool-to-back-up-and-migrate-kubernetes-clusters/)
-
+[Tom Krazit — With New Releases, Heptio Co-founders Continue Unfinished Mission to Make Kubernetes Easier to Use, GeekWire (August 3, 2017)](https://www.geekwire.com/2017/new-releases-heptio-co-founders-continue-unfinished-mission-make-kubernetes-easier-use/)
+[Sean Michael Kerner — Heptio Automates Kubernetes Recovery with Ark and Improves Diagnostics with Sonobuoy, ServerWatch (August 8, 2017)](https://www.serverwatch.com/server-news/heptio-automates-kubernetes-recovery-with-ark-and-improves-diagnostics-with-sonobuoy/)
+[Carlisia et al. — Announcing Heptio Ark v0.10, with Greater Support for Hybrid and Multi-cloud Deployments (November 15, 2018)](https://medium.com/heptio-blog/announcing-ark-v0-10-with-greater-support-for-hybrid-and-multi-cloud-deployments-b52f6ec6148a)
 
 - `2018` QLC NAND solid-state drives
 
-On May 21, 2018, `Micron` begins shipping the `5210 ION`,
-the first commercial SSD based on quad-level cell (QLC)
-NAND technology. Developed jointly by `Micron` and `Intel`,
-the 64-layer 3D NAND memory stores four bits per cell,
-achieving a density of one terabit per die and a 33 percent
-increase in bit density compared to TLC NAND. On November 7,
-the 2.5-inch SATA drives become available worldwide in
-capacities of 1.92, 3.84, and 7.68 TB. The technology reduces
-storage costs, expanding SSD adoption in read-intensive
-enterprise and cloud storage systems.
+On May 21, 2018, Micron begins shipping the **5210 ION**,
+the first commercial SSD based on **QLC** (quad-level cell)
+NAND technology. Developed jointly by Micron and Intel,
+the 64-layer 3D NAND memory stores four bits per cell using
+sixteen distinct threshold voltage states, achieving a density
+of one terabit per die and a 33 percent increase in bit density
+compared to TLC NAND. The architecture incorporates CMOS
+under the array (CuA) and four independently operating planes
+to improve parallelism. On November 7, the 2.5-inch SATA
+drives become available worldwide in capacities of 1.92,
+3.84, and 7.68 TB. Despite lower write endurance than TLC,
+the technology reduces storage costs, expanding SSD adoption
+in read-intensive enterprise and cloud storage systems.
 
 [Micron — Micron Ships Industry's First Quad-Level Cell NAND SSD (May 21, 2018)](https://investors.micron.com/news/press-release/2018/Micron-Ships-Industrys-First-Quad-Level-Cell-NAND-SSD-05-21-2018/default.aspx)
 [Micron and Intel — Micron and Intel Extend their Leadership in 3D NAND Flash memory (May 21, 2018)](https://investors.micron.com/news/press-release/2018/Micron-and-Intel-Extend-their-Leadership-in-3D-NAND-Flash-memory-05-21-2018/default.aspx)
 [Max Smolaks — Micron Starts Shipping First Ever QLC-Based SSDs, Data Center Dynamics (May 21, 2018)](https://www.datacenterdynamics.com/en/news/micron-starts-shipping-first-ever-qlc-based-ssds/)
 [Micron — Micron Positions QLC to Lead Market Transition from Hard Disk Drives to Solid State Drives (November 7, 2018)](https://investors.micron.com/news/press-release/2018/Micron-Positions-QLC-to-Lead-Market-Transition-from-Hard-Disk-Drives-to-Solid-State-Drives-11-07-2018/default.aspx)
+[Cliff Robinson — Micron and Intel Release QLC NAND and Micron 5210 ION Shipping, ServeTheHome (May 23, 2018)](https://www.servethehome.com/micron-and-intel-release-qlc-nand-and-micron-5210-ion-shipping/)
+[Micron — Micron 5210 ION Data Center SATA QLC SSD, Product Brief](https://www.mouser.com/datasheet/2/671/5210_ion_ssd_product_brief-1530957.pdf)
+[Micron — Micron Beats Competitor's QLC SSDs with Innovation Breakthrough](https://www.micron.com/about/blog/company/innovations/micron-beats-competitors-qlc-ssds-innovation)
 
 - `2018` Dell EMC Cyber Recovery
 
-On October 17, Dell EMC introduces `Cyber Recovery`,
-a specialized solution integrated with Data Domain
-protection storage. The software automates the isolation
-of critical backup copies within a Cyber Recovery Vault.
-Integration with security analytics tools enables
-detection of potentially compromised data before
-restoration. The technology strengthens recovery
-capabilities against ransomware and destructive
-cyberattacks.
+On October 17, 2018, Dell EMC introduces **Cyber Recovery**,
+a specialized solution integrated with Data Domain protection
+storage. The software automates the isolation of critical
+backup copies within a **Cyber Recovery Vault**, using a
+controlled logical air gap and retention locking to protect
+data against unauthorized modification and deletion.
+Integration with security analytics tools, including
+CyberSense from Index Engines, enables detection of
+potentially compromised data without prior restoration.
+The technology strengthens recovery capabilities against
+ransomware and destructive cyberattacks.
 
 [Dell EMC — Dell EMC Cyber Recovery Software Delivers Last Line of Data Protection Defense Against Cyber Attacks (October 17, 2018)](https://www.prnewswire.com/news-releases/dell-emc-cyber-recovery-software-delivers-last-line-of-data-protection-defense-against-cyber-attacks-300732663.html)
 [Adam Armstrong — Dell EMC Releases Cyber Recovery Software, StorageReview (October 17, 2018)](https://www.storagereview.com/news/dell-emc-releases-cyber-recovery-software)
 [Johnny Yu — Dell EMC Cyber Recovery Isolates and Protects Data, TechTarget (October 24, 2018)](https://www.techtarget.com/news/Dell-EMC-Cyber-Recovery-isolates-and-protects-data/845732/)
 [Dell Technologies — Cybersecurity Strategy and Implementation (2019)](https://www.dell.com/content/dam/delltechnologies/assets/microsites/connected-cybersecurity/dell_cybersecurity_strategy_implementation.pdf#page=9)
+[Stefan Voss and Jim McGann — Dell EMC Cyber Recovery, Tech Field Day 17 (October 18, 2018)](https://techfieldday.com/appearance/dell-emc-presents-at-tech-field-day-17/)
+[Dell Technologies — Dell PowerProtect Cyber Recovery: Reference Architecture](https://www.delltechnologies.com/asset/en-us/products/data-protection/industry-market/h18661-dell-powerprotect-cyber-recovery-reference-architecture-wp.pdf)
 
 - `2018` Amazon S3 Object Lock immutable storage
 
-On November 26, 2018, `Amazon Web Services` introduces
-`S3 Object Lock`, implementing Write Once, Read Many
-(WORM) protection for versioned objects in `Amazon S3`.
-The technology provides two retention modes: Governance
-Mode, which permits authorized users to override retention
-settings, and Compliance Mode, which prevents deletion
-or overwriting of protected object versions even by the
-root user until their retention period expires. Legal Hold
-provides protection without a predefined expiration date.
-The technology establishes a foundation for regulatory
-compliance, immutable backups, and ransomware resilience.
+On November 26, 2018, Amazon Web Services introduces
+**S3 Object Lock**, implementing WORM (Write Once, Read Many)
+protection for individual object versions in Amazon S3.
+Retention policies can be configured at both bucket and
+object levels and remain effective across storage class
+transitions. The technology provides two retention modes:
+Governance Mode, which permits users with specific IAM
+permissions to override retention settings, and Compliance
+Mode, which prevents deletion or overwriting of protected
+object versions even by the root user until their retention
+period expires. Legal Hold provides independent protection
+without a predefined expiration date, remaining effective
+until explicitly removed by an authorized user. The technology
+establishes a foundation for regulatory compliance, immutable
+backups, and ransomware resilience.
 
 [Amazon Web Services — AWS Announces Amazon S3 Object Lock in all AWS Regions (November 26, 2018)](https://aws.amazon.com/about-aws/whats-new/2018/11/s3-object-lock/)
 [Amazon Web Services — Document History for Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/WhatsNew.html)
 [Cohasset Associates — Amazon S3 Compliance Assessment (May 2019)](https://d1.awsstatic.com/r2018/b/S3-Object-Lock/Amazon-S3-Compliance-Assessment.pdf#page=8)
 [Amazon Web Services — Locking Objects with Object Lock](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html)
 [Matt Sidley — Amazon S3 and Amazon S3 Glacier Launch Announcements for Archival Workloads (November 26, 2018)](https://aws.amazon.com/blogs/architecture/amazon-s3-amazon-s3-glacier-launch-announcements-for-archival-workloads/)
+[Ruhi Dang — Protecting Data with Amazon S3 Object Lock, AWS Storage Blog (September 5, 2019)](https://aws.amazon.com/blogs/storage/protecting-data-with-amazon-s3-object-lock/)
+[Amazon Web Services — Using Amazon S3 and Amazon S3 Glacier for Backup and Data Protection, AWS re:Invent (2019)](https://d1.awsstatic.com/events/reinvent/2019/REPEAT_1_Using_Amazon_S3_and_Amazon_S3_Glacier_for_backup_and_data_protection_STG311-R1.pdf.pdf#page=22)
 
-- `2018` Kubernetes Container Storage Interface (CSI)
+- `2018` Kubernetes Container Storage Interface
 
-On December 3, 2018, the `Kubernetes` project releases
+On December 3, 2018, the Kubernetes project releases
 version 1.13, promoting its implementation of the
-`Container Storage Interface` (CSI) to general availability.
+**CSI** (Container Storage Interface) to general availability.
+Developed through collaboration between the Kubernetes,
+Mesos, Docker, and Cloud Foundry communities, the specification
+lists **Saad Ali**, **Jie Yu**, and **James DeFelice** as authors.
 Previously introduced as an alpha feature in Kubernetes 1.9
-and promoted to beta in version 1.10, CSI defines a standard
-interface for integrating external storage systems with
-container orchestration platforms. Storage vendors can
-develop and distribute drivers independently of the
-Kubernetes release cycle. The architecture standardizes
-persistent volume provisioning and management, establishing
-a foundation for Kubernetes-native backup and recovery.
+and promoted to beta in version 1.10, CSI defines a standardized
+gRPC interface for integrating external storage systems with
+container orchestration platforms. Storage vendors can develop
+and distribute drivers independently of the Kubernetes release
+cycle. The architecture standardizes persistent volume
+provisioning, management, and snapshot operations, although
+Kubernetes volume snapshot support, introduced in version 1.12,
+remains an alpha feature in version 1.13. The technology
+establishes a foundation for Kubernetes-native backup and recovery.
 
 [Kubernetes — Introducing Container Storage Interface (CSI) Alpha for Kubernetes (January 10, 2018)](https://kubernetes.io/blog/2018/01/introducing-container-storage-interface/)
 [Kubernetes — Kubernetes 1.13 Release Announcement (December 3, 2018)](https://kubernetes.io/blog/2018/12/03/kubernetes-1-13-release-announcement/)
 [Saad Ali — Container Storage Interface (CSI) for Kubernetes GA (January 15, 2019)](https://v1-35.docs.kubernetes.io/blog/2019/01/15/container-storage-interface-ga/)
 [Kubernetes — CSI Developer Documentation: Kubernetes Changelog](https://kubernetes-csi.github.io/docs/kubernetes-changelog.html)
-
-- `2020` Kubernetes Volume Snapshots
-
-On December 10, 2020, the `Kubernetes` project announces
-the general availability of `Volume Snapshots` in Kubernetes
-1.20. Initially introduced as an alpha feature in version
-1.12, the technology provides a standardized API for creating
-point-in-time snapshots of persistent volumes through
-compatible `CSI` drivers. Three custom API resources,
-`VolumeSnapshot`, `VolumeSnapshotContent`, and
-`VolumeSnapshotClass`, manage snapshot requests, references,
-and configuration. Snapshots can be used to provision new
-volumes containing previously captured data, providing
-a foundation for application-level and cluster-level
-backup and recovery solutions.
-
-[Xing Yang and Xiangqian Yu — Kubernetes 1.20: Kubernetes Volume Snapshot Moves to GA (December 10, 2020)](https://kubernetes.io/blog/2020/12/10/kubernetes-1.20-volume-snapshot-moves-to-ga/)
-[Kubernetes — Volume Snapshots](https://kubernetes.io/docs/concepts/storage/volume-snapshots/)
 [Jing Xu, Xing Yang and Saad Ali — Introducing Volume Snapshot Alpha for Kubernetes (October 9, 2018)](https://kubernetes.io/blog/2018/10/09/introducing-volume-snapshot-alpha-for-kubernetes/)
+[Saad Ali — What Is the Container Storage Interface (CSI)? (2018)](https://speakerdeck.com/the_saad_ali/what-is-the-container-storage-interface-csi-1)
+[Jing Xu, Xing Yang and Saad Ali — Update on Volume Snapshot Alpha for Kubernetes (January 17, 2019)](https://kubernetes.io/blog/2019/01/17/update-on-volume-snapshot-alpha-for-kubernetes/)
 
 - `2019` PCI Express 4.0 solid-state drives
 
-On May 27, 2019, `Corsair` unveils its `Force Series MP600`
+On May 27, 2019, Corsair unveils its **Force Series MP600**
 at Computex in Taipei, one of the first consumer NVMe SSDs
-supporting `PCI Express 4.0`. Equipped with a Phison
-PS5016-E16 controller and 3D TLC NAND memory, the M.2
-drive uses four PCIe lanes, doubling the theoretical
-interface bandwidth to approximately 7.88 GB/s compared
-to PCIe 3.0 x4. Combined with the `AMD X570` platform,
-the drive achieves sequential read and write speeds of
-up to 4,950 MB/s and 4,250 MB/s, respectively. Retail
-availability begins in July 2019.
+supporting **PCI Express 4.0**. Published by PCI-SIG on
+October 5, 2017, the specification doubles the signaling
+rate from 8 to 16 GT/s per lane while retaining 128b/130b
+encoding. Equipped with a Phison PS5016-E16 controller
+and 3D TLC NAND memory, the M.2 drive uses four PCIe lanes,
+providing a theoretical bandwidth of approximately 7.88 GB/s.
+Combined with the AMD X570 platform, the drive offers
+sequential read and write speeds of up to 4,950 MB/s and
+4,250 MB/s, respectively. Retail availability begins in
+July 2019, with 1 TB and 2 TB models.
 
 [Corsair — CORSAIR Announces New AMD X570 and PCIe 4.0 Ready Force Series MP600 M.2 SSD (May 27, 2019)](https://www.corsair.com/newsroom/press-release/corsair-announces-new-amd-x570-and-pcie-4-0-ready-force-series-mp600-m-2-ssd)
 [Gordon Mah Ung — Corsair’s MP600 SSD Will Feature PCIe 4.0 to Support 5GBps Transfers, PCWorld (May 27, 2019)](https://www.pcworld.com/article/397525/corsair-mp600-ssd-will-feature-pcie-40-support-and-should-hit-5gbps-transfers.html)
 [Corsair — Force Series Gen.4 MP600 2TB NVMe PCIe M.2 SSD, Product Datasheet (July 2019)](https://files.bbystatic.com/yvK5nUprGh8ihCmBEPV9eg%3D%3D/868E1485-AE65-4EC2-AE96-DE08D9863104.pdf#page=1)
 [Links International — Corsair Force Series MP600 Launch Announcement (July 3, 2019)](https://www.links.co.jp/2019/07/post-617/)
+[PCI-SIG — PCI Express Base Specification Revision 4.0, Version 1.0 (October 5, 2017)](https://pcisig.com/specifications)
+[PCI-SIG — The Evolution of the PCI Express Specification: On its Sixth Generation, Third Decade and Still Going Strong (2022)](https://pcisig.com/sites/default/files/The%20Evolution%20of%20the%20PCI%20Express%20Specification%20On%20its%20Sixth%20Generation%20Third%20Decade%20and%20Still%20Going%20Strong_Contributed%20Article.pdf)
+
+- `2020` Kubernetes Volume Snapshots
+
+On December 10, 2020, the Kubernetes project announces
+the general availability of **Volume Snapshots** in Kubernetes
+1.20. Developed with contributions from **Xing Yang**,
+**Xiangqian Yu**, **Jing Xu**, and other members of SIG Storage,
+the technology progresses from alpha in version 1.12 to beta
+in version 1.17. It provides a standardized API for creating
+point-in-time snapshots of persistent volumes through
+compatible CSI drivers. Three custom API resources,
+VolumeSnapshot, VolumeSnapshotContent, and VolumeSnapshotClass,
+manage snapshot requests, references, and configuration.
+A dedicated snapshot controller coordinates snapshot lifecycle
+management, while CSI drivers execute storage-specific operations.
+Snapshots can be used to provision new volumes containing
+previously captured data, providing a foundation for
+application-level and cluster-level backup and recovery solutions.
+
+[Xing Yang and Xiangqian Yu — Kubernetes 1.20: Kubernetes Volume Snapshot Moves to GA (December 10, 2020)](https://kubernetes.io/blog/2020/12/10/kubernetes-1.20-volume-snapshot-moves-to-ga/)
+[Kubernetes — Volume Snapshots](https://kubernetes.io/docs/concepts/storage/volume-snapshots/)
+[Jing Xu, Xing Yang and Saad Ali — Introducing Volume Snapshot Alpha for Kubernetes (October 9, 2018)](https://kubernetes.io/blog/2018/10/09/introducing-volume-snapshot-alpha-for-kubernetes/)
+[Xing Yang and Xiangqian Yu — Kubernetes 1.17 Feature: Kubernetes Volume Snapshot Moves to Beta (December 9, 2019)](https://kubernetes.io/blog/2019/12/09/kubernetes-1-17-feature-cis-volume-snapshot-beta/)
+[Kubernetes — Kubernetes 1.17: Stability (December 9, 2019)](https://kubernetes.io/blog/2019/12/09/kubernetes-1-17-release-announcement/)
 
 - `2021` PCI Express 5.0 solid-state drives
 
-On December 23, 2021, `Samsung` announces the `PM1743`,
+On December 23, 2021, Samsung announces the **PM1743**,
 an enterprise NVMe SSD combining a proprietary controller
-with sixth-generation V-NAND memory and `PCI Express 5.0`.
-The interface doubles the transfer rate to 32 GT/s per lane
-compared to PCIe 4.0, enabling sequential read and write
-speeds of up to 13,000 MB/s and 6,600 MB/s, respectively.
-Random read performance reaches 2.5 million IOPS. Offered
-in 2.5-inch and EDSFF E3.S form factors with capacities
-ranging from 1.92 to 15.36 TB, the drive is scheduled
+with sixth-generation V-NAND memory and **PCI Express 5.0**.
+Published by PCI-SIG in May 2019, the specification doubles
+the transfer rate to 32 GT/s per lane, providing approximately
+15.75 GB/s of theoretical bandwidth over four lanes. The drive,
+tested in collaboration with Intel, offers sequential read
+and write speeds of up to 13,000 MB/s and 6,600 MB/s,
+respectively, and random read performance of 2.5 million IOPS.
+Dual-port support enables continued access following a connection
+failure. Offered in 2.5-inch and EDSFF E3.S form factors with
+capacities ranging from 1.92 to 15.36 TB, the drive is scheduled
 for mass production in the first quarter of 2022.
 
 [Samsung — Samsung Develops High-Performance PCIe 5.0 SSD for Enterprise Servers (December 23, 2021)](https://news.samsung.com/global/samsung-develops-high-performance-pcie-5-0-ssd-for-enterprise-servers)
 [Lyle Smith — Samsung PM1743 PCIe Gen5 SSD Announced, StorageReview (December 23, 2021)](https://www.storagereview.com/news/samsung-pm1743-pcie-gen5-ssd-announced)
 [Samsung — PM1743 Enterprise SSD](https://semiconductor.samsung.com/ssd/enterprise-ssd/pm1743/)
+[PCI-SIG — PCI Express 5.0 Specification, Frequently Asked Questions](https://pcisig.com/faq?page=2)
+[PCI-SIG — PCI Express 5.0 Specification and Status, Taipei DevCon (2019)](https://pcisig.com/sites/default/files/files/PCI-SIG%20Taipei%20DevCon%202019_Briefing%20Presentation_vfinal.pdf#page=7)
 
 - `2022` Google Cloud Backup and DR service
 
-On September 9, 2022, `Google Cloud` announces
-`Google Cloud Backup and DR`, a managed backup and disaster
+On September 9, 2022, Google Cloud announces
+**Google Cloud Backup and DR**, a managed backup and disaster
 recovery service that becomes generally available on
-September 30. The service provides centralized management
+September 30. The service builds upon technologies developed
+by Actifio, led by **Ash Ashutosh** and acquired by Google
+on December 14, 2020. It provides centralized management
 of application-consistent and crash-consistent backups
 across cloud and on-premises environments, including
 virtual machines, databases, and file systems. An incremental
-forever backup mechanism reduces storage consumption and
-network bandwidth requirements, while storing backups in
-their original application-readable format enables rapid
-recovery directly from backup storage for supported workloads.
+forever backup mechanism captures only changes following
+the initial backup, reducing storage consumption and network
+bandwidth requirements. Storing backups in their original
+application-readable format enables rapid recovery directly
+from backup storage without prior data movement or conversion
+for supported workloads.
 
 [Jaswant Chajed and Jerome McFarland — Introducing Google Cloud Backup and DR (September 9, 2022)](https://cloud.google.com/blog/products/storage-data-transfer/introducing-google-cloud-backup-and-dr)
 [Google Cloud — Backup and DR Release Notes](https://docs.cloud.google.com/backup-disaster-recovery/docs/release-notes/)
+[Brad Calder — Google Enters Agreement to Acquire Actifio (December 2, 2020)](https://cloud.google.com/blog/products/storage-data-transfer/google-enters-agreement-to-acquire-actifio)
+[Google Cloud Tech — Introduction to Google Cloud Backup and DR (September 8, 2022)](https://www.youtube.com/watch?v=AxGTdOpdBx4)
 
 - `2023` AWS Backup automated restore testing
 
-On November 27, 2023, `Amazon Web Services` announces
-the general availability of automated `Restore Testing`
-in `AWS Backup`. Configurable testing plans periodically
-restore supported resources from selected recovery points
-and measure restore job completion times. Integration with
-`Amazon EventBridge` enables custom validation of restored
+On November 27, 2023, Amazon Web Services announces
+the general availability of automated **Restore Testing**
+in AWS Backup. Configurable testing plans periodically
+restore supported resources, including virtual machines,
+databases, and storage systems, and measure restore job
+completion times. Recovery points are selected automatically
+using either the latest available or a random eligible
+backup within a specified time frame. Integration with
+Amazon EventBridge enables custom validation of restored
 resources, while automatic cleanup removes temporary
-resources after testing. The technology enables organizations
-to continuously evaluate recovery readiness, assess
-compliance with Recovery Time Objectives (RTO), and
-provide evidence of compliance with regulatory requirements.
+resources after validation or expiration of the validation
+window. The technology enables organizations to continuously
+evaluate recovery readiness, assess compliance with
+RTO (Recovery Time Objectives), and provide evidence
+of compliance with regulatory requirements.
 
 [Amazon Web Services — AWS Backup Launches Support for Restore Testing (November 27, 2023)](https://aws.amazon.com/about-aws/whats-new/2023/11/aws-backup-restore-testing/)
 [Amazon Web Services — Restore Testing](https://docs.aws.amazon.com/aws-backup/latest/devguide/restore-testing.html)
 [Amazon Web Services — Document History for AWS Backup](https://docs.aws.amazon.com/aws-backup/latest/devguide/doc-history.html)
+[Veliswa Boya — Automatic Restore Testing and Validation Now Available in AWS Backup (November 27, 2023)](https://aws.amazon.com/blogs/aws/automatic-restore-testing-and-validation-is-now-available-in-aws-backup//)
+[Sabith Venkitachalapathy and Rucha Kiwlekar — Validate Recovery Readiness with AWS Backup Restore Testing (April 15, 2025)](https://aws.amazon.com/blogs/storage/validate-recovery-readiness-with-aws-backup-restore-testing/)
+[Gabe Contreras and Sabith Venkitachalapathy — Implementing Restore Testing for Recovery Validation Using AWS Backup (April 28, 2025)](https://aws.amazon.com/blogs/storage/implementing-restore-testing-for-recovery-validation-using-aws-backup/)
 
 - `2023` Veeam Inline Malware Detection
 
-On December 5, 2023, `Veeam` releases
-`Veeam Backup & Replication` 12.1, introducing
-`Inline Malware Detection`, initially announced on
-October 24. A trained machine learning model performs
-entropy analysis of raw data streams passing through
-backup proxies or agents, identifying signs of ransomware
-encryption and other indicators of compromise. Complementary
-file system activity analysis and YARA-based backup scanning
-help identify potentially compromised recovery points.
-These capabilities integrate threat detection into backup
-workflows and reduce the risk of reinfection during recovery.
+On December 5, 2023, Veeam releases Veeam Backup & Replication
+12.1, introducing **Inline Malware Detection**, initially
+announced on October 24. A trained machine learning model
+performs entropy analysis of raw data streams passing through
+backup proxies or agents, detecting previously unencrypted
+data becoming encrypted and identifying ransomware-related
+text artifacts. Complementary file system activity analysis
+identifies suspicious file extensions, mass file renaming,
+and deletion. Integration with the Veeam Incident API enables
+external security systems to report infections and mark
+affected recovery points. YARA-based backup scanning helps identify
+potentially compromised restore points. These capabilities
+integrate threat detection into backup workflows and reduce
+the risk of reinfection during recovery.
 
 [Veeam — Veeam Announces New Security Capabilities and Malware Detection as Part of New Veeam Data Platform 23H2 Update During VeeamON Resiliency Summit (October 24, 2023)](https://www.veeam.com/company/press-release/veeam-announces-new-security-capabilities-and-malware-detection-as-part-of-new-veeam-data-platform-23h2-update-during-veeamon-resiliency-summit.html)
 [Veeam — Veeam Expands Cyber Protection Capabilities and Adds AI Assistance with New Veeam Data Platform 23H2 Update Available Now (December 5, 2023)](https://www.veeam.com/company/press-release/veeam-expands-cyber-protection-capabilities-and-adds-ai-assistance-with-new-veeam-data-platform-23h2-update-available-now.html)
 [Veeam — Veeam Backup & Replication v12.1: What's New (2023)](https://www.cdp.sk/files/documents/products-specification/veeam_backup_12_1_whats_new.pdf#page=3)
 [Veeam — Inline Scan](https://helpcenter.veeam.com/docs/vbr/userguide/malware_detection_data_blocks.html)
+[Stabz — Deep Dive Inline Malware Detection, Veeam Community Resource Hub (January 2, 2024)](https://community.veeam.com/blogs-and-podcasts-57/deep-dive-inline-malware-detection-6362)
+[Veeam — Malware Detection Methods](https://helpcenter.veeam.com/docs/vbr/userguide/malware_detection_methods.html)
+[Veeam — How Inline Scan Works](https://helpcenter.veeam.com/docs/vbr/userguide/malware_detection_inline_scan_hiw.html)
 
 - `2024` Microsoft 365 Backup
 
-On July 31, 2024, `Microsoft` announces the general
-availability of `Microsoft 365 Backup` and the underlying
-`Microsoft 365 Backup Storage` platform. The service
-provides native backup and point-in-time recovery for
-Exchange Online, SharePoint, and OneDrive, retaining
-backup data within the Microsoft 365 trust boundary.
-Designed for large-scale recovery following ransomware
-attacks and accidental data loss, the service provides
-bulk restoration speeds of up to 2 TB per hour.
-Dedicated APIs enable third-party backup vendors to
-integrate their products with Microsoft's underlying
-backup and recovery infrastructure.
+On July 31, 2024, Microsoft announces the general
+availability of **Microsoft 365 Backup** and the underlying
+**Microsoft 365 Backup Storage** platform, initially presented
+on November 15, 2023. The service provides native backup
+and point-in-time recovery for Exchange Online, SharePoint,
+and OneDrive, retaining backup data within the Microsoft 365
+trust boundary. An append-only storage architecture protects
+backup data against malicious overwrites. The service provides
+one-year retention with recovery points as frequent as
+10 minutes. Designed for large-scale recovery following
+ransomware attacks and accidental data loss, the service
+offers bulk restoration speeds of up to 2 TB per hour.
+Dedicated APIs enable third-party backup vendors to integrate
+their products with Microsoft's underlying backup and
+recovery infrastructure.
 
 [Zach Rosenfield — Microsoft Announces General Availability of Microsoft 365 Backup and Microsoft 365 Backup Storage (July 31, 2024)](https://techcommunity.microsoft.com/blog/microsoft_365blog/microsoft-announces-general-availability-of-microsoft-365-backup-and-microsoft-3/4205300)
 [Zach Rosenfield — Microsoft 365 Backup and Microsoft 365 Backup Storage at Ignite 2023 (November 15, 2023)](https://techcommunity.microsoft.com/blog/microsoft_365blog/microsoft-365-backup-and-microsoft-365-backup-storage-at-ignite-2023/3981049)
+[Microsoft — Overview of Microsoft 365 Backup](https://learn.microsoft.com/microsoft-365/backup/backup-overview?view=o365-worldwide)
+[Microsoft — Microsoft 365 Backup: Data Backup and Recovery](https://www.microsoft.com/en-us/microsoft-365/microsoft-365-backup)
 
 - `2024` AWS Backup logically air-gapped vault
 
-On August 7, 2024, `Amazon Web Services` announces the
-general availability of `Logically Air-Gapped Vault` in
-`AWS Backup`, initially introduced in public preview on
-August 9, 2023. The service stores immutable backup copies
-that are locked by default and isolated through encryption
-using AWS-owned keys. Integration with AWS Resource Access
-Manager (RAM) enables secure sharing across accounts and
-organizations, allowing direct recovery without first
-copying backups to the destination account. The architecture
-reduces recovery time and strengthens protection against
-ransomware, account compromise, and encryption key deletion.
+On August 7, 2024, Amazon Web Services announces the
+general availability of **Logically Air-Gapped Vault** in
+AWS Backup, initially introduced in public preview on
+August 9, 2023. The architecture provides a secondary
+backup vault that stores immutable backup copies within
+an AWS Backup service-owned account. AWS Backup Vault Lock
+operates in Compliance Mode by default, preventing premature
+deletion of protected recovery points, while encryption
+using AWS-owned keys eliminates dependence on customer-managed
+encryption keys. Integration with AWS Resource Access Manager
+(RAM) enables secure sharing across accounts and organizations,
+allowing direct recovery without first copying backups to
+the destination account. The architecture reduces recovery
+time and strengthens protection against ransomware, account
+compromise, and encryption key deletion.
 
 [Sabith Venkitachalapathy — Introducing AWS Backup Logically Air-Gapped Vault (August 9, 2023)](https://aws.amazon.com/blogs/storage/introducing-aws-backup-logically-air-gapped-vault/)
 [Amazon Web Services — Announcing the General Availability of AWS Backup Logically Air-Gapped Vault (August 7, 2024)](https://aws.amazon.com/about-aws/whats-new/2024/08/general-availability-aws-backup-logically-air-gapped-vault/)
-
-
+[Sushmitha Srinivasa Murthy and Sabith Venkitachalapathy — Building Cyber Resiliency with AWS Backup Logically Air-Gapped Vault (August 7, 2024)](https://aws.amazon.com/blogs/storage/building-cyber-resiliency-with-aws-backup-logically-air-gapped-vault/)
+[Amazon Web Services — Logically Air-Gapped Vault, AWS Backup Developer Guide](https://docs.aws.amazon.com/aws-backup/latest/devguide/logicallyairgappedvault.html)
 
 - `2026` Kubernetes Volume Group Snapshots
 
-On April 22, 2026, the `Kubernetes` project releases
-version 1.36, promoting `Volume Group Snapshots` to
-general availability. Initially introduced as an alpha
-feature in version 1.27, the technology provides a
-standardized API for creating crash-consistent snapshots
-of multiple persistent volumes through compatible
-`CSI` drivers. Label selectors group persistent volume
-claims for coordinated snapshot creation, preserving
-write-order consistency across volumes without requiring
-application quiescence. The mechanism facilitates backup
-and recovery of stateful containerized applications
+On April 22, 2026, the Kubernetes project releases
+version 1.36, promoting **Volume Group Snapshots** to
+general availability. Developed with contributions from
+**Xing Yang**, **Saad Ali**, and other members of SIG Storage,
+the technology progresses from alpha in version 1.27
+to beta in version 1.32 and a second beta in version 1.34.
+Three custom API resources, VolumeGroupSnapshot,
+VolumeGroupSnapshotContent, and VolumeGroupSnapshotClass,
+standardize group snapshot management through compatible
+CSI drivers. Label selectors group persistent volume
+claims for coordinated creation of crash-consistent
+snapshots, preserving write-order consistency across
+volumes. Application consistency requires additional
+application-level coordination. The mechanism facilitates
+backup and recovery of stateful containerized applications
 whose data is distributed across multiple storage volumes.
 
 [Kubernetes — Kubernetes v1.36: Haru (April 22, 2026)](https://kubernetes.io/blog/2026/04/22/kubernetes-v1-36-release/)
 [Xing Yang — Kubernetes v1.36: Moving Volume Group Snapshots to GA (May 8, 2026)](https://v1-36.docs.kubernetes.io/blog/2026/05/08/kubernetes-v1-36-volume-group-snapshot-ga/)
+[Xing Yang — Kubernetes 1.32: Moving Volume Group Snapshots to Beta (December 18, 2024)](https://kubernetes.io/blog/2024/12/18/kubernetes-1-32-volume-group-snapshot-beta/)
+[Kubernetes — KEP-3476: Volume Group Snapshot](https://github.com/kubernetes/enhancements/blob/master/keps/sig-storage/3476-volume-group-snapshot/README.md)
+[Kubernetes — CSI Developer Documentation: Volume Group Snapshot Feature](https://kubernetes-csi.github.io/docs/group-snapshot-restore-feature.html)
