@@ -158,13 +158,16 @@ offering a practical alternative to punched cards and paper tape.
 
 - `1972` 3M DC300 magnetic tape cartridge
 
-`3M` introduces the `DC300` quarter-inch magnetic tape cartridge,
+3M introduces the **DC300** quarter-inch magnetic tape cartridge,
 containing 300 feet of magnetic tape with a storage capacity of
 approximately 200 KB. Its two enclosed reels are driven by a continuous
-elastic belt, eliminating the need for manual tape threading. The
-mechanism, invented by `Robert A. von Behren`, is patented on September
-19, 1972. The cartridge lays the foundation for the subsequent `QIC`
-(Quarter-Inch Cartridge) family of tape storage and backup standards.
+elastic belt that maintains tape tension and eliminates the need for
+manual tape threading. Invented by **Robert A. von Behren**, the
+mechanism is submitted for patent protection on June 17, 1971, and
+patented on September 19, 1972. The compact, self-contained design
+simplifies tape handling and lays the foundation for the subsequent
+**QIC** (Quarter-Inch Cartridge) family of tape storage and backup
+standards.
 
 [EDN — The QIC and the Dead](https://www.edn.com/the-qic-and-the-dead/)
 [Scott Mueller — Upgrading and Repairing PCs, Sixth Edition](https://vtda.org/books/Computing/Hardware/Upgrading%20and%20Repairing%20PCs/URP_6th_edition.pdf#page=880)
@@ -174,13 +177,15 @@ mechanism, invented by `Robert A. von Behren`, is patented on September
 
 - `1973` Founding of Shugart Associates
 
-On February 2, 1973, `Alan F. Shugart` and eight former Memorex
-employees establish `Shugart Associates` in California. Initially
-focused on developing a small business computer, the company
+On February 2, 1973, **Alan F. Shugart** and eight former Memorex
+employees establish Shugart Associates in California. Shugart previously
+oversees disk storage development at IBM and joins Memorex in 1969.
+Initially focused on developing a small business computer, the company
 subsequently specializes in floppy disk drives, introducing an 8-inch
-drive in 1975 and pioneering the 5.25-inch floppy disk format in 1976.
-Its innovations contribute to the widespread adoption of removable
-magnetic storage in personal computers.
+drive in 1975 and pioneering the 5.25-inch floppy disk format in 1976
+in response to demand from Wang Laboratories. Its innovations
+contribute to the widespread adoption of removable magnetic storage
+in personal computers.
 
 [Computer History Museum — 1971: Floppy Disk Loads Mainframe Computer Data](https://www.computerhistory.org/storageengine/floppy-disk-loads-mainframe-computer-data/)
 [Computer History Museum — Shugart Associates Original Business Plan](https://archive.computerhistory.org/resources/access/text/2022/11/102727798-05-01-acc.pdf#page=7)
@@ -188,14 +193,16 @@ magnetic storage in personal computers.
 
 - `1973` IBM 3340 Winchester hard disk drive
 
-`IBM` introduces the `IBM 3340` hard disk drive, developed under the
-code name `Winchester` by a team led by `Kenneth E. Haughton`. The drive
-begins shipping in November 1973 and uses sealed, removable `IBM 3348`
-data modules with capacities of 35 or 70 MB, containing magnetic disks
-and read/write heads. Low-mass heads with reduced flying height and
-lubricated disk surfaces enable higher recording density and improved
-reliability, establishing the technological foundation for subsequent
-hard disk drives.
+IBM introduces the **IBM 3340** hard disk drive, developed since 1969
+under the leadership of **Kenneth E. Haughton**. Its code name,
+**Winchester**, derives from an initial design featuring two 30 MB
+storage units. The drive begins shipping in November 1973 and uses
+enclosed, removable **IBM 3348** data modules, invented by
+**Richard B. Mulvany** and **Rudolf W. Lissner**, with capacities of
+35 or 70 MB. Low-mass read/write heads developed by **Mike Warner**,
+combined with reduced flying height and lubricated disk surfaces,
+enable higher recording density and improved reliability, establishing
+the technological foundation for subsequent hard disk drives.
 
 [Computer History Museum — Timeline of Computer History: Memory & Storage](https://www.computerhistory.org/timeline/memory-storage/)
 [Computer History Museum — 1973: Winchester Pioneers Key HDD Technology](https://www.computerhistory.org/storageengine/winchester-pioneers-key-hdd-technology/)
@@ -204,55 +211,69 @@ hard disk drives.
 
 - `1975` Kansas City Standard for audio cassette data storage
 
-In November 1975, a provisional standard for recording digital data on
-consumer audio cassettes is agreed upon at a symposium organized by BYTE
-magazine in Kansas City, Missouri. The standard uses frequency-shift
-keying (FSK) at 300 baud, representing binary data with tones of 1,200
-and 2,400 Hz. Published in the February 1976 issue of BYTE, the
-`Kansas City Standard` promotes the use of inexpensive audio cassettes
-for data storage, backup, and software distribution in early
-microcomputers.
+On November 7–8, 1975, a provisional standard for recording digital
+data on consumer audio cassettes is agreed upon at a symposium organized
+by BYTE magazine in Kansas City, Missouri. **Lee Felsenstein** and
+**Harold Mauch** undertake the preparation of the specification based
+on the participants' consensus. The standard uses frequency-shift
+keying at 300 baud, representing binary zeros and ones with tones of
+1,200 and 2,400 Hz, respectively. Published in the February 1976 issue
+of BYTE, the **KCS** (Kansas City Standard) promotes the use of
+inexpensive audio cassettes for data storage, backup, and software
+distribution across early microcomputer systems.
 
 [Manfred and Virginia Peschke — BYTE's Audio Cassette Standards Symposium (February 1976)](https://vintageapple.org/byte/pdf/197602_Byte_Magazine_Vol_00-06_Color_Graphics.pdf#page=74)
 [Michael Borthwick — When Software was Sound: Preserving the Forensic Materiality and Evidence of Manufacture of Microcomputer Software Recorded on Cassette (2024)](https://ipres2024.pubpub.org/pub/1qbrzqr0/release/1)
 
 - `1976` Shugart SA400 5.25-inch floppy disk drive
 
-`Shugart Associates` introduces the `SA400 Minifloppy` disk drive,
-developed at the request of `Wang Laboratories` as a smaller and less
-expensive alternative to 8-inch floppy disk drives. The single-sided
-drive uses 35 tracks and provides an unformatted storage capacity of
-109,375 bytes. The 5.25-inch floppy disk subsequently becomes a widely
-adopted medium for software distribution, data storage, and personal
-computer backups.
+On September 8, 1976, Shugart Associates announces the **SA400 Minifloppy**
+disk drive, developed at the request of **An Wang**, founder of Wang
+Laboratories, as a smaller and less expensive alternative to 8-inch
+floppy disk drives. The single-sided drive uses 35 tracks and provides
+an unformatted storage capacity of 109,375 bytes. Initially priced at
+$390 for equipment manufacturers, the drive gains popularity after
+Digital Research adapts its **CP/M** operating system to the new disk
+format. The 5.25-inch floppy disk subsequently becomes a widely adopted
+medium for software distribution, data storage, and personal computer
+backups.
 
 [Computer History Museum — Timeline of Computer History: Memory & Storage](https://www.computerhistory.org/timeline/memory-storage/)
 [Computer History Museum — 1976: Minicomputers Stimulate Floppy Disk Sales](https://www.computerhistory.org/storageengine/minicomputers-stimulate-floppy-disk-sales/)
 [Shugart Associates — SA 400 Minifloppy Disk Drive (August 1976)](https://www.retrocmp.de/fdd/shugart/400/SA400_Brochure_Aug76_OCR.pdf)
+[Smithsonian Institution — Binder of Documents on Shugart Associates](https://www.americanhistory.si.edu/collections/object/nmah_1371296)
+[Centre for Computing History — Shugart SA-400 Floppy Disk Drive](https://www.computinghistory.org.uk/det/41797/Shugart-SA-400-Floppy-Disk-Drive/)
 
 - `1977` Apple II, Commodore PET, and TRS-80 personal computers
 
-`Apple`, `Commodore`, and `Tandy Radio Shack` introduce three commercially
-successful personal computers, later known as the 1977 Trinity. All three
-systems initially support audio cassette storage, with the `Commodore PET`
-featuring a built-in cassette drive. Their emergence marks the transition
-from hobbyist computing to the mass market, bringing personal computing
-into homes and offices and creating a growing demand for affordable data
-storage devices and personal computer backup solutions.
+Apple, Commodore, and Tandy Radio Shack introduce three commercially
+successful personal computers, later known as the 1977 Trinity:
+the **Apple II**, designed by **Steve Wozniak**, the **Commodore PET**,
+developed by **Chuck Peddle**, and the **TRS-80**, designed by
+**Steve Leininger**. All three systems initially support audio cassette
+storage, with the Commodore PET featuring a built-in cassette drive.
+Sold as assembled computers rather than kits, these systems bring
+personal computing into homes and offices, creating a growing demand
+for affordable data storage devices and personal computer backup
+solutions.
 
 [Computer History Museum — Timeline of Computer History](https://www.computerhistory.org/timeline/computers/)
 [Computer History Museum — Computers for Everybody](https://www.computerhistory.org/revolution/story/298)
 [Computer History Museum — Personal Computers](https://www.computerhistory.org/brochures/thm-42b97f98dbaf2/)
+[Computer History Museum — 1977: Timeline of Computer History](https://www.computerhistory.org/timeline/1977/)
+[Steven Weyhrich — Apple II History: 1969–1977](https://www.apple2history.org/appendix/ahb/ahb1/)
 
 - `1978` Apple Disk II floppy disk drive
 
-`Apple Computer` introduces the `Disk II` 5.25-inch floppy disk drive,
-featuring a low-cost disk controller designed by `Steve Wozniak` and the
-`Apple DOS 3.1` operating system developed by `Paul Laughton`. With an
-initial formatted capacity of approximately 113 KB, the drive provides
-a faster and more reliable alternative to audio cassette storage,
-facilitating software distribution, file management, and personal
-data backups.
+In June 1978, Apple Computer introduces the **Disk II** 5.25-inch
+floppy disk drive, featuring a low-cost controller designed by
+**Steve Wozniak** using only eight integrated circuits. Wozniak and
+**Randy Wigginton** develop the low-level read/write routines, while
+**Paul Laughton** of Shepardson Microsystems develops the accompanying
+**Apple DOS 3.1** operating system. With an initial formatted capacity
+of approximately 113 KB, the drive provides a faster and more reliable
+alternative to audio cassette storage, facilitating software
+distribution, file management, and personal data backups.
 
 [Computer History Museum — Apple II DOS Source Code](https://computerhistory.org/blog/apple-ii-dos-source-code/)
 [Apple Computer — Contact 2: The User Group Newsletter (June 1978)](https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/magazines/apple_contact/apple_contact_v2_197806.pdf#page=2)
@@ -261,79 +282,98 @@ data backups.
 
 - `1978` SunGard commercial disaster recovery services
 
-`Sun Information Services`, the predecessor of SunGard, introduces
-commercial disaster recovery services in response to demand from a group
-of Philadelphia businesses. The subscription-based service guarantees
-access to an alternative computing facility within 24 hours of a disaster.
-The first recovery center opens in Philadelphia on January 31, 1979,
-equipped with an `IBM System/370 Model 158` mainframe. This initiative
-pioneers the commercial hot-site model and lays the foundation for the
-disaster recovery services industry.
+Sun Information Services, the data processing subsidiary of Sun Co.
+and predecessor of SunGard, introduces commercial disaster recovery
+services in response to demand from a group of Philadelphia businesses.
+Under the leadership of **John Ryan**, the company adapts its existing
+internal contingency plan, based on off-site storage of backup tapes,
+into a subscription-based service guaranteeing access to an alternative
+computing facility within 24 hours of a disaster. The first recovery
+center opens in Philadelphia on January 31, 1979, equipped with an
+**IBM System/370 Model 158** mainframe. This initiative pioneers the
+commercial hot-site model and lays the foundation for the disaster
+recovery services industry.
 
 [Sun Information Services — Sungard Advertisement, Datamation (November 1978)](https://www.bitsavers.org/magazines/Datamation/19781101.pdf#page=64)
 [Computer History Museum — Oral History of James Mann (2002)](https://archive.computerhistory.org/resources/text/Oral_History/Mann_James/1027020048.05.01.acc.pdf#page=19)
 [International Directory of Company Histories — SunGard Data Systems Inc.](https://www.referenceforbusiness.com/history2/89/SunGard-Data-Systems-Inc.html)
 [Public Safety Canada — SunGard & STM Disaster Recovery Services (1989)](https://www.publicsafety.gc.ca/lbrr/archives/hf%205548.37%20r47%201989-eng.pdf#page=68)
 
-- `1978` IBM Hierarchical Storage Manager (HSM)
+- `1978` IBM Hierarchical Storage Manager
 
-On March 31, 1978, `IBM` releases `HSM` (Hierarchical Storage Manager)
-for `MVS` mainframe environments. Developed since 1975 under the name
-`MASH` (MVS Automatic Storage Hierarchy), the software automates the
-migration of infrequently accessed data to lower-cost storage devices
-and its transparent retrieval when needed. Later renamed `DFHSM` and
-subsequently `DFSMShsm`, the product evolves to provide automated
-incremental backups and data recovery, becoming an important milestone
-in enterprise storage management and data protection.
+On March 31, 1978, IBM releases **HSM** (Hierarchical Storage Manager)
+for MVS mainframe environments. Developed at the IBM Research Center
+since 1975 under the name **MASH** (MVS Automatic Storage Hierarchy),
+the software automates the migration of infrequently accessed data
+from primary disk storage to lower-cost disk and magnetic tape storage,
+transparently retrieving it when needed. Renamed **DFHSM** (Data Facility
+Hierarchical Storage Manager) in the 1980s, the product becomes part
+of DFSMS/MVS under the name **DFSMShsm** in the early 1990s. Its
+automated incremental backup and data recovery capabilities establish
+it as an important milestone in enterprise storage management and
+data protection.
 
 [IBM — IBM Storage Development Celebrates 40 Years in Tucson Arizona](https://www.ibm.com/support/pages/ibm-storage-development-celebrates-40-years-tucson-arizona)
 [Russell Witt and Glenn Wilcock — A New Frontier in the Evolution of Space Management (SHARE, 2013)](https://share.confex.com/share/121/webprogram/Handout/Session14101/Boston13%20Keynote.pdf#page=14)
 [IBM — Data Facility Hierarchical Storage Manager, Version 2 Release 5.0, Diagnosis Reference Volume 1 (December 1989)](https://bitsavers.trailing-edge.com/pdf/ibm/370/MVS_XA/DFHSM/LY35-0101-0_Data_Facility_Hierarchical_Storage_Manager_Version_2_Release_5.0_Diagnosis_Reference_Volume_1_Dec1989.pdf#page=17)
+[V. Y. Lum, M. E. Senko, C. P. Wang and H. Ling — A Cost Oriented Algorithm for Data Set Allocation in Storage Hierarchies (1975)](https://research.ibm.com/publications/a-cost-oriented-algorithm-for-data-set-allocation-in-storage-hierarchies)
 
 - `1979` UNIX Version 7 backup and archiving utilities
 
-In January 1979, `Bell Laboratories` releases `UNIX Version 7`,
-introducing the `tar` (tape archiver) utility for archiving and
-extracting files and directory hierarchies. The operating system also
-includes `dump`, supporting full and incremental file system backups
-through ten backup levels (0–9), and `restor` for complete file system
-recovery and selective file restoration. These utilities establish a
-foundation for UNIX-based backup, archiving, and recovery practices.
+In January 1979, Bell Laboratories releases **UNIX Version 7**,
+introducing the **tar** (tape archiver) utility for archiving and
+extracting files and directory hierarchies, superseding the earlier
+tp utility. The operating system also includes **dump**, supporting
+full and incremental file system backups through ten backup levels
+(0–9), and **restor** for complete file system recovery and selective
+file restoration. The separation of file-level archiving and file
+system-level backups establishes a foundation for UNIX-based backup,
+archiving, and recovery practices.
 
 [The Unix Heritage Society — Seventh Edition UNIX](https://www.tuhs.org/cgi-bin/utree.pl?file=V7)
 [Bell Laboratories — UNIX Programmer's Manual, Seventh Edition, Volume 1 (January 1979)](https://s3.amazonaws.com/plan9-bell-labs/7thEdMan/v7vol1.pdf)
 [Bell Laboratories — UNIX Programmer's Manual, Seventh Edition, Volume 2 (January 1979)](https://wolfram.schneider.org/bsd/7thEdManVol2/)
+[Warren Toomey — The Restoration of Early UNIX Artifacts (USENIX, 2009)](https://www.usenix.org/legacy/events/usenix09/tech/full_papers/toomey/toomey.pdf)
+[Bell Laboratories — UNIX Programmer's Manual, Seventh Edition, Volume 1 (Bitsavers Archive)](https://bitsavers.org/pdf/att/unix/7th_Edition/UNIX_Programmers_Manual_Seventh_Edition_January_1979_Volume_1_SRI_Reprint_June_1980.pdf)
 
 - `1979` First SunGard disaster recovery center
 
-On January 31, 1979, `Sun Information Services` opens its first `SunGard`
-disaster recovery center in Philadelphia. By May 1979, the facility offers
-`IBM 3033` mainframe computing services. Subscribers are guaranteed access
-to an operational computing environment within 24 hours of notification,
-enabling them to restore data from backup tapes and resume business
-operations. The facility represents an early implementation of the
-commercial disaster recovery hot-site model.
+On January 31, 1979, Sun Information Services opens its first SunGard
+disaster recovery center in Philadelphia. Initially equipped with an
+**IBM System/370 Model 158** mainframe, the facility offers **IBM 3033**
+computing services by May 1979. Subscribers are guaranteed access to
+an operational computing environment within 24 hours of notification,
+with a four-hour option also available. Customers can restore data
+from backup tapes and resume operations using their own personnel
+and previously tested programs. The service attracts 80 subscribers
+within its first year, demonstrating the commercial viability of
+the disaster recovery hot-site model.
 
 [International Directory of Company Histories — SunGard Data Systems Inc.](https://www.referenceforbusiness.com/history2/89/SunGard-Data-Systems-Inc.html)
 [Public Safety Canada — SunGard & STM Disaster Recovery Services (1989)](https://www.publicsafety.gc.ca/lbrr/archives/hf%205548.37%20r47%201989-eng.pdf#page=68)
 [Sun Information Services — Sungard Advertisement, Datamation (May 1979)](https://bitsavers.computerhistory.org/magazines/Datamation/197905.pdf#page=39)
+[Sun Information Services — Sungard Advertisement, Datamation (May 1980)](https://bitsavers.computerhistory.org/magazines/Datamation/198005.pdf#page=195)
 
 - `1980` Seagate ST-506 hard disk drive
 
-`Seagate Technology` introduces the `ST-506`, the world's first 5.25-inch
-hard disk drive, featuring two magnetic platters, four read/write heads,
+In May 1980, Seagate Technology presents the **ST-506**, the world's
+first 5.25-inch hard disk drive, at the National Computer Conference.
+Conceived by **Finis Conner** and **Alan Shugart**, with its mechanical
+design developed by **Syed Iftikar**, the drive features two magnetic
+platters, four read/write heads, a rotational speed of 3,600 RPM,
 and a formatted capacity of 5 MB. Designed to match the physical
-dimensions and mounting requirements of existing 5.25-inch floppy disk
-drives, it facilitates the adoption of hard disk storage in personal
-computers. Its form factor and electrical interface subsequently become
-de facto industry standards, accelerating the development of the personal
-computer storage market.
+dimensions of existing 5.25-inch floppy disk drives, it facilitates
+the adoption of hard disk storage in personal computers. Its form
+factor and electrical interface become de facto industry standards,
+accelerating the development of the personal computer storage market.
 
 [Computer History Museum — Timeline of Computer History: Memory & Storage](https://www.computerhistory.org/timeline/memory-storage/)
 [Computer History Museum — 1980: Seagate 5.25-inch HDD Becomes PC Standard](https://www.computerhistory.org/storageengine/seagate-5-25-inch-hdd-becomes-pc-standard/)
 [Computer History Museum — ST-506 5MB Hard Disk Drive](https://www.computerhistory.org/revolution/artifact/259/1064)
 [Computer History Museum — Hard Disk Drive Transition for Personal Computers Oral History Panel (2006)](https://archive.computerhistory.org/resources/text/Oral_History/HDD_Transition/HDD_Transition.oral_history.2006.102657960.pdf)
 [Seagate Technology — ST506 Microwinchester OEM Manual (April 1981)](https://www.minuszerodegrees.net/manuals/Seagate/Seagate%20ST506%20-%20OEM%20Manual%20-%20Preliminary%20-%20Apr81.pdf#page=5)
+[Computer History Museum — Oral History of Syed Iftikar (2006)](https://archive.computerhistory.org/resources/text/Oral_History/Iftikar_Syed/Iftikar_Syed_all.oral_history.2007.102658066.pdf)
+[Jim Porter — Seagate ST-506](https://d1yx3ys82bpsa0.cloudfront.net/groups/ds-seagate-st-506.pdf)
 
 - `1981` IBM PC (Model 5150) personal computer
 
