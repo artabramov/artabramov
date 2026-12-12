@@ -18,6 +18,7 @@ the foundation for the development of the computer data storage industry.
 [Computer History Museum — Timeline of Computer History](https://www.computerhistory.org/timeline/computers/)
 [University of Pennsylvania — Penn’s ENIAC, the world’s first electronic computer, turns 80](https://penntoday.upenn.edu/news/penns-eniac-worlds-first-electronic-computer-turns-80)
 [Wiley — The Architecture of Computer Hardware, Systems Software, and Networking](https://catalogimages.wiley.com/images/db/pdf/9781119495208.excerpt.pdf#page=22)
+[H. H. Goldstine and Adele Goldstine — The Electronic Numerical Integrator and Computer (ENIAC), Mathematical Tables and Other Aids to Computation (July 1946)](https://www.ams.org/journals/mcom/1946-02-015/S0025-5718-1946-0018977-0/S0025-5718-1946-0018977-0.pdf)
 
 - `1951` UNISERVO magnetic tape drive
 
@@ -33,6 +34,7 @@ a major medium for data storage, backup, and archiving.
 [Computer History Museum — 1951: Tape Unit Developed for Data Storage](https://www.computerhistory.org/storageengine/tape-unit-developed-for-data-storage/)
 [U.S. Census Bureau — UNIVAC I](https://www.census.gov/about/history/bureau-history/census-innovations/technology/univac-i.html)
 [Rhode Island Computer Museum — UNIVAC Magnetic Tape](https://www.ricomputermuseum.org/collections-gallery/interesting_computer_items/univac-magnetic-tape)
+[H. F. Welsh and H. Lukoff — The Uniservo: Tape Reader and Recorder, Joint AIEE-IRE-ACM Computer Conference (December 1952)](https://bitsavers.org/pdf/afips/1953-03_%2303a.pdf#page=55)
 
 - `1952` IBM 726 magnetic tape drive
 
@@ -49,6 +51,8 @@ medium for mainframe data storage, backup, and archiving.
 [IBM — Magnetic Tape](https://www.ibm.com/history/magnetic-tape)
 [R. Bradshaw and C. Schroeder — Fifty Years of IBM Innovation with Information Storage on Magnetic Tape](https://www.ibm-1401.info/history-of-tape.pdf)
 [Computer History Museum — IBM 726 Magnetic Tape Drive](https://www.computerhistory.org/revolution/memory-storage/8/258/1032)
+[W. S. Buslik — IBM Magnetic Tape Reader and Recorder, Joint AIEE-IRE-ACM Computer Conference (December 1952)](https://bitsavers.org/pdf/afips/1953-03_%2303a.pdf#page=93)
+[James A. Weidenhammer and Walter S. Buslik — US Patent 2792217: Tape Feed Mechanism (1957)](https://patents.google.com/patent/US2792217A/en)
 
 - `1956` IBM 350 hard disk drive
 
@@ -65,6 +69,7 @@ industry.
 [IBM — RAMAC](https://www.ibm.com/history/ramac)
 [Computer History Museum — 1956: First Commercial Hard Disk Drive Shipped](https://www.computerhistory.org/storageengine/first-commercial-hard-disk-drive-shipped/)
 [ASME — The IBM 350 RAMAC Disk File (1984)](https://www.asme.org/wwwasmeorg/media/resourcefiles/aboutasme/who%20we%20are/engineering%20history/landmarks/90-ibm-350-ramac-disk-file.pdf)
+[T. Noyes and W. E. Dickinson — The Magnetic-Disk, Random-Access Memory, IBM Journal of Research and Development (January 1957)](https://bitsavers.trailing-edge.com/pdf/ibm/IBM_Journal_of_Research_and_Development/011/ibmrd0101K.pdf)
 
 - `1962` IBM 1311 / 1316 removable disk pack
 
@@ -81,6 +86,7 @@ physically isolate sensitive data.
 [Computer History Museum — 1962: Disk Packs Offer Portability & Security](https://www.computerhistory.org/storageengine/disk-packs-offer-portability-security/)
 [Computer History Museum — Oral History of IBM 1311 and 2311 Disk Drive Panel](https://archive.computerhistory.org/resources/text/Oral_History/IBM_1311_2311/IBM_1311_2311.oral_history.2005.102657931.pdf)
 [IBM — Executive Guide to the IBM 1440 Data Processing System (1962)](https://s3data.computerhistory.org/brochures/ibm.1440.1962.102646251.pdf)
+[IBM — IBM 1311 Disk Storage Drive, Systems Reference Library, Form A26-5991-0](https://bitsavers.org/pdf/ibm/dasd/1311/A26-5991-0_IBM_1311_Disk_Storage_Drive.pdf#page=6)
 
 - `1964` IBM System/360 mainframe computer family
 
@@ -97,6 +103,7 @@ upgrading computers.
 [IBM — The IBM System/360](https://www.ibm.com/history/system-360)
 [IBM — Customer Engineering Announcement: IBM System/360 (1964)](https://s3data.computerhistory.org/brochures/ibm.system-360.1964.102646081.pdf)
 [G. M. Amdahl, G. A. Blaauw and F. P. Brooks Jr. — Architecture of the IBM System/360 (1964)](https://www.ece.ucdavis.edu/~vojin/CLASSES/EEC272/S2005/Papers/IBM360-Amdahl_april64.pdf)
+[G. A. Blaauw and F. P. Brooks, Jr. — The Structure of System/360, Part I: Outline of the Logical Structure, IBM Systems Journal (1964)](https://www.mirrorservice.org/sites/www.bitsavers.org/pdf/ibm/IBM_Systems_Journal/032/brooks.pdf)
 
 - `1967` IBM Minnow project
 
@@ -145,6 +152,7 @@ mechanism, invented by `Robert A. von Behren`, is patented on September
 [Scott Mueller — Upgrading and Repairing PCs, Sixth Edition](https://vtda.org/books/Computing/Hardware/Upgrading%20and%20Repairing%20PCs/URP_6th_edition.pdf#page=880)
 [Hewlett-Packard Journal — Mini Data Cartridge: A Convincing Alternative for Low-Cost, Removable Storage (1976)](https://vtda.org/pubs/HP_Journal/HP_Journal_1976-05.pdf#page=6)
 [Robert A. von Behren — US Patent 3692255: Belt Driven Tape Cartridge (1972)](https://patents.google.com/patent/US3692255A/en)
+[ECMA — Standard ECMA-46: Data Interchange on 6,30 mm Magnetic Tape Cartridge, First Edition (March 1976)](https://ecma-international.org/wp-content/uploads/ECMA-46_1st_edition_march_1976.pdf)
 
 - `1973` Founding of Shugart Associates
 
@@ -174,6 +182,7 @@ hard disk drives.
 [Computer History Museum — Timeline of Computer History: Memory & Storage](https://www.computerhistory.org/timeline/memory-storage/)
 [Computer History Museum — 1973: Winchester Pioneers Key HDD Technology](https://www.computerhistory.org/storageengine/winchester-pioneers-key-hdd-technology/)
 [Computer History Museum — Oral History Panel on IBM 3340 and 3350 Disk Drives (2004)](https://archive.computerhistory.org/resources/text/Oral_History/IBM_3340_3350/3340_3350.oral_history.2004.102657933.pdf)
+[R. B. Mulvany — Engineering Design of a Disk Storage Facility with Data Modules, IBM Journal of Research and Development (November 1974)](http://bitsavers.informatik.uni-stuttgart.de/pdf/ibm/IBM_Journal_of_Research_and_Development/186/ibmrd1806D.pdf)
 
 - `1975` Kansas City Standard for audio cassette data storage
 
@@ -230,6 +239,7 @@ data backups.
 [Computer History Museum — Apple II DOS Source Code](https://computerhistory.org/blog/apple-ii-dos-source-code/)
 [Apple Computer — Contact 2: The User Group Newsletter (June 1978)](https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/magazines/apple_contact/apple_contact_v2_197806.pdf#page=2)
 [Steven Weyhrich — Apple II History: The Disk II](https://www.apple2history.org/history/ah05/)
+[Stephen G. Wozniak — US Patent 4210959: Controller for Magnetic Disc, Recorder, or the Like (1980)](https://patents.google.com/patent/US4210959A/en)
 
 - `1978` SunGard commercial disaster recovery services
 
@@ -423,6 +433,7 @@ of software, databases, encyclopedias, and multimedia content.
 
 [Computer History Museum — 1979: Philips Demonstrates Digital Compact Disc](https://www.computerhistory.org/storageengine/philips-demonstrates-digital-compact-disc/)
 [Scott Mueller — Upgrading and Repairing PCs, Twentieth Edition](https://ptgmedia.pearsoncmg.com/imprint_downloads/que/bookreg/9780789750006/upgradingandrepairingpcs_20thedition.pdf#page=535)
+[ECMA — Standard ECMA-130: Data Interchange on Read-Only 120 mm Optical Data Disks (CD-ROM), Second Edition (June 1996)](https://www.ecma-international.org/wp-content/uploads/ECMA-130_2nd_edition_june_1996.pdf)
 
 - `1986` Small Computer System Interface (SCSI-1)
 
@@ -468,6 +479,8 @@ throughout the 1990s.
 [IBM — Floppy Disk Storage](https://www.ibm.com/history/floppy-disk)
 [IBM — Personal System/2 and IBM Personal Computer Product Reference, Version 4.0 (April 6, 1987)](https://bitsavers.org/pdf/ibm/pc/PS2_and_IBM_PC_Product_Reference_Version_4.0_Apr87.pdf#page=47)
 [The Centre for Computing History — IBM Introduces the PS/2 Series of Computers](https://www.computinghistory.org.uk/det/6110/IBM-introduces-the-PS-2-series-of-computers/)
+[Los Angeles Times — IBM Introduces Clone-Resistant PC Line (April 3, 1987)](https://www.latimes.com/archives/la-xpm-1987-04-03-fi-2342-story.html)
+[Christian Science Monitor — IBM Empire Strikes Back at Clonemakers with Bold Machines (April 6, 1987)](https://www.csmonitor.com/1987/0406/fibm.html)
 
 - `1987` Control Data backup software (NetBackup)
 
@@ -498,6 +511,7 @@ for the development of commercial fault-tolerant disk storage systems.
 [University of California, Berkeley — A Case for Redundant Arrays of Inexpensive Disks (RAID), Technical Report UCB/CSD-87-391 (December 1987)](https://www2.eecs.berkeley.edu/Pubs/TechRpts/1987/CSD-87-391.html)
 [NASA Technical Reports Server — A Case for Redundant Arrays of Inexpensive Disks (RAID), ACM SIGMOD (June 1988)](https://ntrs.nasa.gov/citations/19930074495)
 [Computer History Museum — 1988: U.C. Berkeley Paper Catalyses Interest in RAID](https://www.computerhistory.org/storageengine/u-c-berkeley-paper-catalyses-interest-in-raid/)
+[David A. Patterson, Garth Gibson and Randy H. Katz — A Case for Redundant Arrays of Inexpensive Disks (RAID), ACM SIGMOD (June 1988)](https://www.cs.cmu.edu/~garth/RAIDpaper/Patterson88.pdf)
 
 - `1989` Digital Data Storage (DDS) magnetic tape format
 
@@ -542,6 +556,7 @@ solutions for distributed computing systems.
 
 [Wikipedia — EMC NetWorker: Product History](https://en.wikipedia.org/wiki/EMC_NetWorker)
 [IBM — A Collection of IBM LAN NetView White Papers, GG24-4207-00 (November 1993)](https://manuals.plus/m/d53a2a17aacb3e0a7bc4a62d6649240b9ca357303fb8134d82ef13422965c226)
+[Legato Systems — Legato NetWorker 1.0 Product Announcement, SunFLASH (July 1990)](http://egle.lanet.lv/ftp/sun-info/sunflash/1990/Jul/19.14.legato.networker)
 
 - `1992` Amanda open-source network backup software
 
@@ -674,6 +689,7 @@ synchronization, data replication, and backup.
 [Andrew Tridgell and Paul Mackerras — The rsync Algorithm, Technical Report TR-CS-96-05 (June 1996)](https://rsync.samba.org/tech_report/)
 [Andrew Tridgell — First Release of rsync - rcp Replacement (June 19, 1996)](https://groups.google.com/g/comp.os.linux.announce/c/tZE1qtTcQaU/m/IF8GhGQ_uTsJ)
 [rsync Project — How Rsync Works](https://rsync.samba.org/how-rsync-works.html)
+[Andrew Tridgell — Efficient Algorithms for Sorting and Synchronization, PhD Thesis, Australian National University (February 1999)](https://www.samba.org/tridge/phd_thesis.pdf)
 
 - `1996` Network Data Management Protocol (NDMP)
 
@@ -788,6 +804,7 @@ long-term data archiving format.
 [Enterprise Systems — HP, IBM, Seagate Complete Ultrium Verification (September 7, 2000)](https://esj.com/articles/2000/09/07/hp-ibm-seagate-complete-ultrium-verification_633718712542979298.aspx)
 [Randy Glissmann — Using Track-Following Servo Technology on LTO Tape Drives (2000)](https://msstconference.org/MSST-history/2000/papers/C01PA.PDF)
 [G. A. Jaquette — LTO: A Better Format for Mid-Range Tape, IBM Journal of Research and Development (July 2003)](https://citeseerx.ist.psu.edu/document?doi=71b9301a4a7180dd985f21494bf387b9f1ed3b35&repid=rep1&type=pdf)
+[ECMA — Standard ECMA-319: Data Interchange on 12,7 mm 384-Track Magnetic Tape Cartridges, Ultrium-1 Format, First Edition (June 2001)](https://www.ecma-international.org/wp-content/uploads/ECMA-319_1st_edition_june_2001.pdf)
 
 - `2001` Serial ATA (SATA 1.0) storage interface
 
@@ -872,6 +889,7 @@ storage.
 [Data Domain — Annual Report, Form 10-K (2007)](https://www.sec.gov/Archives/edgar/data/1391984/000119312508043239/d10k.htm)
 [Barb Goldworm — Data Domain Reduces Data Storage Requirements by 20:1, Computerworld (June 13, 2005)](https://www.computerworld.com/article/1695453/data-domain-reduces-data-storage-requirements-by-20-1.html)
 [Kai Li — Emerging Technology: DD200 Restorer (February 2004)](https://msstconference.org/MSST-history/2004/Presentations/Panel/KaiLi.pdf)
+[Benjamin Zhu, Kai Li and Hugo Patterson — Avoiding the Disk Bottleneck in the Data Domain Deduplication File System, USENIX FAST (February 2008)](https://www.usenix.org/legacy/events/fast08/tech/full_papers/zhu/zhu.pdf)
 
 - `2005` Sun ZFS file system
 
@@ -979,6 +997,7 @@ computer backup and recovery.
 
 [Apple — Apple Unveils Near Final Mac OS X Leopard (June 11, 2007)](https://www.apple.com/newsroom/2007/06/11Apple-Unveils-Near-Final-Mac-OS-X-Leopard/)
 [Apple — Apple to Ship Mac OS X Leopard on October 26 (October 16, 2007)](https://www.apple.com/newsroom/2007/10/16Apple-to-Ship-Mac-OS-X-Leopard-on-October-26/)
+[John Siracusa — Mac OS X 10.5 Leopard: the Ars Technica Review (October 29, 2007)](https://arstechnica.com/gadgets/2007/10/mac-os-x-10-5/)
 
 - `2008` Enterprise solid-state drives (SSD)
 
@@ -1180,6 +1199,7 @@ storage clusters built using commodity server hardware.
 [Sage Weil — v0.48 "argonaut" released (July 3, 2012)](https://ceph.com/en/news/blog/2012/v0-48-argonaut-released/)
 [Ceph — Argonaut Release Notes](https://github.com/ceph/ceph/blob/main/doc/releases/argonaut.rst)
 [IBM — IBM Storage Ceph Concepts and Architecture Guide (June 2024)](https://www.redbooks.ibm.com/redpapers/pdfs/redp5721.pdf)
+[Sage A. Weil, Scott A. Brandt, Ethan L. Miller, Darrell D. E. Long and Carlos Maltzahn — Ceph: A Scalable, High-Performance Distributed File System, OSDI (November 2006)](https://www.usenix.org/legacy/events/osdi06/tech/full_papers/weil/weil.pdf)
 
 - `2012` Amazon Glacier cloud archival storage
 
@@ -1214,6 +1234,7 @@ copies without taking the affected volume offline.
 
 [Microsoft — Resilient File System](https://learn.microsoft.com/en-us/windows/win32/w8cookbook/resilient-file-system--refs-)
 [Microsoft — Resilient File System Overview](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/hh831724%28v%3Dws.11%29)
+[Steven Sinofsky — Building the Next Generation File System for Windows: ReFS, Building Windows 8 (January 16, 2012)](https://learn.microsoft.com/en-us/archive/blogs/b8/building-the-next-generation-file-system-for-windows-refs)
 
 - `2013` Separation of compute and storage in cloud analytics
 
@@ -1377,6 +1398,7 @@ compliance, immutable backups, and ransomware resilience.
 [Amazon Web Services — Document History for Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/WhatsNew.html)
 [Cohasset Associates — Amazon S3 Compliance Assessment (May 2019)](https://d1.awsstatic.com/r2018/b/S3-Object-Lock/Amazon-S3-Compliance-Assessment.pdf#page=8)
 [Amazon Web Services — Locking Objects with Object Lock](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html)
+[Matt Sidley — Amazon S3 and Amazon S3 Glacier Launch Announcements for Archival Workloads (November 26, 2018)](https://aws.amazon.com/blogs/architecture/amazon-s3-amazon-s3-glacier-launch-announcements-for-archival-workloads/)
 
 - `2018` Kubernetes Container Storage Interface (CSI)
 
@@ -1414,6 +1436,7 @@ backup and recovery solutions.
 
 [Xing Yang and Xiangqian Yu — Kubernetes 1.20: Kubernetes Volume Snapshot Moves to GA (December 10, 2020)](https://kubernetes.io/blog/2020/12/10/kubernetes-1.20-volume-snapshot-moves-to-ga/)
 [Kubernetes — Volume Snapshots](https://kubernetes.io/docs/concepts/storage/volume-snapshots/)
+[Jing Xu, Xing Yang and Saad Ali — Introducing Volume Snapshot Alpha for Kubernetes (October 9, 2018)](https://kubernetes.io/blog/2018/10/09/introducing-volume-snapshot-alpha-for-kubernetes/)
 
 - `2019` PCI Express 4.0 solid-state drives
 
@@ -1520,6 +1543,7 @@ integrate their products with Microsoft's underlying
 backup and recovery infrastructure.
 
 [Zach Rosenfield — Microsoft Announces General Availability of Microsoft 365 Backup and Microsoft 365 Backup Storage (July 31, 2024)](https://techcommunity.microsoft.com/blog/microsoft_365blog/microsoft-announces-general-availability-of-microsoft-365-backup-and-microsoft-3/4205300)
+[Zach Rosenfield — Microsoft 365 Backup and Microsoft 365 Backup Storage at Ignite 2023 (November 15, 2023)](https://techcommunity.microsoft.com/blog/microsoft_365blog/microsoft-365-backup-and-microsoft-365-backup-storage-at-ignite-2023/3981049)
 
 - `2024` AWS Backup logically air-gapped vault
 
