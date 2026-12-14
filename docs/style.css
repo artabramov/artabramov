@@ -234,6 +234,13 @@ footer {
     margin: 0 0 20px;
 }
 
+.banner-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
 /* Buttons */
 
 .btn-primary {
