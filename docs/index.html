@@ -2,57 +2,142 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>75 Years of Data Backup and Recovery</title>
-    <link rel="stylesheet" href="./style.css">
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Artem Abramov</title>
+
+    <meta name="description" content="Artem Abramov — independent researcher and software developer interested in data storage, backup and recovery, and open-source software.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Oswald:wght@400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.iconify.design/iconify-icon/2.3.0/iconify-icon.min.js" defer></script>
+    <script src="app.js" defer></script>
 </head>
 <body>
-    <main>
+    <div class="container">
+
         <header>
-            <h1 id="title">75 Years of Data Backup and Recovery</h1>
-            <p class="author">
-                Historical research by Artem Abramov
-            </p>
-            <p class="subtitle">
-                This project explores the people, ideas, and decisions
-                that shaped the backup and recovery industry. Its
-                purpose is to bring these stories together and bind them
-                into a single history.
-            </p>
-            <p class="subtitle">
-                If you have firsthand accounts, insights, or historical
-                materials to share, please contact the author on
-                LinkedIn. You can also support the writing of a book
-                based on this research through Patreon.
-            </p>
-            <div class="author-links">
-                <a href="https://www.linkedin.com/in/artabramov/" target="_blank" rel="noopener noreferrer">
-                    <iconify-icon icon="akar-icons:linkedin-box-fill"></iconify-icon>
-                    LinkedIn
-                </a>
-                <a href="https://www.patreon.com/cw/artabramov" target="_blank" rel="noopener noreferrer">
-                    <iconify-icon icon="bxl:patreon"></iconify-icon>
-                    Patreon
-                </a>
-            </div>
+            <h1>Artem Abramov</h1>
         </header>
-        <section>
-            <h2 id="section-title">Timeline: From Magnetic Tape to the Cloud</h2>
-            <p class="subtitle">
-                Key milestones in the history of data backup and recovery, highlighting</br>
-                the technologies, people, and companies behind its evolution.
-            </p>
-            <p id="status" role="status"></p>
-            <ol class="timeline" id="timeline"></ol>
-        </section>
+
+        <main>
+
+            <!-- About -->
+
+            <section class="feature about">
+                <img src="img/me.webp" alt="Artem Abramov">
+
+                <div class="feature-text">
+                    <p>I am an independent researcher and software developer interested in data storage, backup and recovery, and open-source software.</p>
+
+                    <p>My work focuses on technology, its history, and the people behind it.</p>
+
+                    <p>I also publish <a href="https://open-source-daily.com/">Open Source Daily</a>, a daily digest of noteworthy open-source projects.</p>
+
+                    <a class="social-link" href="https://www.linkedin.com/in/YOUR-PROFILE/">
+                        <iconify-icon icon="akar-icons:linkedin-box-fill"></iconify-icon>
+                        <span>Contact me on LinkedIn</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Book -->
+
+            <section class="section">
+                <h2>75 Years of Data Backup and Recovery</h2>
+
+                <div class="feature feature-card">
+                    <img src="img/book.webp" alt="75 Years of Data Backup and Recovery" loading="lazy">
+
+                    <div class="feature-text">
+                        <p>An independent research project documenting the people, companies, and technologies that shaped the history of backup and recovery.</p>
+
+                        <p>The book is a work in progress, with an emphasis on preserving firsthand accounts and documenting the evolution of the industry.</p>
+
+                        <p>
+                            <a class="social-link" href="#">
+                                <iconify-icon icon="bxl:patreon"></iconify-icon>
+                                <span>Support my work on Patreon</span>
+                            </a>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Articles -->
+
+            <section id="articles" class="section">
+                <h2>Articles</h2>
+
+                <div class="language-switch">
+                    <button type="button" class="active" data-lang="en">en</button>
+                    <span>|</span>
+                    <button type="button" data-lang="ru">ru</button>
+                </div>
+
+                <ul class="articles" id="articles-en" lang="en">
+                    <li><a href="#">English article title</a></li>
+                    <li><a href="#">English article title</a></li>
+                </ul>
+
+                <ul class="articles" id="articles-ru" lang="ru" hidden>
+                    <li><a href="#">Сложно ли взломать второй фактор MFA?</a></li>
+                    <li><a href="#">Как я делаю защищенное файловое хранилище — 5: Безальтернативный SQLite</a></li>
+                </ul>
+            </section>
+
+            <!-- Hidden S3 -->
+
+            <section class="hidden-banner">
+                <img src="img/hidden-banner.webp" alt="Hidden S3" loading="lazy">
+
+                <div class="hidden-banner-content">
+                    <h2>Hidden S3</h2>
+
+                    <p>
+                        Encrypted self-hosted S3-compatible<br>
+                        object storage for sensitive data.
+                    </p>
+
+                    <a class="btn-primary" href="https://artabramov.github.io/hidden-s3/">
+                        <span>Official website</span>
+                        <iconify-icon icon="akar-icons:arrow-right"></iconify-icon>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Open Source Daily -->
+
+            <section class="section">
+                <h2>Open Source Daily</h2>
+
+                <div class="feature feature-reverse">
+                    <div class="feature-text">
+                        <p>Open Source Daily is an independent initiative dedicated to discovering and promoting noteworthy open-source software.</p>
+
+                        <p>Five open-source projects in a day. Every day.</p>
+
+                        <p>
+                            <a class="social-link" href="https://open-source-daily.com/">
+                                <iconify-icon icon="akar-icons:github-fill"></iconify-icon>
+                                <span>Official website</span>
+                            </a>
+                        </p>
+                    </div>
+
+                    <img src="img/Osi_standard_logo.png" alt="Open Source Initiative logo" loading="lazy">
+                </div>
+            </section>
+
+        </main>
+
         <footer>
-            Historical research by
-            <a href="https://www.linkedin.com/in/artabramov/" target="_blank">Artem Abramov</a>,
-            established in 2026.
+            Copyright &copy; 2026 Artem Abramov. All rights reserved.
         </footer>
-    </main>
-    <script src="./script.js" defer></script>
-    <script src="https://code.iconify.design/iconify-icon/2.3.0/iconify-icon.min.js"></script>
+
+    </div>
 </body>
 </html>
