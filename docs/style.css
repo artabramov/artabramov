@@ -73,7 +73,7 @@ button:focus-visible {
 }
 
 .social-link iconify-icon {
-    font-size: 21px;
+    font-size: 24px;
 }
 
 /* Header and Footer */
@@ -256,7 +256,7 @@ footer {
 
 .btn-primary iconify-icon {
     display: inline-flex;
-    font-size: 21px;
+    font-size: 28px;
 }
 
 .btn-primary:hover {
